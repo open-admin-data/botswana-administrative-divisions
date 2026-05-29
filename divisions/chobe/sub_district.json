@@ -1,0 +1,49 @@
+[
+  {
+    "id": "BW1501",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "CHOBE",
+      "en": "CHOBE",
+      "slug": "chobe"
+    },
+    "code": {
+      "id": "BW1501",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW15",
+      "level": 1,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

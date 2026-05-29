@@ -1,0 +1,45 @@
+# Botswana Administrative Divisions — Full Reference
+
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Per-District Data Files
+
+- [CENTRAL](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/central.txt) — 5 sub-districts, 159 localitys
+- [CHOBE](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/chobe.txt) — 1 sub-districts, 11 localitys
+- [FRANCISTOWN](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/francistown.txt) — 1 sub-districts, 1 localitys
+- [GABORONE](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/gaborone.txt) — 1 sub-districts, 1 localitys
+- [GHANZI](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/ghanzi.txt) — 2 sub-districts, 28 localitys
+- [JWANENG](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/jwaneng.txt) — 1 sub-districts, 1 localitys
+- [KGALAGADI](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/kgalagadi.txt) — 2 sub-districts, 36 localitys
+- [KGATLENG](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/kgatleng.txt) — 1 sub-districts, 22 localitys
+- [KWENENG](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/kweneng.txt) — 2 sub-districts, 59 localitys
+- [LOBATSE](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/lobatse.txt) — 1 sub-districts, 1 localitys
+- [NORTH EAST](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/north-east.txt) — 1 sub-districts, 45 localitys
+- [NORTH WEST](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/north-west.txt) — 3 sub-districts, 52 localitys
+- [ORAPA](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/orapa.txt) — 1 sub-districts, 1 localitys
+- [SELIBE PHIKWE](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/selibe-phikwe.txt) — 1 sub-districts, 1 localitys
+- [SOUTH EAST](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/south-east.txt) — 1 sub-districts, 8 localitys
+- [SOUTHERN](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/southern.txt) — 3 sub-districts, 92 localitys
+- [SOWA TOWN](https://github.com/open-admin-data/botswana-administrative-divisions/blob/main/docs/llms-full/sowa-town.txt) — 1 sub-districts, 1 localitys
+
+## Summary
+
+| District | Sub-districts | Localitys | 
+|---|---|---|
+| CENTRAL | 5 | 159 | 
+| CHOBE | 1 | 11 | 
+| FRANCISTOWN | 1 | 1 | 
+| GABORONE | 1 | 1 | 
+| GHANZI | 2 | 28 | 
+| JWANENG | 1 | 1 | 
+| KGALAGADI | 2 | 36 | 
+| KGATLENG | 1 | 22 | 
+| KWENENG | 2 | 59 | 
+| LOBATSE | 1 | 1 | 
+| NORTH EAST | 1 | 45 | 
+| NORTH WEST | 3 | 52 | 
+| ORAPA | 1 | 1 | 
+| SELIBE PHIKWE | 1 | 1 | 
+| SOUTH EAST | 1 | 8 | 
+| SOUTHERN | 3 | 92 | 
+| SOWA TOWN | 1 | 1 | 

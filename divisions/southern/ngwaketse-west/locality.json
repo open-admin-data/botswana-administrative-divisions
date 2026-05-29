@@ -1,0 +1,596 @@
+[
+  {
+    "id": "BW080310",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ITHOLOKE",
+      "en": "ITHOLOKE",
+      "slug": "itholoke"
+    },
+    "code": {
+      "id": "BW080310",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080308",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KANAKU",
+      "en": "KANAKU",
+      "slug": "kanaku"
+    },
+    "code": {
+      "id": "BW080308",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080305",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KENG",
+      "en": "KENG",
+      "slug": "keng"
+    },
+    "code": {
+      "id": "BW080305",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080306",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KHAKHEA",
+      "en": "KHAKHEA",
+      "slug": "khakhea"
+    },
+    "code": {
+      "id": "BW080306",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080304",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KHONKHWA",
+      "en": "KHONKHWA",
+      "slug": "khonkhwa"
+    },
+    "code": {
+      "id": "BW080304",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080307",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KOKONG",
+      "en": "KOKONG",
+      "slug": "kokong"
+    },
+    "code": {
+      "id": "BW080307",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080311",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KUTUKU",
+      "en": "KUTUKU",
+      "slug": "kutuku"
+    },
+    "code": {
+      "id": "BW080311",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080301",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MABUTSANE",
+      "en": "MABUTSANE",
+      "slug": "mabutsane"
+    },
+    "code": {
+      "id": "BW080301",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080309",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAHOTSHWANE",
+      "en": "MAHOTSHWANE",
+      "slug": "mahotshwane"
+    },
+    "code": {
+      "id": "BW080309",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080302",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MORWAMOSU",
+      "en": "MORWAMOSU",
+      "slug": "morwamosu"
+    },
+    "code": {
+      "id": "BW080302",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080303",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEKOMA",
+      "en": "SEKOMA",
+      "slug": "sekoma"
+    },
+    "code": {
+      "id": "BW080303",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0803",
+      "level": 2,
+      "name": {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0803",
+        "level": 2,
+        "name": {
+          "local": "NGWAKETSE WEST",
+          "en": "NGWAKETSE WEST",
+          "slug": "ngwaketse-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

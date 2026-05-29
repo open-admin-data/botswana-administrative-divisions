@@ -1,0 +1,30 @@
+{
+  "id": "BW10",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "KWENENG",
+    "en": "KWENENG",
+    "slug": "kweneng"
+  },
+  "code": {
+    "id": "BW10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 2,
+    "locality": 59
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.867",
+    "lon": "24.498"
+  },
+  "metadata": {},
+  "source": {}
+}

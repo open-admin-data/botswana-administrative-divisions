@@ -1,0 +1,58 @@
+# CHOBE — Botswana Administrative Divisions
+
+> 1 sub-districts, 11 localitys
+> Code: BW15
+> Coordinates: -18.39, 24.935
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### CHOBE
+
+Code: BW1501, Coordinates: -18.391, 24.936
+Localitys: 11
+
+#### KACHIKAU
+
+Code: BW150101, Coordinates: -18.391, 24.936
+
+#### KASANE
+
+Code: BW150102, Coordinates: -18.391, 24.936
+
+#### KATABA
+
+Code: BW150110, Coordinates: -18.391, 24.936
+
+#### KAVIMBA
+
+Code: BW150104, Coordinates: -18.391, 24.936
+
+#### KAZUNGULA
+
+Code: BW150103, Coordinates: -18.391, 24.936
+
+#### LESOMA
+
+Code: BW150105, Coordinates: -18.391, 24.936
+
+#### MUCHINJE/MABELE
+
+Code: BW150106, Coordinates: -18.391, 24.936
+
+#### NUMBER SEVEN
+
+Code: BW150111, Coordinates: -18.391, 24.936
+
+#### PANDAMATENGA
+
+Code: BW150108, Coordinates: -18.391, 24.936
+
+#### PARAKARUNGU
+
+Code: BW150107, Coordinates: -18.391, 24.936
+
+#### SATAU
+
+Code: BW150109, Coordinates: -18.391, 24.936
+

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "BW150101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KACHIKAU",
+      "en": "KACHIKAU",
+      "slug": "kachikau"
+    },
+    "code": {
+      "id": "BW150101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150102",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KASANE",
+      "en": "KASANE",
+      "slug": "kasane"
+    },
+    "code": {
+      "id": "BW150102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150110",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KATABA",
+      "en": "KATABA",
+      "slug": "kataba"
+    },
+    "code": {
+      "id": "BW150110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150104",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KAVIMBA",
+      "en": "KAVIMBA",
+      "slug": "kavimba"
+    },
+    "code": {
+      "id": "BW150104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150103",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KAZUNGULA",
+      "en": "KAZUNGULA",
+      "slug": "kazungula"
+    },
+    "code": {
+      "id": "BW150103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150105",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LESOMA",
+      "en": "LESOMA",
+      "slug": "lesoma"
+    },
+    "code": {
+      "id": "BW150105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150106",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MUCHINJE/MABELE",
+      "en": "MUCHINJE/MABELE",
+      "slug": "muchinjemabele"
+    },
+    "code": {
+      "id": "BW150106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150111",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NUMBER SEVEN",
+      "en": "NUMBER SEVEN",
+      "slug": "number-seven"
+    },
+    "code": {
+      "id": "BW150111",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150108",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PANDAMATENGA",
+      "en": "PANDAMATENGA",
+      "slug": "pandamatenga"
+    },
+    "code": {
+      "id": "BW150108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150107",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PARAKARUNGU",
+      "en": "PARAKARUNGU",
+      "slug": "parakarungu"
+    },
+    "code": {
+      "id": "BW150107",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW150109",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SATAU",
+      "en": "SATAU",
+      "slug": "satau"
+    },
+    "code": {
+      "id": "BW150109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1501",
+      "level": 2,
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW15",
+        "level": 1,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      },
+      {
+        "id": "BW1501",
+        "level": 2,
+        "name": {
+          "local": "CHOBE",
+          "en": "CHOBE",
+          "slug": "chobe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.391",
+      "lon": "24.936"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

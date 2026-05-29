@@ -1,0 +1,670 @@
+# CENTRAL — Botswana Administrative Divisions
+
+> 5 sub-districts, 159 localitys
+> Code: BW12
+> Coordinates: -21.481, 26.63
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### BOBONONG
+
+Code: BW1203, Coordinates: -22.054, 28.127
+Localitys: 18
+
+#### BOBONONG
+
+Code: BW120301, Coordinates: -22.054, 28.127
+
+#### DAMOCHOJENA
+
+Code: BW120315, Coordinates: -22.054, 28.127
+
+#### KOBOJANGO
+
+Code: BW120307, Coordinates: -22.054, 28.127
+
+#### LENTSWELEMORITI
+
+Code: BW120305, Coordinates: -22.054, 28.127
+
+#### LEPOKOLE
+
+Code: BW120308, Coordinates: -22.054, 28.127
+
+#### MABOLWE
+
+Code: BW120312, Coordinates: -22.054, 28.127
+
+#### MATHATHANE
+
+Code: BW120304, Coordinates: -22.054, 28.127
+
+#### MMADINARE
+
+Code: BW120313, Coordinates: -22.054, 28.127
+
+#### MOLALATAU
+
+Code: BW120309, Coordinates: -22.054, 28.127
+
+#### MOLETEMANE
+
+Code: BW120317, Coordinates: -22.054, 28.127
+
+#### MOTLHABANENG
+
+Code: BW120316, Coordinates: -22.054, 28.127
+
+#### ROBELELA
+
+Code: BW120314, Coordinates: -22.054, 28.127
+
+#### SEFOPHE
+
+Code: BW120311, Coordinates: -22.054, 28.127
+
+#### SEMOLALE
+
+Code: BW120306, Coordinates: -22.054, 28.127
+
+#### TOBANE
+
+Code: BW120310, Coordinates: -22.054, 28.127
+
+#### TSETSEBJWE
+
+Code: BW120302, Coordinates: -22.054, 28.127
+
+#### TSHOKWE
+
+Code: BW120303, Coordinates: -22.054, 28.127
+
+#### TULI
+
+Code: BW120318, Coordinates: -22.054, 28.127
+
+### BOTETI
+
+Code: BW1204, Coordinates: -21.481, 26.63
+Localitys: 16
+
+#### KEDIA
+
+Code: BW120406, Coordinates: -21.481, 26.63
+
+#### KHWEE
+
+Code: BW120411, Coordinates: -21.481, 26.63
+
+#### KUMAGA
+
+Code: BW120412, Coordinates: -21.481, 26.63
+
+#### LETLHAKANE
+
+Code: BW120401, Coordinates: -21.481, 26.63
+
+#### MAKALAMABEDI
+
+Code: BW120410, Coordinates: -21.481, 26.63
+
+#### MMADIKOLA
+
+Code: BW120414, Coordinates: -21.481, 26.63
+
+#### MMATSHUMO
+
+Code: BW120403, Coordinates: -21.481, 26.63
+
+#### MOKOBOXANE
+
+Code: BW120415, Coordinates: -21.481, 26.63
+
+#### MOPIPI
+
+Code: BW120404, Coordinates: -21.481, 26.63
+
+#### MOREOMAOTO
+
+Code: BW120409, Coordinates: -21.481, 26.63
+
+#### MOSU
+
+Code: BW120402, Coordinates: -21.481, 26.63
+
+#### MOTOPI
+
+Code: BW120413, Coordinates: -21.481, 26.63
+
+#### TOROMOJA
+
+Code: BW120408, Coordinates: -21.481, 26.63
+
+#### TSIENYANE/RAKOPS
+
+Code: BW120407, Coordinates: -21.481, 26.63
+
+#### XERE
+
+Code: BW120416, Coordinates: -21.481, 26.63
+
+#### XHUMO
+
+Code: BW120405, Coordinates: -21.481, 26.63
+
+### MAHALAPYE
+
+Code: BW1202, Coordinates: -23.33, 26.198
+Localitys: 38
+
+#### BONWAPITSE
+
+Code: BW120215, Coordinates: -23.33, 26.198
+
+#### BOROTSI
+
+Code: BW120224, Coordinates: -23.33, 26.198
+
+#### CHADIBE
+
+Code: BW120214, Coordinates: -23.33, 26.198
+
+#### DIBETE STATION
+
+Code: BW120206, Coordinates: -23.33, 26.198
+
+#### DOVEDALE
+
+Code: BW120207, Coordinates: -23.33, 26.198
+
+#### IKONGWE
+
+Code: BW120232, Coordinates: -23.33, 26.198
+
+#### KALAMARE
+
+Code: BW120226, Coordinates: -23.33, 26.198
+
+#### KODIBELENG
+
+Code: BW120231, Coordinates: -23.33, 26.198
+
+#### KUDUMATSE
+
+Code: BW120208, Coordinates: -23.33, 26.198
+
+#### MAAPE
+
+Code: BW120221, Coordinates: -23.33, 26.198
+
+#### MACHANENG
+
+Code: BW120212, Coordinates: -23.33, 26.198
+
+#### MAHALAPYE
+
+Code: BW120201, Coordinates: -23.33, 26.198
+
+#### MAKWATE
+
+Code: BW120209, Coordinates: -23.33, 26.198
+
+#### MATLHAKO
+
+Code: BW120235, Coordinates: -23.33, 26.198
+
+#### MHALAPITSA
+
+Code: BW120223, Coordinates: -23.33, 26.198
+
+#### MMAPHASHALALA
+
+Code: BW120204, Coordinates: -23.33, 26.198
+
+#### MMUTLANA
+
+Code: BW120216, Coordinates: -23.33, 26.198
+
+#### MOKGENENE
+
+Code: BW120227, Coordinates: -23.33, 26.198
+
+#### MOKOBENG
+
+Code: BW120217, Coordinates: -23.33, 26.198
+
+#### MOKOSWANE
+
+Code: BW120236, Coordinates: -23.33, 26.198
+
+#### MOOKANE
+
+Code: BW120203, Coordinates: -23.33, 26.198
+
+#### MORALANE
+
+Code: BW120229, Coordinates: -23.33, 26.198
+
+#### MOSHOPHA
+
+Code: BW120211, Coordinates: -23.33, 26.198
+
+#### MOSOLOTSHANE
+
+Code: BW120230, Coordinates: -23.33, 26.198
+
+#### NGWAPA
+
+Code: BW120218, Coordinates: -23.33, 26.198
+
+#### OTSE
+
+Code: BW120234, Coordinates: -23.33, 26.198
+
+#### PALLA ROAD/DINOKWE
+
+Code: BW120202, Coordinates: -23.33, 26.198
+
+#### PILIKWE
+
+Code: BW120222, Coordinates: -23.33, 26.198
+
+#### POLOKA
+
+Code: BW120233, Coordinates: -23.33, 26.198
+
+#### RAMOKGONAMI
+
+Code: BW120220, Coordinates: -23.33, 26.198
+
+#### SEFHARE
+
+Code: BW120213, Coordinates: -23.33, 26.198
+
+#### SELEKA
+
+Code: BW120237, Coordinates: -23.33, 26.198
+
+#### SHAKWE
+
+Code: BW120210, Coordinates: -23.33, 26.198
+
+#### SHOSHONG
+
+Code: BW120228, Coordinates: -23.33, 26.198
+
+#### TAUPYE
+
+Code: BW120205, Coordinates: -23.33, 26.198
+
+#### TEWANE
+
+Code: BW120225, Coordinates: -23.33, 26.198
+
+#### TULI
+
+Code: BW120238, Coordinates: -23.33, 26.198
+
+#### TUMASERA
+
+Code: BW120219, Coordinates: -23.33, 26.198
+
+### SEROWE PALAPYE
+
+Code: BW1201, Coordinates: -21.992, 26.47
+Localitys: 45
+
+#### DILORO
+
+Code: BW120111, Coordinates: -21.992, 26.47
+
+#### DIMAJWE
+
+Code: BW120142, Coordinates: -21.992, 26.47
+
+#### GAMABUO
+
+Code: BW120131, Coordinates: -21.992, 26.47
+
+#### GOJWANE
+
+Code: BW120140, Coordinates: -21.992, 26.47
+
+#### GOO-SEKGWENG
+
+Code: BW120121, Coordinates: -21.992, 26.47
+
+#### GOOTAU
+
+Code: BW120120, Coordinates: -21.992, 26.47
+
+#### KGAGODI
+
+Code: BW120108, Coordinates: -21.992, 26.47
+
+#### LECHENG
+
+Code: BW120103, Coordinates: -21.992, 26.47
+
+#### LERALA
+
+Code: BW120116, Coordinates: -21.992, 26.47
+
+#### LESENEPOLE/MATOLWANE
+
+Code: BW120112, Coordinates: -21.992, 26.47
+
+#### MABELEAPUDI
+
+Code: BW120125, Coordinates: -21.992, 26.47
+
+#### MAJWANAADIPITSE
+
+Code: BW120143, Coordinates: -21.992, 26.47
+
+#### MAJWANENG
+
+Code: BW120117, Coordinates: -21.992, 26.47
+
+#### MALAKA
+
+Code: BW120105, Coordinates: -21.992, 26.47
+
+#### MALATSWAI
+
+Code: BW120136, Coordinates: -21.992, 26.47
+
+#### MANALEDI
+
+Code: BW120141, Coordinates: -21.992, 26.47
+
+#### MATLHAKOLA
+
+Code: BW120122, Coordinates: -21.992, 26.47
+
+#### MAUNATLALA
+
+Code: BW120109, Coordinates: -21.992, 26.47
+
+#### MMASHORO
+
+Code: BW120127, Coordinates: -21.992, 26.47
+
+#### MOENG
+
+Code: BW120119, Coordinates: -21.992, 26.47
+
+#### MOGAPI
+
+Code: BW120106, Coordinates: -21.992, 26.47
+
+#### MOGAPINYANA
+
+Code: BW120107, Coordinates: -21.992, 26.47
+
+#### MOGOME
+
+Code: BW120133, Coordinates: -21.992, 26.47
+
+#### MOGOROSI
+
+Code: BW120128, Coordinates: -21.992, 26.47
+
+#### MOIYABANA
+
+Code: BW120130, Coordinates: -21.992, 26.47
+
+#### MOKGWARE
+
+Code: BW120134, Coordinates: -21.992, 26.47
+
+#### MOKHUNGWANA
+
+Code: BW120137, Coordinates: -21.992, 26.47
+
+#### MOKOKWANA
+
+Code: BW120114, Coordinates: -21.992, 26.47
+
+#### MOREMI
+
+Code: BW120104, Coordinates: -21.992, 26.47
+
+#### MOREOMABELE
+
+Code: BW120139, Coordinates: -21.992, 26.47
+
+#### MOSWEU
+
+Code: BW120113, Coordinates: -21.992, 26.47
+
+#### MOTSHEGALETAU
+
+Code: BW120135, Coordinates: -21.992, 26.47
+
+#### PAJE
+
+Code: BW120124, Coordinates: -21.992, 26.47
+
+#### PALAPYE
+
+Code: BW120102, Coordinates: -21.992, 26.47
+
+#### RADISELE
+
+Code: BW120132, Coordinates: -21.992, 26.47
+
+#### RATHOLO
+
+Code: BW120118, Coordinates: -21.992, 26.47
+
+#### SEHUNOU
+
+Code: BW120144, Coordinates: -21.992, 26.47
+
+#### SEOLWANE
+
+Code: BW120115, Coordinates: -21.992, 26.47
+
+#### SEROWE
+
+Code: BW120101, Coordinates: -21.992, 26.47
+
+#### SERULE
+
+Code: BW120138, Coordinates: -21.992, 26.47
+
+#### TAMASANE
+
+Code: BW120110, Coordinates: -21.992, 26.47
+
+#### THABALA
+
+Code: BW120129, Coordinates: -21.992, 26.47
+
+#### TOPISI
+
+Code: BW120123, Coordinates: -21.992, 26.47
+
+#### TSHIMOYAPULA
+
+Code: BW120126, Coordinates: -21.992, 26.47
+
+#### TULI
+
+Code: BW120145, Coordinates: -21.992, 26.47
+
+### TUTUME
+
+Code: BW1205, Coordinates: -20.151, 25.89
+Localitys: 42
+
+#### BOROLONG
+
+Code: BW120519, Coordinates: -20.151, 25.89
+
+#### BOROTSI
+
+Code: BW120524, Coordinates: -20.151, 25.89
+
+#### CHADIBE
+
+Code: BW120517, Coordinates: -20.151, 25.89
+
+#### CHANGATE
+
+Code: BW120506, Coordinates: -20.151, 25.89
+
+#### DAGWI
+
+Code: BW120503, Coordinates: -20.151, 25.89
+
+#### DUKWI
+
+Code: BW120520, Coordinates: -20.151, 25.89
+
+#### GOSHWE
+
+Code: BW120509, Coordinates: -20.151, 25.89
+
+#### GWETA
+
+Code: BW120529, Coordinates: -20.151, 25.89
+
+#### JAMATAKA
+
+Code: BW120537, Coordinates: -20.151, 25.89
+
+#### KUTAMOGREE
+
+Code: BW120541, Coordinates: -20.151, 25.89
+
+#### LEPASHE
+
+Code: BW120531, Coordinates: -20.151, 25.89
+
+#### MABESEKWA
+
+Code: BW120536, Coordinates: -20.151, 25.89
+
+#### MAFONGO/HOBONA
+
+Code: BW120521, Coordinates: -20.151, 25.89
+
+#### MAITENGWE
+
+Code: BW120501, Coordinates: -20.151, 25.89
+
+#### MAKOBO
+
+Code: BW120535, Coordinates: -20.151, 25.89
+
+#### MAKUTA
+
+Code: BW120539, Coordinates: -20.151, 25.89
+
+#### MANDUNYANE
+
+Code: BW120525, Coordinates: -20.151, 25.89
+
+#### MAPOSA
+
+Code: BW120540, Coordinates: -20.151, 25.89
+
+#### MARAPONG
+
+Code: BW120516, Coordinates: -20.151, 25.89
+
+#### MAROBELA
+
+Code: BW120514, Coordinates: -20.151, 25.89
+
+#### MATHANGWANE
+
+Code: BW120515, Coordinates: -20.151, 25.89
+
+#### MATOBO
+
+Code: BW120508, Coordinates: -20.151, 25.89
+
+#### MATSITAMA
+
+Code: BW120518, Coordinates: -20.151, 25.89
+
+#### MMANXOTAE
+
+Code: BW120532, Coordinates: -20.151, 25.89
+
+#### MMEYA
+
+Code: BW120542, Coordinates: -20.151, 25.89
+
+#### MOKUBILO
+
+Code: BW120522, Coordinates: -20.151, 25.89
+
+#### MOSETSE
+
+Code: BW120510, Coordinates: -20.151, 25.89
+
+#### NATA
+
+Code: BW120502, Coordinates: -20.151, 25.89
+
+#### NATALE
+
+Code: BW120526, Coordinates: -20.151, 25.89
+
+#### NKANGE
+
+Code: BW120504, Coordinates: -20.151, 25.89
+
+#### NSHAKASHOKWE
+
+Code: BW120512, Coordinates: -20.151, 25.89
+
+#### NSWAZWI
+
+Code: BW120511, Coordinates: -20.151, 25.89
+
+#### SEBINA
+
+Code: BW120513, Coordinates: -20.151, 25.89
+
+#### SEMITWE
+
+Code: BW120534, Coordinates: -20.151, 25.89
+
+#### SENETE
+
+Code: BW120505, Coordinates: -20.151, 25.89
+
+#### SEPAKO
+
+Code: BW120533, Coordinates: -20.151, 25.89
+
+#### SHASHE-MOOKE
+
+Code: BW120528, Coordinates: -20.151, 25.89
+
+#### SHASHE/SEMOTSWANE
+
+Code: BW120527, Coordinates: -20.151, 25.89
+
+#### TONOTA
+
+Code: BW120523, Coordinates: -20.151, 25.89
+
+#### TSHOKATSHAA
+
+Code: BW120538, Coordinates: -20.151, 25.89
+
+#### TUTUME
+
+Code: BW120507, Coordinates: -20.151, 25.89
+
+#### ZOROGA
+
+Code: BW120530, Coordinates: -20.151, 25.89
+

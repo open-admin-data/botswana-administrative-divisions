@@ -1,0 +1,866 @@
+[
+  {
+    "id": "BW120406",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KEDIA",
+      "en": "KEDIA",
+      "slug": "kedia"
+    },
+    "code": {
+      "id": "BW120406",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120411",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KHWEE",
+      "en": "KHWEE",
+      "slug": "khwee"
+    },
+    "code": {
+      "id": "BW120411",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120412",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KUMAGA",
+      "en": "KUMAGA",
+      "slug": "kumaga"
+    },
+    "code": {
+      "id": "BW120412",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120401",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LETLHAKANE",
+      "en": "LETLHAKANE",
+      "slug": "letlhakane"
+    },
+    "code": {
+      "id": "BW120401",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120410",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAKALAMABEDI",
+      "en": "MAKALAMABEDI",
+      "slug": "makalamabedi"
+    },
+    "code": {
+      "id": "BW120410",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120414",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMADIKOLA",
+      "en": "MMADIKOLA",
+      "slug": "mmadikola"
+    },
+    "code": {
+      "id": "BW120414",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120403",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMATSHUMO",
+      "en": "MMATSHUMO",
+      "slug": "mmatshumo"
+    },
+    "code": {
+      "id": "BW120403",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120415",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKOBOXANE",
+      "en": "MOKOBOXANE",
+      "slug": "mokoboxane"
+    },
+    "code": {
+      "id": "BW120415",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120404",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOPIPI",
+      "en": "MOPIPI",
+      "slug": "mopipi"
+    },
+    "code": {
+      "id": "BW120404",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120409",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOREOMAOTO",
+      "en": "MOREOMAOTO",
+      "slug": "moreomaoto"
+    },
+    "code": {
+      "id": "BW120409",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120402",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOSU",
+      "en": "MOSU",
+      "slug": "mosu"
+    },
+    "code": {
+      "id": "BW120402",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120413",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOTOPI",
+      "en": "MOTOPI",
+      "slug": "motopi"
+    },
+    "code": {
+      "id": "BW120413",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120408",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TOROMOJA",
+      "en": "TOROMOJA",
+      "slug": "toromoja"
+    },
+    "code": {
+      "id": "BW120408",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120407",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSIENYANE/RAKOPS",
+      "en": "TSIENYANE/RAKOPS",
+      "slug": "tsienyanerakops"
+    },
+    "code": {
+      "id": "BW120407",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120416",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "XERE",
+      "en": "XERE",
+      "slug": "xere"
+    },
+    "code": {
+      "id": "BW120416",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120405",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "XHUMO",
+      "en": "XHUMO",
+      "slug": "xhumo"
+    },
+    "code": {
+      "id": "BW120405",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1204",
+      "level": 2,
+      "name": {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1204",
+        "level": 2,
+        "name": {
+          "local": "BOTETI",
+          "en": "BOTETI",
+          "slug": "boteti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

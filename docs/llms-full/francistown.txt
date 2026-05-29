@@ -1,0 +1,17 @@
+# FRANCISTOWN — Botswana Administrative Divisions
+
+> 1 sub-districts, 1 localitys
+> Code: BW02
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### FRANCISTOWN
+
+Code: BW0201
+Localitys: 1
+
+#### FRANCISTOWN
+
+Code: BW020101
+

@@ -1,0 +1,74 @@
+# NORTH EAST
+
+[Home](../../../) &gt; [NORTH EAST](../) > **NORTH EAST**
+
+NORTH EAST is a sub-district in Botswana, under NORTH EAST.
+
+## Overview
+
+| Item | Details |
+|------|---------|
+| Localitys | 45 |
+| Code | BW1301 |
+| Coordinates | -21.017, 27.614 |
+| Parent | NORTH EAST |
+
+## Localitys
+
+| # | Name | Coordinates | Code |
+|---|------|-------------|------|
+| 1 | BOTALAOTE | -21.017, 27.614 | BW130134 |
+| 2 | BUTALE | -21.017, 27.614 | BW130129 |
+| 3 | DITLADI | -21.017, 27.614 | BW130133 |
+| 4 | GAMBULE | -21.017, 27.614 | BW130102 |
+| 5 | GULUBANE | -21.017, 27.614 | BW130103 |
+| 6 | GUNGWE | -21.017, 27.614 | BW130104 |
+| 7 | HASKINS FARM | -21.017, 27.614 | BW130144 |
+| 8 | JACKALAS 1 | -21.017, 27.614 | BW130105 |
+| 9 | JACKALAS 2 | -21.017, 27.614 | BW130106 |
+| 10 | JOHANNES KACHEJOHN | -21.017, 27.614 | BW130145 |
+| 11 | KALAKAMATI | -21.017, 27.614 | BW130107 |
+| 12 | KGARI | -21.017, 27.614 | BW130139 |
+| 13 | LETSHOLATHEBE | -21.017, 27.614 | BW130108 |
+| 14 | MABUDZANE | -21.017, 27.614 | BW130141 |
+| 15 | MAKALENG | -21.017, 27.614 | BW130109 |
+| 16 | MAMBO | -21.017, 27.614 | BW130111 |
+| 17 | MAPOKA | -21.017, 27.614 | BW130112 |
+| 18 | MASINGWANENG | -21.017, 27.614 | BW130113 |
+| 19 | MASUKWANE | -21.017, 27.614 | BW130130 |
+| 20 | MASUNGA | -21.017, 27.614 | BW130114 |
+| 21 | MATENGE | -21.017, 27.614 | BW130136 |
+| 22 | MATOPI | -21.017, 27.614 | BW130142 |
+| 23 | MATSHELAGABEDI | -21.017, 27.614 | BW130132 |
+| 24 | MATSILOJE | -21.017, 27.614 | BW130115 |
+| 25 | MBALAMBI | -21.017, 27.614 | BW130101 |
+| 26 | MOROKA | -21.017, 27.614 | BW130116 |
+| 27 | MOSOJANE | -21.017, 27.614 | BW130117 |
+| 28 | MOWANA | -21.017, 27.614 | BW130140 |
+| 29 | MULAMBAKWENA | -21.017, 27.614 | BW130110 |
+| 30 | NLAKHWANE | -21.017, 27.614 | BW130118 |
+| 31 | PATAYAMATEBELE | -21.017, 27.614 | BW130143 |
+| 32 | POLE | -21.017, 27.614 | BW130138 |
+| 33 | RAMOKGWEBANA | -21.017, 27.614 | BW130119 |
+| 34 | SECHELE | -21.017, 27.614 | BW130120 |
+| 35 | SEKAKANGWE | -21.017, 27.614 | BW130121 |
+| 36 | SENYAWE | -21.017, 27.614 | BW130122 |
+| 37 | SHASHE BRIDGE | -21.017, 27.614 | BW130131 |
+| 38 | SIVIYA | -21.017, 27.614 | BW130123 |
+| 39 | TATI SIDING | -21.017, 27.614 | BW130124 |
+| 40 | THEMASHANGA | -21.017, 27.614 | BW130125 |
+| 41 | TOTENG | -21.017, 27.614 | BW130135 |
+| 42 | TSAMAYA | -21.017, 27.614 | BW130126 |
+| 43 | TSHESEBE | -21.017, 27.614 | BW130127 |
+| 44 | VUKWI | -21.017, 27.614 | BW130137 |
+| 45 | ZWENSHAMBE | -21.017, 27.614 | BW130128 |
+
+## Data Files
+
+- [sub_district.json](sub_district.json) — Sub-district metadata
+- [locality.json](locality.json) — All localitys (JSON)
+- [locality.csv](locality.csv) — CSV format
+
+---
+
+<- Back to [NORTH EAST](../)

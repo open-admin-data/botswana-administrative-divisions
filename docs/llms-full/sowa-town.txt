@@ -1,0 +1,17 @@
+# SOWA TOWN — Botswana Administrative Divisions
+
+> 1 sub-districts, 1 localitys
+> Code: BW07
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### SOWA TOWN
+
+Code: BW0701
+Localitys: 1
+
+#### SOWA TOWN
+
+Code: BW070101
+

@@ -1,0 +1,30 @@
+{
+  "id": "BW02",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "FRANCISTOWN",
+    "en": "FRANCISTOWN",
+    "slug": "francistown"
+  },
+  "code": {
+    "id": "BW02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 1,
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,17 @@
+# SELIBE PHIKWE — Botswana Administrative Divisions
+
+> 1 sub-districts, 1 localitys
+> Code: BW04
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### SELIBE PHIKWE
+
+Code: BW0401
+Localitys: 1
+
+#### SELIBE PHIKWE
+
+Code: BW040101
+

@@ -1,0 +1,232 @@
+# NORTH WEST — Botswana Administrative Divisions
+
+> 3 sub-districts, 52 localitys
+> Code: BW14
+> Coordinates: -21.017, 27.614
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### NGAMILAND DELTA
+
+Code: BW1403, Coordinates: -19.499, 22.101
+Localitys: 1
+
+#### NGAMILAND DELTA
+
+Code: BW140301, Coordinates: -19.499, 22.101
+
+### NGAMILAND EAST
+
+Code: BW1401, Coordinates: -19.498, 23.855
+Localitys: 19
+
+#### BODIBENG
+
+Code: BW140115, Coordinates: -19.498, 23.855
+
+#### BOTLHATLOGO
+
+Code: BW140116, Coordinates: -19.498, 23.855
+
+#### CHANOGA
+
+Code: BW140114, Coordinates: -19.498, 23.855
+
+#### HABU
+
+Code: BW140119, Coordinates: -19.498, 23.855
+
+#### KARENG
+
+Code: BW140107, Coordinates: -19.498, 23.855
+
+#### KGAKGE/MAKAKUNG
+
+Code: BW140118, Coordinates: -19.498, 23.855
+
+#### KOMANA
+
+Code: BW140111, Coordinates: -19.498, 23.855
+
+#### MABABE
+
+Code: BW140113, Coordinates: -19.498, 23.855
+
+#### MAKALAMABEDI
+
+Code: BW140102, Coordinates: -19.498, 23.855
+
+#### MATLAPANA
+
+Code: BW140109, Coordinates: -19.498, 23.855
+
+#### MATSAUDI/SAKAPNAE
+
+Code: BW140108, Coordinates: -19.498, 23.855
+
+#### MAUN
+
+Code: BW140101, Coordinates: -19.498, 23.855
+
+#### PHUDUHUDU
+
+Code: BW140110, Coordinates: -19.498, 23.855
+
+#### SANKUYO
+
+Code: BW140112, Coordinates: -19.498, 23.855
+
+#### SEHITHWA
+
+Code: BW140106, Coordinates: -19.498, 23.855
+
+#### SEMBOYO
+
+Code: BW140117, Coordinates: -19.498, 23.855
+
+#### SHOROBE
+
+Code: BW140103, Coordinates: -19.498, 23.855
+
+#### TOTENG
+
+Code: BW140104, Coordinates: -19.498, 23.855
+
+#### TSAO
+
+Code: BW140105, Coordinates: -19.498, 23.855
+
+### NGAMILAND WEST
+
+Code: BW1402, Coordinates: -19.499, 22.101
+Localitys: 32
+
+#### BEETSHA
+
+Code: BW140203, Coordinates: -19.499, 22.101
+
+#### CHUKUMUCHU
+
+Code: BW140229, Coordinates: -19.499, 22.101
+
+#### ERETSHA
+
+Code: BW140228, Coordinates: -19.499, 22.101
+
+#### ETSHA 1
+
+Code: BW140231, Coordinates: -19.499, 22.101
+
+#### ETSHA 13
+
+Code: BW140216, Coordinates: -19.499, 22.101
+
+#### ETSHA 6
+
+Code: BW140209, Coordinates: -19.499, 22.101
+
+#### GANI
+
+Code: BW140218, Coordinates: -19.499, 22.101
+
+#### GONUTSUGA
+
+Code: BW140204, Coordinates: -19.499, 22.101
+
+#### GUDINGWA
+
+Code: BW140230, Coordinates: -19.499, 22.101
+
+#### GUMARE
+
+Code: BW140220, Coordinates: -19.499, 22.101
+
+#### IKOGA
+
+Code: BW140210, Coordinates: -19.499, 22.101
+
+#### KAJAJA
+
+Code: BW140232, Coordinates: -19.499, 22.101
+
+#### KAUXWHI
+
+Code: BW140208, Coordinates: -19.499, 22.101
+
+#### MOGOMOTHO
+
+Code: BW140227, Coordinates: -19.499, 22.101
+
+#### MOHEMBO EAST
+
+Code: BW140222, Coordinates: -19.499, 22.101
+
+#### MOHEMBO WEST
+
+Code: BW140215, Coordinates: -19.499, 22.101
+
+#### MOKGACHA
+
+Code: BW140205, Coordinates: -19.499, 22.101
+
+#### NGARANGE
+
+Code: BW140202, Coordinates: -19.499, 22.101
+
+#### NOKANENG
+
+Code: BW140217, Coordinates: -19.499, 22.101
+
+#### NXAMASERE
+
+Code: BW140212, Coordinates: -19.499, 22.101
+
+#### NXAUNXAU
+
+Code: BW140214, Coordinates: -19.499, 22.101
+
+#### QANGWA
+
+Code: BW140206, Coordinates: -19.499, 22.101
+
+#### SAMOCHEMA
+
+Code: BW140225, Coordinates: -19.499, 22.101
+
+#### SEKONDOMBORO
+
+Code: BW140224, Coordinates: -19.499, 22.101
+
+#### SEPOPA
+
+Code: BW140211, Coordinates: -19.499, 22.101
+
+#### SERONGA
+
+Code: BW140201, Coordinates: -19.499, 22.101
+
+#### SHAKAWE
+
+Code: BW140213, Coordinates: -19.499, 22.101
+
+#### TOBERE
+
+Code: BW140223, Coordinates: -19.499, 22.101
+
+#### TUBU
+
+Code: BW140219, Coordinates: -19.499, 22.101
+
+#### XAKAO
+
+Code: BW140207, Coordinates: -19.499, 22.101
+
+#### XAXA
+
+Code: BW140221, Coordinates: -19.499, 22.101
+
+#### XHAUGA
+
+Code: BW140226, Coordinates: -19.499, 22.101
+

@@ -1,0 +1,30 @@
+{
+  "id": "BW05",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "ORAPA",
+    "en": "ORAPA",
+    "slug": "orapa"
+  },
+  "code": {
+    "id": "BW05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 1,
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

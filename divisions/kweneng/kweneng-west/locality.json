@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "BW100203",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BOTLHAPATLOU",
+      "en": "BOTLHAPATLOU",
+      "slug": "botlhapatlou"
+    },
+    "code": {
+      "id": "BW100203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100224",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DIPHUDUHUDU",
+      "en": "DIPHUDUHUDU",
+      "slug": "diphuduhudu"
+    },
+    "code": {
+      "id": "BW100224",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100204",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DITSHEGWANE",
+      "en": "DITSHEGWANE",
+      "slug": "ditshegwane"
+    },
+    "code": {
+      "id": "BW100204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100205",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DUTLWE",
+      "en": "DUTLWE",
+      "slug": "dutlwe"
+    },
+    "code": {
+      "id": "BW100205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100223",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KAUDWANE",
+      "en": "KAUDWANE",
+      "slug": "kaudwane"
+    },
+    "code": {
+      "id": "BW100223",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100207",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KHUDUMELAPYE",
+      "en": "KHUDUMELAPYE",
+      "slug": "khudumelapye"
+    },
+    "code": {
+      "id": "BW100207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100221",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KOTOLANAME",
+      "en": "KOTOLANAME",
+      "slug": "kotolaname"
+    },
+    "code": {
+      "id": "BW100221",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100201",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LETLHAKENG",
+      "en": "LETLHAKENG",
+      "slug": "letlhakeng"
+    },
+    "code": {
+      "id": "BW100201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100218",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MABOANE",
+      "en": "MABOANE",
+      "slug": "maboane"
+    },
+    "code": {
+      "id": "BW100218",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100217",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MALWELWE",
+      "en": "MALWELWE",
+      "slug": "malwelwe"
+    },
+    "code": {
+      "id": "BW100217",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100209",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MANTSHWABISI",
+      "en": "MANTSHWABISI",
+      "slug": "mantshwabisi"
+    },
+    "code": {
+      "id": "BW100209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100225",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MARATSHWANE",
+      "en": "MARATSHWANE",
+      "slug": "maratshwane"
+    },
+    "code": {
+      "id": "BW100225",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100222",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "METSIBOTLHOKO",
+      "en": "METSIBOTLHOKO",
+      "slug": "metsibotlhoko"
+    },
+    "code": {
+      "id": "BW100222",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100216",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MONWANE",
+      "en": "MONWANE",
+      "slug": "monwane"
+    },
+    "code": {
+      "id": "BW100216",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100206",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOSHAWENG",
+      "en": "MOSHAWENG",
+      "slug": "moshaweng"
+    },
+    "code": {
+      "id": "BW100206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100210",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOTOKWE",
+      "en": "MOTOKWE",
+      "slug": "motokwe"
+    },
+    "code": {
+      "id": "BW100210",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100211",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NGWARE",
+      "en": "NGWARE",
+      "slug": "ngware"
+    },
+    "code": {
+      "id": "BW100211",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100212",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SALAJWE",
+      "en": "SALAJWE",
+      "slug": "salajwe"
+    },
+    "code": {
+      "id": "BW100212",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100208",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SERINANE",
+      "en": "SERINANE",
+      "slug": "serinane"
+    },
+    "code": {
+      "id": "BW100208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100219",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SESUNG",
+      "en": "SESUNG",
+      "slug": "sesung"
+    },
+    "code": {
+      "id": "BW100219",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100220",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SORILATHOLO",
+      "en": "SORILATHOLO",
+      "slug": "sorilatholo"
+    },
+    "code": {
+      "id": "BW100220",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100213",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TAKATOKWANE",
+      "en": "TAKATOKWANE",
+      "slug": "takatokwane"
+    },
+    "code": {
+      "id": "BW100213",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100202",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "THEBEPHATSHWA",
+      "en": "THEBEPHATSHWA",
+      "slug": "thebephatshwa"
+    },
+    "code": {
+      "id": "BW100202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100214",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSETSENG",
+      "en": "TSETSENG",
+      "slug": "tsetseng"
+    },
+    "code": {
+      "id": "BW100214",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW100215",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSWAANE",
+      "en": "TSWAANE",
+      "slug": "tswaane"
+    },
+    "code": {
+      "id": "BW100215",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1002",
+      "level": 2,
+      "name": {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW10",
+        "level": 1,
+        "name": {
+          "local": "KWENENG",
+          "en": "KWENENG",
+          "slug": "kweneng"
+        }
+      },
+      {
+        "id": "BW1002",
+        "level": 2,
+        "name": {
+          "local": "KWENENG WEST",
+          "en": "KWENENG WEST",
+          "slug": "kweneng-west"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.775",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

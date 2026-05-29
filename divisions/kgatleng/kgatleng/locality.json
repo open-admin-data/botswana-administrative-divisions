@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "BW110115",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ARTISIA",
+      "en": "ARTISIA",
+      "slug": "artisia"
+    },
+    "code": {
+      "id": "BW110115",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110104",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BOKAA",
+      "en": "BOKAA",
+      "slug": "bokaa"
+    },
+    "code": {
+      "id": "BW110104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110120",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DIKGONNYE",
+      "en": "DIKGONNYE",
+      "slug": "dikgonnye"
+    },
+    "code": {
+      "id": "BW110120",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110122",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DIKWIDIDI",
+      "en": "DIKWIDIDI",
+      "slug": "dikwididi"
+    },
+    "code": {
+      "id": "BW110122",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110119",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KGOMODIATSHABA",
+      "en": "KGOMODIATSHABA",
+      "slug": "kgomodiatshaba"
+    },
+    "code": {
+      "id": "BW110119",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110121",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KHURUTSHE",
+      "en": "KHURUTSHE",
+      "slug": "khurutshe"
+    },
+    "code": {
+      "id": "BW110121",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110117",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LESHIBITSE",
+      "en": "LESHIBITSE",
+      "slug": "leshibitse"
+    },
+    "code": {
+      "id": "BW110117",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110109",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MABALANE",
+      "en": "MABALANE",
+      "slug": "mabalane"
+    },
+    "code": {
+      "id": "BW110109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110113",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MALOLWANE",
+      "en": "MALOLWANE",
+      "slug": "malolwane"
+    },
+    "code": {
+      "id": "BW110113",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110116",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MALOTWANA SIDING",
+      "en": "MALOTWANA SIDING",
+      "slug": "malotwana-siding"
+    },
+    "code": {
+      "id": "BW110116",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110106",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATEBELENG",
+      "en": "MATEBELENG",
+      "slug": "matebeleng"
+    },
+    "code": {
+      "id": "BW110106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110111",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMATHUBUDUKWANE",
+      "en": "MMATHUBUDUKWANE",
+      "slug": "mmathubudukwane"
+    },
+    "code": {
+      "id": "BW110111",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOCHUDI",
+      "en": "MOCHUDI",
+      "slug": "mochudi"
+    },
+    "code": {
+      "id": "BW110101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110108",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MODIPANE",
+      "en": "MODIPANE",
+      "slug": "modipane"
+    },
+    "code": {
+      "id": "BW110108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110105",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MORWA",
+      "en": "MORWA",
+      "slug": "morwa"
+    },
+    "code": {
+      "id": "BW110105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110114",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "OLIPHANTS DRIFT",
+      "en": "OLIPHANTS DRIFT",
+      "slug": "oliphants-drift"
+    },
+    "code": {
+      "id": "BW110114",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110107",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "OODI",
+      "en": "OODI",
+      "slug": "oodi"
+    },
+    "code": {
+      "id": "BW110107",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110102",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PILANE STATION",
+      "en": "PILANE STATION",
+      "slug": "pilane-station"
+    },
+    "code": {
+      "id": "BW110102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110112",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RAMONAKA",
+      "en": "RAMONAKA",
+      "slug": "ramonaka"
+    },
+    "code": {
+      "id": "BW110112",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110118",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RAMOTLABAKI",
+      "en": "RAMOTLABAKI",
+      "slug": "ramotlabaki"
+    },
+    "code": {
+      "id": "BW110118",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110103",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RASESA",
+      "en": "RASESA",
+      "slug": "rasesa"
+    },
+    "code": {
+      "id": "BW110103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW110110",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SIKWANE",
+      "en": "SIKWANE",
+      "slug": "sikwane"
+    },
+    "code": {
+      "id": "BW110110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1101",
+      "level": 2,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW11",
+        "level": 1,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      },
+      {
+        "id": "BW1101",
+        "level": 2,
+        "name": {
+          "local": "KGATLENG",
+          "en": "KGATLENG",
+          "slug": "kgatleng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.121",
+      "lon": "26.42"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

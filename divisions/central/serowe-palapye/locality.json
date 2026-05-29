@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "BW120111",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DILORO",
+      "en": "DILORO",
+      "slug": "diloro"
+    },
+    "code": {
+      "id": "BW120111",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120142",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DIMAJWE",
+      "en": "DIMAJWE",
+      "slug": "dimajwe"
+    },
+    "code": {
+      "id": "BW120142",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120131",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GAMABUO",
+      "en": "GAMABUO",
+      "slug": "gamabuo"
+    },
+    "code": {
+      "id": "BW120131",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120140",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GOJWANE",
+      "en": "GOJWANE",
+      "slug": "gojwane"
+    },
+    "code": {
+      "id": "BW120140",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120121",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GOO-SEKGWENG",
+      "en": "GOO-SEKGWENG",
+      "slug": "goo-sekgweng"
+    },
+    "code": {
+      "id": "BW120121",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120120",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GOOTAU",
+      "en": "GOOTAU",
+      "slug": "gootau"
+    },
+    "code": {
+      "id": "BW120120",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120108",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KGAGODI",
+      "en": "KGAGODI",
+      "slug": "kgagodi"
+    },
+    "code": {
+      "id": "BW120108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120103",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LECHENG",
+      "en": "LECHENG",
+      "slug": "lecheng"
+    },
+    "code": {
+      "id": "BW120103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120116",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LERALA",
+      "en": "LERALA",
+      "slug": "lerala"
+    },
+    "code": {
+      "id": "BW120116",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120112",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LESENEPOLE/MATOLWANE",
+      "en": "LESENEPOLE/MATOLWANE",
+      "slug": "lesenepolematolwane"
+    },
+    "code": {
+      "id": "BW120112",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120125",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MABELEAPUDI",
+      "en": "MABELEAPUDI",
+      "slug": "mabeleapudi"
+    },
+    "code": {
+      "id": "BW120125",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120143",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAJWANAADIPITSE",
+      "en": "MAJWANAADIPITSE",
+      "slug": "majwanaadipitse"
+    },
+    "code": {
+      "id": "BW120143",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120117",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAJWANENG",
+      "en": "MAJWANENG",
+      "slug": "majwaneng"
+    },
+    "code": {
+      "id": "BW120117",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120105",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MALAKA",
+      "en": "MALAKA",
+      "slug": "malaka"
+    },
+    "code": {
+      "id": "BW120105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120136",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MALATSWAI",
+      "en": "MALATSWAI",
+      "slug": "malatswai"
+    },
+    "code": {
+      "id": "BW120136",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120141",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MANALEDI",
+      "en": "MANALEDI",
+      "slug": "manaledi"
+    },
+    "code": {
+      "id": "BW120141",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120122",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATLHAKOLA",
+      "en": "MATLHAKOLA",
+      "slug": "matlhakola"
+    },
+    "code": {
+      "id": "BW120122",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120109",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAUNATLALA",
+      "en": "MAUNATLALA",
+      "slug": "maunatlala"
+    },
+    "code": {
+      "id": "BW120109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120127",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMASHORO",
+      "en": "MMASHORO",
+      "slug": "mmashoro"
+    },
+    "code": {
+      "id": "BW120127",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120119",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOENG",
+      "en": "MOENG",
+      "slug": "moeng"
+    },
+    "code": {
+      "id": "BW120119",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120106",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOGAPI",
+      "en": "MOGAPI",
+      "slug": "mogapi"
+    },
+    "code": {
+      "id": "BW120106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120107",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOGAPINYANA",
+      "en": "MOGAPINYANA",
+      "slug": "mogapinyana"
+    },
+    "code": {
+      "id": "BW120107",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120133",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOGOME",
+      "en": "MOGOME",
+      "slug": "mogome"
+    },
+    "code": {
+      "id": "BW120133",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120128",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOGOROSI",
+      "en": "MOGOROSI",
+      "slug": "mogorosi"
+    },
+    "code": {
+      "id": "BW120128",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120130",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOIYABANA",
+      "en": "MOIYABANA",
+      "slug": "moiyabana"
+    },
+    "code": {
+      "id": "BW120130",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120134",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKGWARE",
+      "en": "MOKGWARE",
+      "slug": "mokgware"
+    },
+    "code": {
+      "id": "BW120134",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120137",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKHUNGWANA",
+      "en": "MOKHUNGWANA",
+      "slug": "mokhungwana"
+    },
+    "code": {
+      "id": "BW120137",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120114",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKOKWANA",
+      "en": "MOKOKWANA",
+      "slug": "mokokwana"
+    },
+    "code": {
+      "id": "BW120114",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120104",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOREMI",
+      "en": "MOREMI",
+      "slug": "moremi"
+    },
+    "code": {
+      "id": "BW120104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120139",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOREOMABELE",
+      "en": "MOREOMABELE",
+      "slug": "moreomabele"
+    },
+    "code": {
+      "id": "BW120139",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120113",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOSWEU",
+      "en": "MOSWEU",
+      "slug": "mosweu"
+    },
+    "code": {
+      "id": "BW120113",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120135",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOTSHEGALETAU",
+      "en": "MOTSHEGALETAU",
+      "slug": "motshegaletau"
+    },
+    "code": {
+      "id": "BW120135",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120124",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PAJE",
+      "en": "PAJE",
+      "slug": "paje"
+    },
+    "code": {
+      "id": "BW120124",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120102",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PALAPYE",
+      "en": "PALAPYE",
+      "slug": "palapye"
+    },
+    "code": {
+      "id": "BW120102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120132",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RADISELE",
+      "en": "RADISELE",
+      "slug": "radisele"
+    },
+    "code": {
+      "id": "BW120132",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120118",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RATHOLO",
+      "en": "RATHOLO",
+      "slug": "ratholo"
+    },
+    "code": {
+      "id": "BW120118",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120144",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEHUNOU",
+      "en": "SEHUNOU",
+      "slug": "sehunou"
+    },
+    "code": {
+      "id": "BW120144",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120115",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEOLWANE",
+      "en": "SEOLWANE",
+      "slug": "seolwane"
+    },
+    "code": {
+      "id": "BW120115",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEROWE",
+      "en": "SEROWE",
+      "slug": "serowe"
+    },
+    "code": {
+      "id": "BW120101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120138",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SERULE",
+      "en": "SERULE",
+      "slug": "serule"
+    },
+    "code": {
+      "id": "BW120138",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120110",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TAMASANE",
+      "en": "TAMASANE",
+      "slug": "tamasane"
+    },
+    "code": {
+      "id": "BW120110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120129",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "THABALA",
+      "en": "THABALA",
+      "slug": "thabala"
+    },
+    "code": {
+      "id": "BW120129",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120123",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TOPISI",
+      "en": "TOPISI",
+      "slug": "topisi"
+    },
+    "code": {
+      "id": "BW120123",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120126",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSHIMOYAPULA",
+      "en": "TSHIMOYAPULA",
+      "slug": "tshimoyapula"
+    },
+    "code": {
+      "id": "BW120126",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120145",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TULI",
+      "en": "TULI",
+      "slug": "tuli"
+    },
+    "code": {
+      "id": "BW120145",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1201",
+      "level": 2,
+      "name": {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1201",
+        "level": 2,
+        "name": {
+          "local": "SEROWE PALAPYE",
+          "en": "SEROWE PALAPYE",
+          "slug": "serowe-palapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

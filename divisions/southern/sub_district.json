@@ -1,0 +1,143 @@
+[
+  {
+    "id": "BW0802",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "BAROLONG",
+      "en": "BAROLONG",
+      "slug": "barolong"
+    },
+    "code": {
+      "id": "BW0802",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW08",
+      "level": 1,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 49
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW0803",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "NGWAKETSE WEST",
+      "en": "NGWAKETSE WEST",
+      "slug": "ngwaketse-west"
+    },
+    "code": {
+      "id": "BW0803",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW08",
+      "level": 1,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.004",
+      "lon": "24.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW0801",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "SOUTHERN",
+      "en": "SOUTHERN",
+      "slug": "southern"
+    },
+    "code": {
+      "id": "BW0801",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW08",
+      "level": 1,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

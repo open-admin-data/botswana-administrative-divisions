@@ -1,0 +1,434 @@
+[
+  {
+    "id": "BW090107",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DOORN LAAGTE",
+      "en": "DOORN LAAGTE",
+      "slug": "doorn-laagte"
+    },
+    "code": {
+      "id": "BW090107",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0901",
+      "level": 2,
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW09",
+        "level": 1,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      },
+      {
+        "id": "BW0901",
+        "level": 2,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW090108",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "HILDAVALE",
+      "en": "HILDAVALE",
+      "slug": "hildavale"
+    },
+    "code": {
+      "id": "BW090108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0901",
+      "level": 2,
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW09",
+        "level": 1,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      },
+      {
+        "id": "BW0901",
+        "level": 2,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW090106",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LOBATSE ESTATES",
+      "en": "LOBATSE ESTATES",
+      "slug": "lobatse-estates"
+    },
+    "code": {
+      "id": "BW090106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0901",
+      "level": 2,
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW09",
+        "level": 1,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      },
+      {
+        "id": "BW0901",
+        "level": 2,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW090104",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOGOBANE",
+      "en": "MOGOBANE",
+      "slug": "mogobane"
+    },
+    "code": {
+      "id": "BW090104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0901",
+      "level": 2,
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW09",
+        "level": 1,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      },
+      {
+        "id": "BW0901",
+        "level": 2,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW090101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "OTSE",
+      "en": "OTSE",
+      "slug": "otse"
+    },
+    "code": {
+      "id": "BW090101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0901",
+      "level": 2,
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW09",
+        "level": 1,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      },
+      {
+        "id": "BW0901",
+        "level": 2,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW090103",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RAMOTSWA",
+      "en": "RAMOTSWA",
+      "slug": "ramotswa"
+    },
+    "code": {
+      "id": "BW090103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0901",
+      "level": 2,
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW09",
+        "level": 1,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      },
+      {
+        "id": "BW0901",
+        "level": 2,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW090102",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RAMOTSWA STATION/TAUNG",
+      "en": "RAMOTSWA STATION/TAUNG",
+      "slug": "ramotswa-stationtaung"
+    },
+    "code": {
+      "id": "BW090102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0901",
+      "level": 2,
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW09",
+        "level": 1,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      },
+      {
+        "id": "BW0901",
+        "level": 2,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW090105",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TLOKWENG",
+      "en": "TLOKWENG",
+      "slug": "tlokweng"
+    },
+    "code": {
+      "id": "BW090105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0901",
+      "level": 2,
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW09",
+        "level": 1,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      },
+      {
+        "id": "BW0901",
+        "level": 2,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

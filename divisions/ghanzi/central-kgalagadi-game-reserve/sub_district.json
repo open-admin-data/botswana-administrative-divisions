@@ -1,0 +1,47 @@
+{
+  "id": "BW1602",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "CENTRAL KGALAGADI GAME RESERVE",
+    "en": "CENTRAL KGALAGADI GAME RESERVE",
+    "slug": "central-kgalagadi-game-reserve"
+  },
+  "code": {
+    "id": "BW1602",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW16",
+    "level": 1,
+    "name": {
+      "local": "GHANZI",
+      "en": "GHANZI",
+      "slug": "ghanzi"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW16",
+      "level": 1,
+      "name": {
+        "local": "GHANZI",
+        "en": "GHANZI",
+        "slug": "ghanzi"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-22.159",
+    "lon": "22.723"
+  },
+  "metadata": {},
+  "source": {}
+}

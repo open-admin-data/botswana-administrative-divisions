@@ -1,0 +1,47 @@
+{
+  "id": "BW1402",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "NGAMILAND WEST",
+    "en": "NGAMILAND WEST",
+    "slug": "ngamiland-west"
+  },
+  "code": {
+    "id": "BW1402",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW14",
+    "level": 1,
+    "name": {
+      "local": "NORTH WEST",
+      "en": "NORTH WEST",
+      "slug": "north-west"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW14",
+      "level": 1,
+      "name": {
+        "local": "NORTH WEST",
+        "en": "NORTH WEST",
+        "slug": "north-west"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 32
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-19.499",
+    "lon": "22.101"
+  },
+  "metadata": {},
+  "source": {}
+}

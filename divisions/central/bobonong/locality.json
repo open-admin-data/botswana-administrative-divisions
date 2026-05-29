@@ -1,0 +1,974 @@
+[
+  {
+    "id": "BW120301",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BOBONONG",
+      "en": "BOBONONG",
+      "slug": "bobonong"
+    },
+    "code": {
+      "id": "BW120301",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120315",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DAMOCHOJENA",
+      "en": "DAMOCHOJENA",
+      "slug": "damochojena"
+    },
+    "code": {
+      "id": "BW120315",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120307",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KOBOJANGO",
+      "en": "KOBOJANGO",
+      "slug": "kobojango"
+    },
+    "code": {
+      "id": "BW120307",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120305",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LENTSWELEMORITI",
+      "en": "LENTSWELEMORITI",
+      "slug": "lentswelemoriti"
+    },
+    "code": {
+      "id": "BW120305",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120308",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LEPOKOLE",
+      "en": "LEPOKOLE",
+      "slug": "lepokole"
+    },
+    "code": {
+      "id": "BW120308",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120312",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MABOLWE",
+      "en": "MABOLWE",
+      "slug": "mabolwe"
+    },
+    "code": {
+      "id": "BW120312",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120304",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATHATHANE",
+      "en": "MATHATHANE",
+      "slug": "mathathane"
+    },
+    "code": {
+      "id": "BW120304",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120313",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMADINARE",
+      "en": "MMADINARE",
+      "slug": "mmadinare"
+    },
+    "code": {
+      "id": "BW120313",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120309",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOLALATAU",
+      "en": "MOLALATAU",
+      "slug": "molalatau"
+    },
+    "code": {
+      "id": "BW120309",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120317",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOLETEMANE",
+      "en": "MOLETEMANE",
+      "slug": "moletemane"
+    },
+    "code": {
+      "id": "BW120317",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120316",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOTLHABANENG",
+      "en": "MOTLHABANENG",
+      "slug": "motlhabaneng"
+    },
+    "code": {
+      "id": "BW120316",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120314",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ROBELELA",
+      "en": "ROBELELA",
+      "slug": "robelela"
+    },
+    "code": {
+      "id": "BW120314",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120311",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEFOPHE",
+      "en": "SEFOPHE",
+      "slug": "sefophe"
+    },
+    "code": {
+      "id": "BW120311",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120306",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEMOLALE",
+      "en": "SEMOLALE",
+      "slug": "semolale"
+    },
+    "code": {
+      "id": "BW120306",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120310",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TOBANE",
+      "en": "TOBANE",
+      "slug": "tobane"
+    },
+    "code": {
+      "id": "BW120310",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120302",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSETSEBJWE",
+      "en": "TSETSEBJWE",
+      "slug": "tsetsebjwe"
+    },
+    "code": {
+      "id": "BW120302",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120303",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSHOKWE",
+      "en": "TSHOKWE",
+      "slug": "tshokwe"
+    },
+    "code": {
+      "id": "BW120303",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120318",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TULI",
+      "en": "TULI",
+      "slug": "tuli"
+    },
+    "code": {
+      "id": "BW120318",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1203",
+      "level": 2,
+      "name": {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1203",
+        "level": 2,
+        "name": {
+          "local": "BOBONONG",
+          "en": "BOBONONG",
+          "slug": "bobonong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "id": "BW14",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "NORTH WEST",
+    "en": "NORTH WEST",
+    "slug": "north-west"
+  },
+  "code": {
+    "id": "BW14",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 3,
+    "locality": 52
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-21.017",
+    "lon": "27.614"
+  },
+  "metadata": {},
+  "source": {}
+}

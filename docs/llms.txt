@@ -1,0 +1,86 @@
+# Botswana Administrative Divisions
+
+> Open dataset of Botswana's administrative hierarchy:
+> 17 districts, 28 sub-districts, 519 localitys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total districts: 17
+- Total sub-districts: 28
+- Total localitys: 519
+- Coordinates: included (all levels)
+- Last updated: 2026-05-29
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/data/all-district.json)
+- [All sub-districts (JSON)](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/data/all-sub_district.json)
+- [All localitys (JSON)](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/data/all-locality.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/data/schema.json)
+
+## Browse by District
+
+- [CENTRAL](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/central/) — 5 sub-districts, 159 localitys
+- [CHOBE](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/chobe/) — 1 sub-districts, 11 localitys
+- [FRANCISTOWN](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/francistown/) — 1 sub-districts, 1 localitys
+- [GABORONE](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/gaborone/) — 1 sub-districts, 1 localitys
+- [GHANZI](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/ghanzi/) — 2 sub-districts, 28 localitys
+- [JWANENG](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/jwaneng/) — 1 sub-districts, 1 localitys
+- [KGALAGADI](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/kgalagadi/) — 2 sub-districts, 36 localitys
+- [KGATLENG](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/kgatleng/) — 1 sub-districts, 22 localitys
+- [KWENENG](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/kweneng/) — 2 sub-districts, 59 localitys
+- [LOBATSE](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/lobatse/) — 1 sub-districts, 1 localitys
+- [NORTH EAST](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/north-east/) — 1 sub-districts, 45 localitys
+- [NORTH WEST](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/north-west/) — 3 sub-districts, 52 localitys
+- [ORAPA](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/orapa/) — 1 sub-districts, 1 localitys
+- [SELIBE PHIKWE](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/selibe-phikwe/) — 1 sub-districts, 1 localitys
+- [SOUTH EAST](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/south-east/) — 1 sub-districts, 8 localitys
+- [SOUTHERN](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/southern/) — 3 sub-districts, 92 localitys
+- [SOWA TOWN](https://github.com/open-admin-data/botswana-administrative-divisions/tree/main/divisions/sowa-town/) — 1 sub-districts, 1 localitys
+
+## Per-District Full Data
+
+- [CENTRAL](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/central.txt)
+- [CHOBE](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/chobe.txt)
+- [FRANCISTOWN](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/francistown.txt)
+- [GABORONE](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/gaborone.txt)
+- [GHANZI](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/ghanzi.txt)
+- [JWANENG](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/jwaneng.txt)
+- [KGALAGADI](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/kgalagadi.txt)
+- [KGATLENG](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/kgatleng.txt)
+- [KWENENG](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/kweneng.txt)
+- [LOBATSE](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/lobatse.txt)
+- [NORTH EAST](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/north-east.txt)
+- [NORTH WEST](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/north-west.txt)
+- [ORAPA](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/orapa.txt)
+- [SELIBE PHIKWE](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/selibe-phikwe.txt)
+- [SOUTH EAST](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/south-east.txt)
+- [SOUTHERN](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/southern.txt)
+- [SOWA TOWN](https://raw.githubusercontent.com/open-admin-data/botswana-administrative-divisions/main/docs/llms-full/sowa-town.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (district), 2 (sub-district), 3 (locality)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Botswana Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/botswana-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "BW020101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "FRANCISTOWN",
+      "en": "FRANCISTOWN",
+      "slug": "francistown"
+    },
+    "code": {
+      "id": "BW020101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0201",
+      "level": 2,
+      "name": {
+        "local": "FRANCISTOWN",
+        "en": "FRANCISTOWN",
+        "slug": "francistown"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW02",
+        "level": 1,
+        "name": {
+          "local": "FRANCISTOWN",
+          "en": "FRANCISTOWN",
+          "slug": "francistown"
+        }
+      },
+      {
+        "id": "BW0201",
+        "level": 2,
+        "name": {
+          "local": "FRANCISTOWN",
+          "en": "FRANCISTOWN",
+          "slug": "francistown"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

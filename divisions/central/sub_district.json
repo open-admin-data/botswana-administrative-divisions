@@ -1,0 +1,237 @@
+[
+  {
+    "id": "BW1203",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "BOBONONG",
+      "en": "BOBONONG",
+      "slug": "bobonong"
+    },
+    "code": {
+      "id": "BW1203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW12",
+      "level": 1,
+      "name": {
+        "local": "CENTRAL",
+        "en": "CENTRAL",
+        "slug": "central"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.054",
+      "lon": "28.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW1204",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "BOTETI",
+      "en": "BOTETI",
+      "slug": "boteti"
+    },
+    "code": {
+      "id": "BW1204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW12",
+      "level": 1,
+      "name": {
+        "local": "CENTRAL",
+        "en": "CENTRAL",
+        "slug": "central"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW1202",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "MAHALAPYE",
+      "en": "MAHALAPYE",
+      "slug": "mahalapye"
+    },
+    "code": {
+      "id": "BW1202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW12",
+      "level": 1,
+      "name": {
+        "local": "CENTRAL",
+        "en": "CENTRAL",
+        "slug": "central"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 38
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW1201",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "SEROWE PALAPYE",
+      "en": "SEROWE PALAPYE",
+      "slug": "serowe-palapye"
+    },
+    "code": {
+      "id": "BW1201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW12",
+      "level": 1,
+      "name": {
+        "local": "CENTRAL",
+        "en": "CENTRAL",
+        "slug": "central"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.992",
+      "lon": "26.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW1205",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "TUTUME",
+      "en": "TUTUME",
+      "slug": "tutume"
+    },
+    "code": {
+      "id": "BW1205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW12",
+      "level": 1,
+      "name": {
+        "local": "CENTRAL",
+        "en": "CENTRAL",
+        "slug": "central"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 42
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

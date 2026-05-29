@@ -1,0 +1,17 @@
+# GABORONE — Botswana Administrative Divisions
+
+> 1 sub-districts, 1 localitys
+> Code: BW01
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### GABORONE
+
+Code: BW0101, Coordinates: -24.777, 25.889
+Localitys: 1
+
+#### GABORONE
+
+Code: BW010101, Coordinates: -24.777, 25.889
+

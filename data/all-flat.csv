@@ -1,0 +1,46 @@
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.district,children_count.sub_district,children_count.locality,zip_codes,geo.lat,geo.lon
+BW01,1,District,District,GABORONE,GABORONE,gaborone,BW01,,,,,,1,1,,,
+BW0101,2,Sub-district,Sub-district,GABORONE,GABORONE,gaborone,BW0101,,BW01,GABORONE,GABORONE,,,1,,-24.777,25.889
+BW02,1,District,District,FRANCISTOWN,FRANCISTOWN,francistown,BW02,,,,,,1,1,,,
+BW0201,2,Sub-district,Sub-district,FRANCISTOWN,FRANCISTOWN,francistown,BW0201,,BW02,FRANCISTOWN,FRANCISTOWN,,,1,,,
+BW03,1,District,District,LOBATSE,LOBATSE,lobatse,BW03,,,,,,1,1,,,
+BW0301,2,Sub-district,Sub-district,LOBATSE,LOBATSE,lobatse,BW0301,,BW03,LOBATSE,LOBATSE,,,1,,,
+BW04,1,District,District,SELIBE PHIKWE,SELIBE PHIKWE,selibe-phikwe,BW04,,,,,,1,1,,,
+BW0401,2,Sub-district,Sub-district,SELIBE PHIKWE,SELIBE PHIKWE,selibe-phikwe,BW0401,,BW04,SELIBE PHIKWE,SELIBE PHIKWE,,,1,,,
+BW05,1,District,District,ORAPA,ORAPA,orapa,BW05,,,,,,1,1,,,
+BW0501,2,Sub-district,Sub-district,ORAPA,ORAPA,orapa,BW0501,,BW05,ORAPA,ORAPA,,,1,,,
+BW06,1,District,District,JWANENG,JWANENG,jwaneng,BW06,,,,,,1,1,,,
+BW0601,2,Sub-district,Sub-district,JWANENG,JWANENG,jwaneng,BW0601,,BW06,JWANENG,JWANENG,,,1,,,
+BW07,1,District,District,SOWA TOWN,SOWA TOWN,sowa-town,BW07,,,,,,1,1,,,
+BW0701,2,Sub-district,Sub-district,SOWA TOWN,SOWA TOWN,sowa-town,BW0701,,BW07,SOWA TOWN,SOWA TOWN,,,1,,,
+BW08,1,District,District,SOUTHERN,SOUTHERN,southern,BW08,,,,,,3,92,,-24.99,25.864
+BW0801,2,Sub-district,Sub-district,SOUTHERN,SOUTHERN,southern,BW0801,,BW08,SOUTHERN,SOUTHERN,,,32,,-25.234,25.678
+BW0802,2,Sub-district,Sub-district,BAROLONG,BAROLONG,barolong,BW0802,,BW08,SOUTHERN,SOUTHERN,,,49,,-25.595,25.411
+BW0803,2,Sub-district,Sub-district,NGWAKETSE WEST,NGWAKETSE WEST,ngwaketse-west,BW0803,,BW08,SOUTHERN,SOUTHERN,,,11,,-25.004,24.966
+BW09,1,District,District,SOUTH EAST,SOUTH EAST,south-east,BW09,,,,,,1,8,,-24.99,25.864
+BW0901,2,Sub-district,Sub-district,SOUTH EAST,SOUTH EAST,south-east,BW0901,,BW09,SOUTH EAST,SOUTH EAST,,,8,,-25.234,25.678
+BW10,1,District,District,KWENENG,KWENENG,kweneng,BW10,,,,,,2,59,,-23.867,24.498
+BW1001,2,Sub-district,Sub-district,KWENENG EAST,KWENENG EAST,kweneng-east,BW1001,,BW10,KWENENG,KWENENG,,,34,,-23.775,25.612
+BW1002,2,Sub-district,Sub-district,KWENENG WEST,KWENENG WEST,kweneng-west,BW1002,,BW10,KWENENG,KWENENG,,,25,,-23.775,25.612
+BW11,1,District,District,KGATLENG,KGATLENG,kgatleng,BW11,,,,,,1,22,,-24.134,26.425
+BW1101,2,Sub-district,Sub-district,KGATLENG,KGATLENG,kgatleng,BW1101,,BW11,KGATLENG,KGATLENG,,,22,,-24.121,26.42
+BW12,1,District,District,CENTRAL,CENTRAL,central,BW12,,,,,,5,159,,-21.481,26.63
+BW1201,2,Sub-district,Sub-district,SEROWE PALAPYE,SEROWE PALAPYE,serowe-palapye,BW1201,,BW12,CENTRAL,CENTRAL,,,45,,-21.992,26.47
+BW1202,2,Sub-district,Sub-district,MAHALAPYE,MAHALAPYE,mahalapye,BW1202,,BW12,CENTRAL,CENTRAL,,,38,,-23.33,26.198
+BW1203,2,Sub-district,Sub-district,BOBONONG,BOBONONG,bobonong,BW1203,,BW12,CENTRAL,CENTRAL,,,18,,-22.054,28.127
+BW1204,2,Sub-district,Sub-district,BOTETI,BOTETI,boteti,BW1204,,BW12,CENTRAL,CENTRAL,,,16,,-21.481,26.63
+BW1205,2,Sub-district,Sub-district,TUTUME,TUTUME,tutume,BW1205,,BW12,CENTRAL,CENTRAL,,,42,,-20.151,25.89
+BW13,1,District,District,NORTH EAST,NORTH EAST,north-east,BW13,,,,,,1,45,,-21.017,27.614
+BW1301,2,Sub-district,Sub-district,NORTH EAST,NORTH EAST,north-east,BW1301,,BW13,NORTH EAST,NORTH EAST,,,45,,-21.017,27.614
+BW14,1,District,District,NORTH WEST,NORTH WEST,north-west,BW14,,,,,,3,52,,-21.017,27.614
+BW1401,2,Sub-district,Sub-district,NGAMILAND EAST,NGAMILAND EAST,ngamiland-east,BW1401,,BW14,NORTH WEST,NORTH WEST,,,19,,-19.498,23.855
+BW1402,2,Sub-district,Sub-district,NGAMILAND WEST,NGAMILAND WEST,ngamiland-west,BW1402,,BW14,NORTH WEST,NORTH WEST,,,32,,-19.499,22.101
+BW1403,2,Sub-district,Sub-district,NGAMILAND DELTA,NGAMILAND DELTA,ngamiland-delta,BW1403,,BW14,NORTH WEST,NORTH WEST,,,1,,-19.499,22.101
+BW15,1,District,District,CHOBE,CHOBE,chobe,BW15,,,,,,1,11,,-18.39,24.935
+BW1501,2,Sub-district,Sub-district,CHOBE,CHOBE,chobe,BW1501,,BW15,CHOBE,CHOBE,,,11,,-18.391,24.936
+BW16,1,District,District,GHANZI,GHANZI,ghanzi,BW16,,,,,,2,28,,-22.159,22.723
+BW1601,2,Sub-district,Sub-district,GHANZI,GHANZI,ghanzi,BW1601,,BW16,GHANZI,GHANZI,,,27,,-22.156,22.718
+BW1602,2,Sub-district,Sub-district,CENTRAL KGALAGADI GAME RESERVE,CENTRAL KGALAGADI GAME RESERVE,central-kgalagadi-game-reserve,BW1602,,BW16,GHANZI,GHANZI,,,1,,-22.159,22.723
+BW17,1,District,District,KGALAGADI,KGALAGADI,kgalagadi,BW17,,,,,,2,36,,-25.112,22.253
+BW1701,2,Sub-district,Sub-district,KGALAGADI SOUTH,KGALAGADI SOUTH,kgalagadi-south,BW1701,,BW17,KGALAGADI,KGALAGADI,,,22,,-25.112,22.253
+BW1702,2,Sub-district,Sub-district,KGALAGADI NORTH,KGALAGADI NORTH,kgalagadi-north,BW1702,,BW17,KGALAGADI,KGALAGADI,,,14,,-25.112,22.253

@@ -1,0 +1,163 @@
+# KGALAGADI — Botswana Administrative Divisions
+
+> 2 sub-districts, 36 localitys
+> Code: BW17
+> Coordinates: -25.112, 22.253
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### KGALAGADI NORTH
+
+Code: BW1702, Coordinates: -25.112, 22.253
+Localitys: 14
+
+#### HUKUNTSI
+
+Code: BW170203, Coordinates: -25.112, 22.253
+
+#### HUNHUKWE
+
+Code: BW170208, Coordinates: -25.112, 22.253
+
+#### INALEGOLO
+
+Code: BW170213, Coordinates: -25.112, 22.253
+
+#### KANG
+
+Code: BW170201, Coordinates: -25.112, 22.253
+
+#### LEHUTUTU
+
+Code: BW170204, Coordinates: -25.112, 22.253
+
+#### LOKGWABE
+
+Code: BW170205, Coordinates: -25.112, 22.253
+
+#### MAKE
+
+Code: BW170212, Coordinates: -25.112, 22.253
+
+#### MONONG
+
+Code: BW170206, Coordinates: -25.112, 22.253
+
+#### NCAANG
+
+Code: BW170207, Coordinates: -25.112, 22.253
+
+#### NGWATLE
+
+Code: BW170210, Coordinates: -25.112, 22.253
+
+#### PHUDUHUDU
+
+Code: BW170214, Coordinates: -25.112, 22.253
+
+#### TSHANE
+
+Code: BW170202, Coordinates: -25.112, 22.253
+
+#### UKWI
+
+Code: BW170211, Coordinates: -25.112, 22.253
+
+#### ZUTSWA
+
+Code: BW170209, Coordinates: -25.112, 22.253
+
+### KGALAGADI SOUTH
+
+Code: BW1701, Coordinates: -25.112, 22.253
+Localitys: 22
+
+#### BOGOGOBO
+
+Code: BW170107, Coordinates: -25.112, 22.253
+
+#### BOKSPITS
+
+Code: BW170113, Coordinates: -25.112, 22.253
+
+#### BRAY
+
+Code: BW170115, Coordinates: -25.112, 22.253
+
+#### GACHIBANA
+
+Code: BW170110, Coordinates: -25.112, 22.253
+
+#### KHISA
+
+Code: BW170103, Coordinates: -25.112, 22.253
+
+#### KHUIS
+
+Code: BW170109, Coordinates: -25.112, 22.253
+
+#### KHWAWA
+
+Code: BW170118, Coordinates: -25.112, 22.253
+
+#### KOKOTSHA
+
+Code: BW170119, Coordinates: -25.112, 22.253
+
+#### KOLONKWANE
+
+Code: BW170106, Coordinates: -25.112, 22.253
+
+#### MAKOPONG
+
+Code: BW170102, Coordinates: -25.112, 22.253
+
+#### MALESHE
+
+Code: BW170121, Coordinates: -25.112, 22.253
+
+#### MARALALENG
+
+Code: BW170120, Coordinates: -25.112, 22.253
+
+#### MAUBELO
+
+Code: BW170117, Coordinates: -25.112, 22.253
+
+#### MIDDLEPITS
+
+Code: BW170108, Coordinates: -25.112, 22.253
+
+#### MOLOPO FARMS
+
+Code: BW170122, Coordinates: -25.112, 22.253
+
+#### OMAWENENO
+
+Code: BW170104, Coordinates: -25.112, 22.253
+
+#### PHEPHENG/DRAAIHOEK
+
+Code: BW170116, Coordinates: -25.112, 22.253
+
+#### RAPPLES PAN
+
+Code: BW170111, Coordinates: -25.112, 22.253
+
+#### STRUIZENDAM
+
+Code: BW170114, Coordinates: -25.112, 22.253
+
+#### TSABONG
+
+Code: BW170105, Coordinates: -25.112, 22.253
+
+#### VAALHOEK
+
+Code: BW170112, Coordinates: -25.112, 22.253
+
+#### WERDA
+
+Code: BW170101, Coordinates: -25.112, 22.253
+

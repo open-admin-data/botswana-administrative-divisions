@@ -1,0 +1,30 @@
+{
+  "id": "BW17",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "KGALAGADI",
+    "en": "KGALAGADI",
+    "slug": "kgalagadi"
+  },
+  "code": {
+    "id": "BW17",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 2,
+    "locality": 36
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.112",
+    "lon": "22.253"
+  },
+  "metadata": {},
+  "source": {}
+}

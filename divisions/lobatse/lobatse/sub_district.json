@@ -1,0 +1,47 @@
+{
+  "id": "BW0301",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "LOBATSE",
+    "en": "LOBATSE",
+    "slug": "lobatse"
+  },
+  "code": {
+    "id": "BW0301",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW03",
+    "level": 1,
+    "name": {
+      "local": "LOBATSE",
+      "en": "LOBATSE",
+      "slug": "lobatse"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW03",
+      "level": 1,
+      "name": {
+        "local": "LOBATSE",
+        "en": "LOBATSE",
+        "slug": "lobatse"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

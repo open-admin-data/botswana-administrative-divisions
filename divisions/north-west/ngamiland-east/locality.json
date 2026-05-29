@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "BW140115",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BODIBENG",
+      "en": "BODIBENG",
+      "slug": "bodibeng"
+    },
+    "code": {
+      "id": "BW140115",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140116",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BOTLHATLOGO",
+      "en": "BOTLHATLOGO",
+      "slug": "botlhatlogo"
+    },
+    "code": {
+      "id": "BW140116",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140114",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "CHANOGA",
+      "en": "CHANOGA",
+      "slug": "chanoga"
+    },
+    "code": {
+      "id": "BW140114",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140119",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "HABU",
+      "en": "HABU",
+      "slug": "habu"
+    },
+    "code": {
+      "id": "BW140119",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140107",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KARENG",
+      "en": "KARENG",
+      "slug": "kareng"
+    },
+    "code": {
+      "id": "BW140107",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140118",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KGAKGE/MAKAKUNG",
+      "en": "KGAKGE/MAKAKUNG",
+      "slug": "kgakgemakakung"
+    },
+    "code": {
+      "id": "BW140118",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140111",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KOMANA",
+      "en": "KOMANA",
+      "slug": "komana"
+    },
+    "code": {
+      "id": "BW140111",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140113",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MABABE",
+      "en": "MABABE",
+      "slug": "mababe"
+    },
+    "code": {
+      "id": "BW140113",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140102",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAKALAMABEDI",
+      "en": "MAKALAMABEDI",
+      "slug": "makalamabedi"
+    },
+    "code": {
+      "id": "BW140102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140109",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATLAPANA",
+      "en": "MATLAPANA",
+      "slug": "matlapana"
+    },
+    "code": {
+      "id": "BW140109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140108",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATSAUDI/SAKAPNAE",
+      "en": "MATSAUDI/SAKAPNAE",
+      "slug": "matsaudisakapnae"
+    },
+    "code": {
+      "id": "BW140108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAUN",
+      "en": "MAUN",
+      "slug": "maun"
+    },
+    "code": {
+      "id": "BW140101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140110",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PHUDUHUDU",
+      "en": "PHUDUHUDU",
+      "slug": "phuduhudu"
+    },
+    "code": {
+      "id": "BW140110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140112",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SANKUYO",
+      "en": "SANKUYO",
+      "slug": "sankuyo"
+    },
+    "code": {
+      "id": "BW140112",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140106",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEHITHWA",
+      "en": "SEHITHWA",
+      "slug": "sehithwa"
+    },
+    "code": {
+      "id": "BW140106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140117",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEMBOYO",
+      "en": "SEMBOYO",
+      "slug": "semboyo"
+    },
+    "code": {
+      "id": "BW140117",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140103",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SHOROBE",
+      "en": "SHOROBE",
+      "slug": "shorobe"
+    },
+    "code": {
+      "id": "BW140103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140104",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TOTENG",
+      "en": "TOTENG",
+      "slug": "toteng"
+    },
+    "code": {
+      "id": "BW140104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW140105",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSAO",
+      "en": "TSAO",
+      "slug": "tsao"
+    },
+    "code": {
+      "id": "BW140105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1401",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1401",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND EAST",
+          "en": "NGAMILAND EAST",
+          "slug": "ngamiland-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.498",
+      "lon": "23.855"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

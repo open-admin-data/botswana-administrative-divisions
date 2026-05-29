@@ -1,0 +1,47 @@
+{
+  "id": "BW0701",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "SOWA TOWN",
+    "en": "SOWA TOWN",
+    "slug": "sowa-town"
+  },
+  "code": {
+    "id": "BW0701",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW07",
+    "level": 1,
+    "name": {
+      "local": "SOWA TOWN",
+      "en": "SOWA TOWN",
+      "slug": "sowa-town"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW07",
+      "level": 1,
+      "name": {
+        "local": "SOWA TOWN",
+        "en": "SOWA TOWN",
+        "slug": "sowa-town"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

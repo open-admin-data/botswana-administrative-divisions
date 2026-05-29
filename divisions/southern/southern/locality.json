@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "BW080132",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BETESANKWE",
+      "en": "BETESANKWE",
+      "slug": "betesankwe"
+    },
+    "code": {
+      "id": "BW080132",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080121",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DIABO",
+      "en": "DIABO",
+      "slug": "diabo"
+    },
+    "code": {
+      "id": "BW080121",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080120",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DIPOTSANA",
+      "en": "DIPOTSANA",
+      "slug": "dipotsana"
+    },
+    "code": {
+      "id": "BW080120",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080104",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GASITA",
+      "en": "GASITA",
+      "slug": "gasita"
+    },
+    "code": {
+      "id": "BW080104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KANYE",
+      "en": "KANYE",
+      "slug": "kanye"
+    },
+    "code": {
+      "id": "BW080101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080108",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KGOMOKASITWA",
+      "en": "KGOMOKASITWA",
+      "slug": "kgomokasitwa"
+    },
+    "code": {
+      "id": "BW080108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080106",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LEFOKO",
+      "en": "LEFOKO",
+      "slug": "lefoko"
+    },
+    "code": {
+      "id": "BW080106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080111",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LEKGOLOBOTLO",
+      "en": "LEKGOLOBOTLO",
+      "slug": "lekgolobotlo"
+    },
+    "code": {
+      "id": "BW080111",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080105",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LOROLWANA",
+      "en": "LOROLWANA",
+      "slug": "lorolwana"
+    },
+    "code": {
+      "id": "BW080105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080113",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LOTLHAKANE",
+      "en": "LOTLHAKANE",
+      "slug": "lotlhakane"
+    },
+    "code": {
+      "id": "BW080113",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080103",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LOTLHAKANE WEST",
+      "en": "LOTLHAKANE WEST",
+      "slug": "lotlhakane-west"
+    },
+    "code": {
+      "id": "BW080103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080116",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAGOTLHWANE",
+      "en": "MAGOTLHWANE",
+      "slug": "magotlhwane"
+    },
+    "code": {
+      "id": "BW080116",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080118",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MANYANA",
+      "en": "MANYANA",
+      "slug": "manyana"
+    },
+    "code": {
+      "id": "BW080118",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080119",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAOKANE",
+      "en": "MAOKANE",
+      "slug": "maokane"
+    },
+    "code": {
+      "id": "BW080119",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080131",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOGONYE",
+      "en": "MOGONYE",
+      "slug": "mogonye"
+    },
+    "code": {
+      "id": "BW080131",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080110",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKHOMBA",
+      "en": "MOKHOMBA",
+      "slug": "mokhomba"
+    },
+    "code": {
+      "id": "BW080110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080122",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOLAPOWABOJANG",
+      "en": "MOLAPOWABOJANG",
+      "slug": "molapowabojang"
+    },
+    "code": {
+      "id": "BW080122",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080124",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOSHANENG",
+      "en": "MOSHANENG",
+      "slug": "moshaneng"
+    },
+    "code": {
+      "id": "BW080124",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080125",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOSHUPA",
+      "en": "MOSHUPA",
+      "slug": "moshupa"
+    },
+    "code": {
+      "id": "BW080125",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080126",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NTLHANTLHE",
+      "en": "NTLHANTLHE",
+      "slug": "ntlhantlhe"
+    },
+    "code": {
+      "id": "BW080126",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080109",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PITSENG",
+      "en": "PITSENG",
+      "slug": "pitseng"
+    },
+    "code": {
+      "id": "BW080109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080123",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RALEKGETHO",
+      "en": "RALEKGETHO",
+      "slug": "ralekgetho"
+    },
+    "code": {
+      "id": "BW080123",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080102",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RANAKA",
+      "en": "RANAKA",
+      "slug": "ranaka"
+    },
+    "code": {
+      "id": "BW080102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080117",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEGWAGWA",
+      "en": "SEGWAGWA",
+      "slug": "segwagwa"
+    },
+    "code": {
+      "id": "BW080117",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080112",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEHERELELA",
+      "en": "SEHERELELA",
+      "slug": "seherelela"
+    },
+    "code": {
+      "id": "BW080112",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080130",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SELOKOLELA",
+      "en": "SELOKOLELA",
+      "slug": "selokolela"
+    },
+    "code": {
+      "id": "BW080130",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080128",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEMANE",
+      "en": "SEMANE",
+      "slug": "semane"
+    },
+    "code": {
+      "id": "BW080128",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080114",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SESE",
+      "en": "SESE",
+      "slug": "sese"
+    },
+    "code": {
+      "id": "BW080114",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080115",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SESUNG",
+      "en": "SESUNG",
+      "slug": "sesung"
+    },
+    "code": {
+      "id": "BW080115",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080129",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TLHANKANE",
+      "en": "TLHANKANE",
+      "slug": "tlhankane"
+    },
+    "code": {
+      "id": "BW080129",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080127",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSHWAANE",
+      "en": "TSHWAANE",
+      "slug": "tshwaane"
+    },
+    "code": {
+      "id": "BW080127",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080107",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSONYANE",
+      "en": "TSONYANE",
+      "slug": "tsonyane"
+    },
+    "code": {
+      "id": "BW080107",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0801",
+      "level": 2,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0801",
+        "level": 2,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

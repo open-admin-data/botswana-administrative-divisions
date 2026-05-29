@@ -1,0 +1,30 @@
+{
+  "id": "BW12",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "CENTRAL",
+    "en": "CENTRAL",
+    "slug": "central"
+  },
+  "code": {
+    "id": "BW12",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 5,
+    "locality": 159
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-21.481",
+    "lon": "26.63"
+  },
+  "metadata": {},
+  "source": {}
+}

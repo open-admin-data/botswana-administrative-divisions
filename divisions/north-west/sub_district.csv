@@ -1,0 +1,4 @@
+id,name.local,name.en,name.slug,code.id,children_count.locality,geo.lat,geo.lon
+BW1403,NGAMILAND DELTA,NGAMILAND DELTA,ngamiland-delta,BW1403,1,-19.499,22.101
+BW1401,NGAMILAND EAST,NGAMILAND EAST,ngamiland-east,BW1401,19,-19.498,23.855
+BW1402,NGAMILAND WEST,NGAMILAND WEST,ngamiland-west,BW1402,32,-19.499,22.101

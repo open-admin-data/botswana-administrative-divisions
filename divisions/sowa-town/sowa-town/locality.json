@@ -1,0 +1,56 @@
+[
+  {
+    "id": "BW070101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SOWA TOWN",
+      "en": "SOWA TOWN",
+      "slug": "sowa-town"
+    },
+    "code": {
+      "id": "BW070101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0701",
+      "level": 2,
+      "name": {
+        "local": "SOWA TOWN",
+        "en": "SOWA TOWN",
+        "slug": "sowa-town"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW07",
+        "level": 1,
+        "name": {
+          "local": "SOWA TOWN",
+          "en": "SOWA TOWN",
+          "slug": "sowa-town"
+        }
+      },
+      {
+        "id": "BW0701",
+        "level": 2,
+        "name": {
+          "local": "SOWA TOWN",
+          "en": "SOWA TOWN",
+          "slug": "sowa-town"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

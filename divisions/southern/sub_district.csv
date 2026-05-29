@@ -1,0 +1,4 @@
+id,name.local,name.en,name.slug,code.id,children_count.locality,geo.lat,geo.lon
+BW0802,BAROLONG,BAROLONG,barolong,BW0802,49,-25.595,25.411
+BW0803,NGWAKETSE WEST,NGWAKETSE WEST,ngwaketse-west,BW0803,11,-25.004,24.966
+BW0801,SOUTHERN,SOUTHERN,southern,BW0801,32,-25.234,25.678

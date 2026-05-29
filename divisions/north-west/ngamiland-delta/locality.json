@@ -1,0 +1,56 @@
+[
+  {
+    "id": "BW140301",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NGAMILAND DELTA",
+      "en": "NGAMILAND DELTA",
+      "slug": "ngamiland-delta"
+    },
+    "code": {
+      "id": "BW140301",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1403",
+      "level": 2,
+      "name": {
+        "local": "NGAMILAND DELTA",
+        "en": "NGAMILAND DELTA",
+        "slug": "ngamiland-delta"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW14",
+        "level": 1,
+        "name": {
+          "local": "NORTH WEST",
+          "en": "NORTH WEST",
+          "slug": "north-west"
+        }
+      },
+      {
+        "id": "BW1403",
+        "level": 2,
+        "name": {
+          "local": "NGAMILAND DELTA",
+          "en": "NGAMILAND DELTA",
+          "slug": "ngamiland-delta"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.499",
+      "lon": "22.101"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

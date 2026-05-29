@@ -1,0 +1,47 @@
+{
+  "id": "BW1001",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "KWENENG EAST",
+    "en": "KWENENG EAST",
+    "slug": "kweneng-east"
+  },
+  "code": {
+    "id": "BW1001",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW10",
+    "level": 1,
+    "name": {
+      "local": "KWENENG",
+      "en": "KWENENG",
+      "slug": "kweneng"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW10",
+      "level": 1,
+      "name": {
+        "local": "KWENENG",
+        "en": "KWENENG",
+        "slug": "kweneng"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 34
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.775",
+    "lon": "25.612"
+  },
+  "metadata": {},
+  "source": {}
+}

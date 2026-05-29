@@ -1,0 +1,96 @@
+[
+  {
+    "id": "BW1702",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "KGALAGADI NORTH",
+      "en": "KGALAGADI NORTH",
+      "slug": "kgalagadi-north"
+    },
+    "code": {
+      "id": "BW1702",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW17",
+      "level": 1,
+      "name": {
+        "local": "KGALAGADI",
+        "en": "KGALAGADI",
+        "slug": "kgalagadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW1701",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "KGALAGADI SOUTH",
+      "en": "KGALAGADI SOUTH",
+      "slug": "kgalagadi-south"
+    },
+    "code": {
+      "id": "BW1701",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW17",
+      "level": 1,
+      "name": {
+        "local": "KGALAGADI",
+        "en": "KGALAGADI",
+        "slug": "kgalagadi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

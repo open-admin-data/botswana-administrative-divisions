@@ -1,0 +1,49 @@
+[
+  {
+    "id": "BW0901",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "SOUTH EAST",
+      "en": "SOUTH EAST",
+      "slug": "south-east"
+    },
+    "code": {
+      "id": "BW0901",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW09",
+      "level": 1,
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW09",
+        "level": 1,
+        "name": {
+          "local": "SOUTH EAST",
+          "en": "SOUTH EAST",
+          "slug": "south-east"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "25.678"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

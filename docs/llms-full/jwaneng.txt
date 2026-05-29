@@ -1,0 +1,17 @@
+# JWANENG — Botswana Administrative Divisions
+
+> 1 sub-districts, 1 localitys
+> Code: BW06
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### JWANENG
+
+Code: BW0601
+Localitys: 1
+
+#### JWANENG
+
+Code: BW060101
+

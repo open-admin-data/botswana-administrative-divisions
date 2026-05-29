@@ -1,0 +1,47 @@
+{
+  "id": "BW0802",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "BAROLONG",
+    "en": "BAROLONG",
+    "slug": "barolong"
+  },
+  "code": {
+    "id": "BW0802",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW08",
+    "level": 1,
+    "name": {
+      "local": "SOUTHERN",
+      "en": "SOUTHERN",
+      "slug": "southern"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW08",
+      "level": 1,
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 49
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.595",
+    "lon": "25.411"
+  },
+  "metadata": {},
+  "source": {}
+}

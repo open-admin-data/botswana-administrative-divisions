@@ -1,0 +1,56 @@
+[
+  {
+    "id": "BW060101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "JWANENG",
+      "en": "JWANENG",
+      "slug": "jwaneng"
+    },
+    "code": {
+      "id": "BW060101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0601",
+      "level": 2,
+      "name": {
+        "local": "JWANENG",
+        "en": "JWANENG",
+        "slug": "jwaneng"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW06",
+        "level": 1,
+        "name": {
+          "local": "JWANENG",
+          "en": "JWANENG",
+          "slug": "jwaneng"
+        }
+      },
+      {
+        "id": "BW0601",
+        "level": 2,
+        "name": {
+          "local": "JWANENG",
+          "en": "JWANENG",
+          "slug": "jwaneng"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "BW1601",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "GHANZI",
+    "en": "GHANZI",
+    "slug": "ghanzi"
+  },
+  "code": {
+    "id": "BW1601",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW16",
+    "level": 1,
+    "name": {
+      "local": "GHANZI",
+      "en": "GHANZI",
+      "slug": "ghanzi"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW16",
+      "level": 1,
+      "name": {
+        "local": "GHANZI",
+        "en": "GHANZI",
+        "slug": "ghanzi"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-22.156",
+    "lon": "22.718"
+  },
+  "metadata": {},
+  "source": {}
+}

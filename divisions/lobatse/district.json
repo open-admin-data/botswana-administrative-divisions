@@ -1,0 +1,30 @@
+{
+  "id": "BW03",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "LOBATSE",
+    "en": "LOBATSE",
+    "slug": "lobatse"
+  },
+  "code": {
+    "id": "BW03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 1,
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

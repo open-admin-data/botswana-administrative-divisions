@@ -1,0 +1,49 @@
+[
+  {
+    "id": "BW1301",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "NORTH EAST",
+      "en": "NORTH EAST",
+      "slug": "north-east"
+    },
+    "code": {
+      "id": "BW1301",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW13",
+      "level": 1,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

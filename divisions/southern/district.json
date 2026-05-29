@@ -1,0 +1,30 @@
+{
+  "id": "BW08",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "SOUTHERN",
+    "en": "SOUTHERN",
+    "slug": "southern"
+  },
+  "code": {
+    "id": "BW08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 3,
+    "locality": 92
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.99",
+    "lon": "25.864"
+  },
+  "metadata": {},
+  "source": {}
+}

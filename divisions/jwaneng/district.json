@@ -1,0 +1,30 @@
+{
+  "id": "BW06",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "JWANENG",
+    "en": "JWANENG",
+    "slug": "jwaneng"
+  },
+  "code": {
+    "id": "BW06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 1,
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

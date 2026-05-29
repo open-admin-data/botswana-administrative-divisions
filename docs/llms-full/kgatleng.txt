@@ -1,0 +1,102 @@
+# KGATLENG — Botswana Administrative Divisions
+
+> 1 sub-districts, 22 localitys
+> Code: BW11
+> Coordinates: -24.134, 26.425
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### KGATLENG
+
+Code: BW1101, Coordinates: -24.121, 26.42
+Localitys: 22
+
+#### ARTISIA
+
+Code: BW110115, Coordinates: -24.121, 26.42
+
+#### BOKAA
+
+Code: BW110104, Coordinates: -24.121, 26.42
+
+#### DIKGONNYE
+
+Code: BW110120, Coordinates: -24.121, 26.42
+
+#### DIKWIDIDI
+
+Code: BW110122, Coordinates: -24.121, 26.42
+
+#### KGOMODIATSHABA
+
+Code: BW110119, Coordinates: -24.121, 26.42
+
+#### KHURUTSHE
+
+Code: BW110121, Coordinates: -24.121, 26.42
+
+#### LESHIBITSE
+
+Code: BW110117, Coordinates: -24.121, 26.42
+
+#### MABALANE
+
+Code: BW110109, Coordinates: -24.121, 26.42
+
+#### MALOLWANE
+
+Code: BW110113, Coordinates: -24.121, 26.42
+
+#### MALOTWANA SIDING
+
+Code: BW110116, Coordinates: -24.121, 26.42
+
+#### MATEBELENG
+
+Code: BW110106, Coordinates: -24.121, 26.42
+
+#### MMATHUBUDUKWANE
+
+Code: BW110111, Coordinates: -24.121, 26.42
+
+#### MOCHUDI
+
+Code: BW110101, Coordinates: -24.121, 26.42
+
+#### MODIPANE
+
+Code: BW110108, Coordinates: -24.121, 26.42
+
+#### MORWA
+
+Code: BW110105, Coordinates: -24.121, 26.42
+
+#### OLIPHANTS DRIFT
+
+Code: BW110114, Coordinates: -24.121, 26.42
+
+#### OODI
+
+Code: BW110107, Coordinates: -24.121, 26.42
+
+#### PILANE STATION
+
+Code: BW110102, Coordinates: -24.121, 26.42
+
+#### RAMONAKA
+
+Code: BW110112, Coordinates: -24.121, 26.42
+
+#### RAMOTLABAKI
+
+Code: BW110118, Coordinates: -24.121, 26.42
+
+#### RASESA
+
+Code: BW110103, Coordinates: -24.121, 26.42
+
+#### SIKWANE
+
+Code: BW110110, Coordinates: -24.121, 26.42
+

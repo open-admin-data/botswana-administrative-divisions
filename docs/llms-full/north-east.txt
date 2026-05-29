@@ -1,0 +1,194 @@
+# NORTH EAST — Botswana Administrative Divisions
+
+> 1 sub-districts, 45 localitys
+> Code: BW13
+> Coordinates: -21.017, 27.614
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### NORTH EAST
+
+Code: BW1301, Coordinates: -21.017, 27.614
+Localitys: 45
+
+#### BOTALAOTE
+
+Code: BW130134, Coordinates: -21.017, 27.614
+
+#### BUTALE
+
+Code: BW130129, Coordinates: -21.017, 27.614
+
+#### DITLADI
+
+Code: BW130133, Coordinates: -21.017, 27.614
+
+#### GAMBULE
+
+Code: BW130102, Coordinates: -21.017, 27.614
+
+#### GULUBANE
+
+Code: BW130103, Coordinates: -21.017, 27.614
+
+#### GUNGWE
+
+Code: BW130104, Coordinates: -21.017, 27.614
+
+#### HASKINS FARM
+
+Code: BW130144, Coordinates: -21.017, 27.614
+
+#### JACKALAS 1
+
+Code: BW130105, Coordinates: -21.017, 27.614
+
+#### JACKALAS 2
+
+Code: BW130106, Coordinates: -21.017, 27.614
+
+#### JOHANNES KACHEJOHN
+
+Code: BW130145, Coordinates: -21.017, 27.614
+
+#### KALAKAMATI
+
+Code: BW130107, Coordinates: -21.017, 27.614
+
+#### KGARI
+
+Code: BW130139, Coordinates: -21.017, 27.614
+
+#### LETSHOLATHEBE
+
+Code: BW130108, Coordinates: -21.017, 27.614
+
+#### MABUDZANE
+
+Code: BW130141, Coordinates: -21.017, 27.614
+
+#### MAKALENG
+
+Code: BW130109, Coordinates: -21.017, 27.614
+
+#### MAMBO
+
+Code: BW130111, Coordinates: -21.017, 27.614
+
+#### MAPOKA
+
+Code: BW130112, Coordinates: -21.017, 27.614
+
+#### MASINGWANENG
+
+Code: BW130113, Coordinates: -21.017, 27.614
+
+#### MASUKWANE
+
+Code: BW130130, Coordinates: -21.017, 27.614
+
+#### MASUNGA
+
+Code: BW130114, Coordinates: -21.017, 27.614
+
+#### MATENGE
+
+Code: BW130136, Coordinates: -21.017, 27.614
+
+#### MATOPI
+
+Code: BW130142, Coordinates: -21.017, 27.614
+
+#### MATSHELAGABEDI
+
+Code: BW130132, Coordinates: -21.017, 27.614
+
+#### MATSILOJE
+
+Code: BW130115, Coordinates: -21.017, 27.614
+
+#### MBALAMBI
+
+Code: BW130101, Coordinates: -21.017, 27.614
+
+#### MOROKA
+
+Code: BW130116, Coordinates: -21.017, 27.614
+
+#### MOSOJANE
+
+Code: BW130117, Coordinates: -21.017, 27.614
+
+#### MOWANA
+
+Code: BW130140, Coordinates: -21.017, 27.614
+
+#### MULAMBAKWENA
+
+Code: BW130110, Coordinates: -21.017, 27.614
+
+#### NLAKHWANE
+
+Code: BW130118, Coordinates: -21.017, 27.614
+
+#### PATAYAMATEBELE
+
+Code: BW130143, Coordinates: -21.017, 27.614
+
+#### POLE
+
+Code: BW130138, Coordinates: -21.017, 27.614
+
+#### RAMOKGWEBANA
+
+Code: BW130119, Coordinates: -21.017, 27.614
+
+#### SECHELE
+
+Code: BW130120, Coordinates: -21.017, 27.614
+
+#### SEKAKANGWE
+
+Code: BW130121, Coordinates: -21.017, 27.614
+
+#### SENYAWE
+
+Code: BW130122, Coordinates: -21.017, 27.614
+
+#### SHASHE BRIDGE
+
+Code: BW130131, Coordinates: -21.017, 27.614
+
+#### SIVIYA
+
+Code: BW130123, Coordinates: -21.017, 27.614
+
+#### TATI SIDING
+
+Code: BW130124, Coordinates: -21.017, 27.614
+
+#### THEMASHANGA
+
+Code: BW130125, Coordinates: -21.017, 27.614
+
+#### TOTENG
+
+Code: BW130135, Coordinates: -21.017, 27.614
+
+#### TSAMAYA
+
+Code: BW130126, Coordinates: -21.017, 27.614
+
+#### TSHESEBE
+
+Code: BW130127, Coordinates: -21.017, 27.614
+
+#### VUKWI
+
+Code: BW130137, Coordinates: -21.017, 27.614
+
+#### ZWENSHAMBE
+
+Code: BW130128, Coordinates: -21.017, 27.614
+

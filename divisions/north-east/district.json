@@ -1,0 +1,30 @@
+{
+  "id": "BW13",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "NORTH EAST",
+    "en": "NORTH EAST",
+    "slug": "north-east"
+  },
+  "code": {
+    "id": "BW13",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 1,
+    "locality": 45
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-21.017",
+    "lon": "27.614"
+  },
+  "metadata": {},
+  "source": {}
+}

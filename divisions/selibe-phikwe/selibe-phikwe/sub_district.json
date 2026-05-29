@@ -1,0 +1,47 @@
+{
+  "id": "BW0401",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "SELIBE PHIKWE",
+    "en": "SELIBE PHIKWE",
+    "slug": "selibe-phikwe"
+  },
+  "code": {
+    "id": "BW0401",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW04",
+    "level": 1,
+    "name": {
+      "local": "SELIBE PHIKWE",
+      "en": "SELIBE PHIKWE",
+      "slug": "selibe-phikwe"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW04",
+      "level": 1,
+      "name": {
+        "local": "SELIBE PHIKWE",
+        "en": "SELIBE PHIKWE",
+        "slug": "selibe-phikwe"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

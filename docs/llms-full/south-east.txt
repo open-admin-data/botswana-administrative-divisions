@@ -1,0 +1,46 @@
+# SOUTH EAST — Botswana Administrative Divisions
+
+> 1 sub-districts, 8 localitys
+> Code: BW09
+> Coordinates: -24.99, 25.864
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### SOUTH EAST
+
+Code: BW0901, Coordinates: -25.234, 25.678
+Localitys: 8
+
+#### DOORN LAAGTE
+
+Code: BW090107, Coordinates: -25.234, 25.678
+
+#### HILDAVALE
+
+Code: BW090108, Coordinates: -25.234, 25.678
+
+#### LOBATSE ESTATES
+
+Code: BW090106, Coordinates: -25.234, 25.678
+
+#### MOGOBANE
+
+Code: BW090104, Coordinates: -25.234, 25.678
+
+#### OTSE
+
+Code: BW090101, Coordinates: -25.234, 25.678
+
+#### RAMOTSWA
+
+Code: BW090103, Coordinates: -25.234, 25.678
+
+#### RAMOTSWA STATION/TAUNG
+
+Code: BW090102, Coordinates: -25.234, 25.678
+
+#### TLOKWENG
+
+Code: BW090105, Coordinates: -25.234, 25.678
+

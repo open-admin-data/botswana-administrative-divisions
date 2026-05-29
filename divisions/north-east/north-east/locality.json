@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "BW130134",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BOTALAOTE",
+      "en": "BOTALAOTE",
+      "slug": "botalaote"
+    },
+    "code": {
+      "id": "BW130134",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130129",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BUTALE",
+      "en": "BUTALE",
+      "slug": "butale"
+    },
+    "code": {
+      "id": "BW130129",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130133",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DITLADI",
+      "en": "DITLADI",
+      "slug": "ditladi"
+    },
+    "code": {
+      "id": "BW130133",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130102",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GAMBULE",
+      "en": "GAMBULE",
+      "slug": "gambule"
+    },
+    "code": {
+      "id": "BW130102",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130103",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GULUBANE",
+      "en": "GULUBANE",
+      "slug": "gulubane"
+    },
+    "code": {
+      "id": "BW130103",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130104",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GUNGWE",
+      "en": "GUNGWE",
+      "slug": "gungwe"
+    },
+    "code": {
+      "id": "BW130104",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130144",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "HASKINS FARM",
+      "en": "HASKINS FARM",
+      "slug": "haskins-farm"
+    },
+    "code": {
+      "id": "BW130144",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130105",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "JACKALAS 1",
+      "en": "JACKALAS 1",
+      "slug": "jackalas-1"
+    },
+    "code": {
+      "id": "BW130105",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130106",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "JACKALAS 2",
+      "en": "JACKALAS 2",
+      "slug": "jackalas-2"
+    },
+    "code": {
+      "id": "BW130106",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130145",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "JOHANNES KACHEJOHN",
+      "en": "JOHANNES KACHEJOHN",
+      "slug": "johannes-kachejohn"
+    },
+    "code": {
+      "id": "BW130145",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130107",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KALAKAMATI",
+      "en": "KALAKAMATI",
+      "slug": "kalakamati"
+    },
+    "code": {
+      "id": "BW130107",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130139",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KGARI",
+      "en": "KGARI",
+      "slug": "kgari"
+    },
+    "code": {
+      "id": "BW130139",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130108",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LETSHOLATHEBE",
+      "en": "LETSHOLATHEBE",
+      "slug": "letsholathebe"
+    },
+    "code": {
+      "id": "BW130108",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130141",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MABUDZANE",
+      "en": "MABUDZANE",
+      "slug": "mabudzane"
+    },
+    "code": {
+      "id": "BW130141",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130109",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAKALENG",
+      "en": "MAKALENG",
+      "slug": "makaleng"
+    },
+    "code": {
+      "id": "BW130109",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130111",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAMBO",
+      "en": "MAMBO",
+      "slug": "mambo"
+    },
+    "code": {
+      "id": "BW130111",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130112",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAPOKA",
+      "en": "MAPOKA",
+      "slug": "mapoka"
+    },
+    "code": {
+      "id": "BW130112",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130113",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MASINGWANENG",
+      "en": "MASINGWANENG",
+      "slug": "masingwaneng"
+    },
+    "code": {
+      "id": "BW130113",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130130",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MASUKWANE",
+      "en": "MASUKWANE",
+      "slug": "masukwane"
+    },
+    "code": {
+      "id": "BW130130",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130114",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MASUNGA",
+      "en": "MASUNGA",
+      "slug": "masunga"
+    },
+    "code": {
+      "id": "BW130114",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130136",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATENGE",
+      "en": "MATENGE",
+      "slug": "matenge"
+    },
+    "code": {
+      "id": "BW130136",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130142",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATOPI",
+      "en": "MATOPI",
+      "slug": "matopi"
+    },
+    "code": {
+      "id": "BW130142",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130132",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATSHELAGABEDI",
+      "en": "MATSHELAGABEDI",
+      "slug": "matshelagabedi"
+    },
+    "code": {
+      "id": "BW130132",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130115",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATSILOJE",
+      "en": "MATSILOJE",
+      "slug": "matsiloje"
+    },
+    "code": {
+      "id": "BW130115",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MBALAMBI",
+      "en": "MBALAMBI",
+      "slug": "mbalambi"
+    },
+    "code": {
+      "id": "BW130101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130116",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOROKA",
+      "en": "MOROKA",
+      "slug": "moroka"
+    },
+    "code": {
+      "id": "BW130116",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130117",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOSOJANE",
+      "en": "MOSOJANE",
+      "slug": "mosojane"
+    },
+    "code": {
+      "id": "BW130117",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130140",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOWANA",
+      "en": "MOWANA",
+      "slug": "mowana"
+    },
+    "code": {
+      "id": "BW130140",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130110",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MULAMBAKWENA",
+      "en": "MULAMBAKWENA",
+      "slug": "mulambakwena"
+    },
+    "code": {
+      "id": "BW130110",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130118",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NLAKHWANE",
+      "en": "NLAKHWANE",
+      "slug": "nlakhwane"
+    },
+    "code": {
+      "id": "BW130118",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130143",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PATAYAMATEBELE",
+      "en": "PATAYAMATEBELE",
+      "slug": "patayamatebele"
+    },
+    "code": {
+      "id": "BW130143",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130138",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "POLE",
+      "en": "POLE",
+      "slug": "pole"
+    },
+    "code": {
+      "id": "BW130138",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130119",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RAMOKGWEBANA",
+      "en": "RAMOKGWEBANA",
+      "slug": "ramokgwebana"
+    },
+    "code": {
+      "id": "BW130119",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130120",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SECHELE",
+      "en": "SECHELE",
+      "slug": "sechele"
+    },
+    "code": {
+      "id": "BW130120",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130121",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEKAKANGWE",
+      "en": "SEKAKANGWE",
+      "slug": "sekakangwe"
+    },
+    "code": {
+      "id": "BW130121",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130122",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SENYAWE",
+      "en": "SENYAWE",
+      "slug": "senyawe"
+    },
+    "code": {
+      "id": "BW130122",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130131",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SHASHE BRIDGE",
+      "en": "SHASHE BRIDGE",
+      "slug": "shashe-bridge"
+    },
+    "code": {
+      "id": "BW130131",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130123",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SIVIYA",
+      "en": "SIVIYA",
+      "slug": "siviya"
+    },
+    "code": {
+      "id": "BW130123",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130124",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TATI SIDING",
+      "en": "TATI SIDING",
+      "slug": "tati-siding"
+    },
+    "code": {
+      "id": "BW130124",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130125",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "THEMASHANGA",
+      "en": "THEMASHANGA",
+      "slug": "themashanga"
+    },
+    "code": {
+      "id": "BW130125",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130135",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TOTENG",
+      "en": "TOTENG",
+      "slug": "toteng"
+    },
+    "code": {
+      "id": "BW130135",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130126",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSAMAYA",
+      "en": "TSAMAYA",
+      "slug": "tsamaya"
+    },
+    "code": {
+      "id": "BW130126",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130127",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSHESEBE",
+      "en": "TSHESEBE",
+      "slug": "tshesebe"
+    },
+    "code": {
+      "id": "BW130127",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130137",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "VUKWI",
+      "en": "VUKWI",
+      "slug": "vukwi"
+    },
+    "code": {
+      "id": "BW130137",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW130128",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ZWENSHAMBE",
+      "en": "ZWENSHAMBE",
+      "slug": "zwenshambe"
+    },
+    "code": {
+      "id": "BW130128",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1301",
+      "level": 2,
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW13",
+        "level": 1,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      },
+      {
+        "id": "BW1301",
+        "level": 2,
+        "name": {
+          "local": "NORTH EAST",
+          "en": "NORTH EAST",
+          "slug": "north-east"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

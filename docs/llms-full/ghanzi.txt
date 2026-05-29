@@ -1,0 +1,131 @@
+# GHANZI — Botswana Administrative Divisions
+
+> 2 sub-districts, 28 localitys
+> Code: BW16
+> Coordinates: -22.159, 22.723
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### CENTRAL KGALAGADI GAME RESERVE
+
+Code: BW1602, Coordinates: -22.159, 22.723
+Localitys: 1
+
+#### CENTRAL KGALAGADI GAME RESERVE
+
+Code: BW160201, Coordinates: -22.159, 22.723
+
+### GHANZI
+
+Code: BW1601, Coordinates: -22.156, 22.718
+Localitys: 27
+
+#### B. VISSER
+
+Code: BW160121, Coordinates: -22.156, 22.718
+
+#### BERE
+
+Code: BW160115, Coordinates: -22.156, 22.718
+
+#### CHARLES HILL
+
+Code: BW160107, Coordinates: -22.156, 22.718
+
+#### CHARLES SHELDON
+
+Code: BW160119, Coordinates: -22.156, 22.718
+
+#### CHOBOKWANE
+
+Code: BW160105, Coordinates: -22.156, 22.718
+
+#### DECT ETIN
+
+Code: BW160118, Coordinates: -22.156, 22.718
+
+#### DEKAR
+
+Code: BW160102, Coordinates: -22.156, 22.718
+
+#### EAST HANAHAI
+
+Code: BW160113, Coordinates: -22.156, 22.718
+
+#### GHANZI
+
+Code: BW160101, Coordinates: -22.156, 22.718
+
+#### GROOTE LAAGTE
+
+Code: BW160111, Coordinates: -22.156, 22.718
+
+#### HANS METZLER
+
+Code: BW160125, Coordinates: -22.156, 22.718
+
+#### J. RANSALL
+
+Code: BW160124, Coordinates: -22.156, 22.718
+
+#### JANKI JANKI
+
+Code: BW160127, Coordinates: -22.156, 22.718
+
+#### JERUNG
+
+Code: BW160120, Coordinates: -22.156, 22.718
+
+#### JOHN FARM
+
+Code: BW160122, Coordinates: -22.156, 22.718
+
+#### KACGAE
+
+Code: BW160114, Coordinates: -22.156, 22.718
+
+#### KARAKOBIS
+
+Code: BW160104, Coordinates: -22.156, 22.718
+
+#### KULE
+
+Code: BW160109, Coordinates: -22.156, 22.718
+
+#### MAGONO MAGONO
+
+Code: BW160126, Coordinates: -22.156, 22.718
+
+#### MAKUNDA
+
+Code: BW160108, Coordinates: -22.156, 22.718
+
+#### MASIRE&#39;S FARM
+
+Code: BW160123, Coordinates: -22.156, 22.718
+
+#### NCOJANE
+
+Code: BW160110, Coordinates: -22.156, 22.718
+
+#### NEW XADE
+
+Code: BW160117, Coordinates: -22.156, 22.718
+
+#### NEW XANAGAS
+
+Code: BW160112, Coordinates: -22.156, 22.718
+
+#### QABO
+
+Code: BW160116, Coordinates: -22.156, 22.718
+
+#### TSOOTSHA
+
+Code: BW160103, Coordinates: -22.156, 22.718
+
+#### WEST HANAHAI
+
+Code: BW160106, Coordinates: -22.156, 22.718
+

@@ -1,0 +1,47 @@
+{
+  "id": "BW1205",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "TUTUME",
+    "en": "TUTUME",
+    "slug": "tutume"
+  },
+  "code": {
+    "id": "BW1205",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW12",
+    "level": 1,
+    "name": {
+      "local": "CENTRAL",
+      "en": "CENTRAL",
+      "slug": "central"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW12",
+      "level": 1,
+      "name": {
+        "local": "CENTRAL",
+        "en": "CENTRAL",
+        "slug": "central"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.151",
+    "lon": "25.89"
+  },
+  "metadata": {},
+  "source": {}
+}

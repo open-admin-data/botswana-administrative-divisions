@@ -1,0 +1,49 @@
+[
+  {
+    "id": "BW0101",
+    "level": 2,
+    "level_name": {
+      "local": "Sub-district",
+      "en": "Sub-district"
+    },
+    "name": {
+      "local": "GABORONE",
+      "en": "GABORONE",
+      "slug": "gaborone"
+    },
+    "code": {
+      "id": "BW0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW01",
+      "level": 1,
+      "name": {
+        "local": "GABORONE",
+        "en": "GABORONE",
+        "slug": "gaborone"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW01",
+        "level": 1,
+        "name": {
+          "local": "GABORONE",
+          "en": "GABORONE",
+          "slug": "gaborone"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.777",
+      "lon": "25.889"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

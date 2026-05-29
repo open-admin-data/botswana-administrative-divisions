@@ -1,0 +1,30 @@
+{
+  "id": "BW04",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "SELIBE PHIKWE",
+    "en": "SELIBE PHIKWE",
+    "slug": "selibe-phikwe"
+  },
+  "code": {
+    "id": "BW04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 1,
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

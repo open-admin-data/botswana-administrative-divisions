@@ -1,0 +1,2648 @@
+[
+  {
+    "id": "BW080206",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BETHEL",
+      "en": "BETHEL",
+      "slug": "bethel"
+    },
+    "code": {
+      "id": "BW080206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080214",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BOROBADILEPE",
+      "en": "BOROBADILEPE",
+      "slug": "borobadilepe"
+    },
+    "code": {
+      "id": "BW080214",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080230",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DIGAWANA",
+      "en": "DIGAWANA",
+      "slug": "digawana"
+    },
+    "code": {
+      "id": "BW080230",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080241",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DIKHUKHUNG",
+      "en": "DIKHUKHUNG",
+      "slug": "dikhukhung"
+    },
+    "code": {
+      "id": "BW080241",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080207",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DINATSHANA",
+      "en": "DINATSHANA",
+      "slug": "dinatshana"
+    },
+    "code": {
+      "id": "BW080207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080223",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DITLHARAPA",
+      "en": "DITLHARAPA",
+      "slug": "ditlharapa"
+    },
+    "code": {
+      "id": "BW080223",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080240",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GAMAJALELA",
+      "en": "GAMAJALELA",
+      "slug": "gamajalela"
+    },
+    "code": {
+      "id": "BW080240",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080229",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GATHWANE",
+      "en": "GATHWANE",
+      "slug": "gathwane"
+    },
+    "code": {
+      "id": "BW080229",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080210",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GOOD HOPE",
+      "en": "GOOD HOPE",
+      "slug": "good-hope"
+    },
+    "code": {
+      "id": "BW080210",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080215",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "HEBRON",
+      "en": "HEBRON",
+      "slug": "hebron"
+    },
+    "code": {
+      "id": "BW080215",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080248",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KANGWE",
+      "en": "KANGWE",
+      "slug": "kangwe"
+    },
+    "code": {
+      "id": "BW080248",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080225",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KGORO",
+      "en": "KGORO",
+      "slug": "kgoro"
+    },
+    "code": {
+      "id": "BW080225",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080232",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LEJWANA",
+      "en": "LEJWANA",
+      "slug": "lejwana"
+    },
+    "code": {
+      "id": "BW080232",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080242",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LEPORUNG",
+      "en": "LEPORUNG",
+      "slug": "leporung"
+    },
+    "code": {
+      "id": "BW080242",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080216",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LOGAGANE",
+      "en": "LOGAGANE",
+      "slug": "logagane"
+    },
+    "code": {
+      "id": "BW080216",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080247",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LORWANA",
+      "en": "LORWANA",
+      "slug": "lorwana"
+    },
+    "code": {
+      "id": "BW080247",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080244",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MABULE",
+      "en": "MABULE",
+      "slug": "mabule"
+    },
+    "code": {
+      "id": "BW080244",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080224",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MADINGWANA",
+      "en": "MADINGWANA",
+      "slug": "madingwana"
+    },
+    "code": {
+      "id": "BW080224",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080231",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAGORIAPITSE",
+      "en": "MAGORIAPITSE",
+      "slug": "magoriapitse"
+    },
+    "code": {
+      "id": "BW080231",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080218",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAKOKWE",
+      "en": "MAKOKWE",
+      "slug": "makokwe"
+    },
+    "code": {
+      "id": "BW080218",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080205",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MALOKAGANYANE",
+      "en": "MALOKAGANYANE",
+      "slug": "malokaganyane"
+    },
+    "code": {
+      "id": "BW080205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080219",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAROJANE",
+      "en": "MAROJANE",
+      "slug": "marojane"
+    },
+    "code": {
+      "id": "BW080219",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080246",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "METLOBO",
+      "en": "METLOBO",
+      "slug": "metlobo"
+    },
+    "code": {
+      "id": "BW080246",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080213",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "METLOJANE",
+      "en": "METLOJANE",
+      "slug": "metlojane"
+    },
+    "code": {
+      "id": "BW080213",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080243",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMAKGORI",
+      "en": "MMAKGORI",
+      "slug": "mmakgori"
+    },
+    "code": {
+      "id": "BW080243",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080234",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMATHETHE",
+      "en": "MMATHETHE",
+      "slug": "mmathethe"
+    },
+    "code": {
+      "id": "BW080234",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080233",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOGOJOGOJO",
+      "en": "MOGOJOGOJO",
+      "slug": "mogojogojo"
+    },
+    "code": {
+      "id": "BW080233",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080228",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOGWALALE",
+      "en": "MOGWALALE",
+      "slug": "mogwalale"
+    },
+    "code": {
+      "id": "BW080228",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080211",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKATAKO",
+      "en": "MOKATAKO",
+      "slug": "mokatako"
+    },
+    "code": {
+      "id": "BW080211",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080235",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKGOMANE",
+      "en": "MOKGOMANE",
+      "slug": "mokgomane"
+    },
+    "code": {
+      "id": "BW080235",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080222",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOLETE",
+      "en": "MOLETE",
+      "slug": "molete"
+    },
+    "code": {
+      "id": "BW080222",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080227",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOTSENTSHE",
+      "en": "MOTSENTSHE",
+      "slug": "motsentshe"
+    },
+    "code": {
+      "id": "BW080227",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080238",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MUSI",
+      "en": "MUSI",
+      "slug": "musi"
+    },
+    "code": {
+      "id": "BW080238",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080208",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NGWATSAU",
+      "en": "NGWATSAU",
+      "slug": "ngwatsau"
+    },
+    "code": {
+      "id": "BW080208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080220",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PAPATLO",
+      "en": "PAPATLO",
+      "slug": "papatlo"
+    },
+    "code": {
+      "id": "BW080220",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080221",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PHIHITSHWANE",
+      "en": "PHIHITSHWANE",
+      "slug": "phihitshwane"
+    },
+    "code": {
+      "id": "BW080221",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080203",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PITSANA-POTOKWE",
+      "en": "PITSANA-POTOKWE",
+      "slug": "pitsana-potokwe"
+    },
+    "code": {
+      "id": "BW080203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080201",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PITSANE SIDING",
+      "en": "PITSANE SIDING",
+      "slug": "pitsane-siding"
+    },
+    "code": {
+      "id": "BW080201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080236",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PITSHANE MOLOPO",
+      "en": "PITSHANE MOLOPO",
+      "slug": "pitshane-molopo"
+    },
+    "code": {
+      "id": "BW080236",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080204",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RAKHUNA",
+      "en": "RAKHUNA",
+      "slug": "rakhuna"
+    },
+    "code": {
+      "id": "BW080204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080209",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RAMATLABAMA",
+      "en": "RAMATLABAMA",
+      "slug": "ramatlabama"
+    },
+    "code": {
+      "id": "BW080209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080237",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEDIBENG",
+      "en": "SEDIBENG",
+      "slug": "sedibeng"
+    },
+    "code": {
+      "id": "BW080237",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080249",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEKHUTLANE",
+      "en": "SEKHUTLANE",
+      "slug": "sekhutlane"
+    },
+    "code": {
+      "id": "BW080249",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080226",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SHEEP FARM",
+      "en": "SHEEP FARM",
+      "slug": "sheep-farm"
+    },
+    "code": {
+      "id": "BW080226",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080202",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TLHARESELEELE",
+      "en": "TLHARESELEELE",
+      "slug": "tlhareseleele"
+    },
+    "code": {
+      "id": "BW080202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080245",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSHIDILAMOLOMO",
+      "en": "TSHIDILAMOLOMO",
+      "slug": "tshidilamolomo"
+    },
+    "code": {
+      "id": "BW080245",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080239",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSWAANENG",
+      "en": "TSWAANENG",
+      "slug": "tswaaneng"
+    },
+    "code": {
+      "id": "BW080239",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080217",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSWAGARE/LOTHOJE/LOKALANA",
+      "en": "TSWAGARE/LOTHOJE/LOKALANA",
+      "slug": "tswagarelothojelokalana"
+    },
+    "code": {
+      "id": "BW080217",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW080212",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSWANYANENG",
+      "en": "TSWANYANENG",
+      "slug": "tswanyaneng"
+    },
+    "code": {
+      "id": "BW080212",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0802",
+      "level": 2,
+      "name": {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW08",
+        "level": 1,
+        "name": {
+          "local": "SOUTHERN",
+          "en": "SOUTHERN",
+          "slug": "southern"
+        }
+      },
+      {
+        "id": "BW0802",
+        "level": 2,
+        "name": {
+          "local": "BAROLONG",
+          "en": "BAROLONG",
+          "slug": "barolong"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.595",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

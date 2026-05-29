@@ -1,0 +1,17 @@
+# ORAPA — Botswana Administrative Divisions
+
+> 1 sub-districts, 1 localitys
+> Code: BW05
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### ORAPA
+
+Code: BW0501
+Localitys: 1
+
+#### ORAPA
+
+Code: BW050101
+

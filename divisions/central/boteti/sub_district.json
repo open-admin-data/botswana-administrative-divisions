@@ -1,0 +1,47 @@
+{
+  "id": "BW1204",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "BOTETI",
+    "en": "BOTETI",
+    "slug": "boteti"
+  },
+  "code": {
+    "id": "BW1204",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW12",
+    "level": 1,
+    "name": {
+      "local": "CENTRAL",
+      "en": "CENTRAL",
+      "slug": "central"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW12",
+      "level": 1,
+      "name": {
+        "local": "CENTRAL",
+        "en": "CENTRAL",
+        "slug": "central"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-21.481",
+    "lon": "26.63"
+  },
+  "metadata": {},
+  "source": {}
+}

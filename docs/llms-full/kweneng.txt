@@ -1,0 +1,255 @@
+# KWENENG — Botswana Administrative Divisions
+
+> 2 sub-districts, 59 localitys
+> Code: BW10
+> Coordinates: -23.867, 24.498
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### KWENENG EAST
+
+Code: BW1001, Coordinates: -23.775, 25.612
+Localitys: 34
+
+#### BDF MOGODITSHANE
+
+Code: BW100118, Coordinates: -23.775, 25.612
+
+#### BOATLANAME
+
+Code: BW100113, Coordinates: -23.775, 25.612
+
+#### DIKGATLHONG
+
+Code: BW100133, Coordinates: -23.775, 25.612
+
+#### DITSHUKUDU
+
+Code: BW100128, Coordinates: -23.775, 25.612
+
+#### GABANE
+
+Code: BW100106, Coordinates: -23.775, 25.612
+
+#### GAKGATLA
+
+Code: BW100104, Coordinates: -23.775, 25.612
+
+#### GAKUTLO
+
+Code: BW100132, Coordinates: -23.775, 25.612
+
+#### GAMODUBU
+
+Code: BW100105, Coordinates: -23.775, 25.612
+
+#### HATSALATLADI
+
+Code: BW100107, Coordinates: -23.775, 25.612
+
+#### KGOPE
+
+Code: BW100125, Coordinates: -23.775, 25.612
+
+#### KOPONG
+
+Code: BW100109, Coordinates: -23.775, 25.612
+
+#### KUBUNG
+
+Code: BW100123, Coordinates: -23.775, 25.612
+
+#### KUMAKWANE
+
+Code: BW100111, Coordinates: -23.775, 25.612
+
+#### KWENENG
+
+Code: BW100127, Coordinates: -23.775, 25.612
+
+#### LENTSWELETAU
+
+Code: BW100102, Coordinates: -23.775, 25.612
+
+#### LEOLOGANE
+
+Code: BW100131, Coordinates: -23.775, 25.612
+
+#### LEPHEPHE
+
+Code: BW100112, Coordinates: -23.775, 25.612
+
+#### LOSILAKGOKONG
+
+Code: BW100124, Coordinates: -23.775, 25.612
+
+#### MAHETLWE
+
+Code: BW100103, Coordinates: -23.775, 25.612
+
+#### MEDIE
+
+Code: BW100134, Coordinates: -23.775, 25.612
+
+#### METSIMOTLHABE
+
+Code: BW100114, Coordinates: -23.775, 25.612
+
+#### MMANKGODI
+
+Code: BW100115, Coordinates: -23.775, 25.612
+
+#### MMANOKO
+
+Code: BW100122, Coordinates: -23.775, 25.612
+
+#### MMATSETA
+
+Code: BW100130, Coordinates: -23.775, 25.612
+
+#### MMOPANE
+
+Code: BW100116, Coordinates: -23.775, 25.612
+
+#### MOGODITSHANE
+
+Code: BW100117, Coordinates: -23.775, 25.612
+
+#### MOGONONO
+
+Code: BW100126, Coordinates: -23.775, 25.612
+
+#### MOKOLODI
+
+Code: BW100129, Coordinates: -23.775, 25.612
+
+#### MOLEPOLOLE
+
+Code: BW100101, Coordinates: -23.775, 25.612
+
+#### RAMAPHATLE
+
+Code: BW100108, Coordinates: -23.775, 25.612
+
+#### SHADISHADI
+
+Code: BW100119, Coordinates: -23.775, 25.612
+
+#### SOJWE
+
+Code: BW100120, Coordinates: -23.775, 25.612
+
+#### THAMAGA
+
+Code: BW100121, Coordinates: -23.775, 25.612
+
+#### TLOANENG
+
+Code: BW100110, Coordinates: -23.775, 25.612
+
+### KWENENG WEST
+
+Code: BW1002, Coordinates: -23.775, 25.612
+Localitys: 25
+
+#### BOTLHAPATLOU
+
+Code: BW100203, Coordinates: -23.775, 25.612
+
+#### DIPHUDUHUDU
+
+Code: BW100224, Coordinates: -23.775, 25.612
+
+#### DITSHEGWANE
+
+Code: BW100204, Coordinates: -23.775, 25.612
+
+#### DUTLWE
+
+Code: BW100205, Coordinates: -23.775, 25.612
+
+#### KAUDWANE
+
+Code: BW100223, Coordinates: -23.775, 25.612
+
+#### KHUDUMELAPYE
+
+Code: BW100207, Coordinates: -23.775, 25.612
+
+#### KOTOLANAME
+
+Code: BW100221, Coordinates: -23.775, 25.612
+
+#### LETLHAKENG
+
+Code: BW100201, Coordinates: -23.775, 25.612
+
+#### MABOANE
+
+Code: BW100218, Coordinates: -23.775, 25.612
+
+#### MALWELWE
+
+Code: BW100217, Coordinates: -23.775, 25.612
+
+#### MANTSHWABISI
+
+Code: BW100209, Coordinates: -23.775, 25.612
+
+#### MARATSHWANE
+
+Code: BW100225, Coordinates: -23.775, 25.612
+
+#### METSIBOTLHOKO
+
+Code: BW100222, Coordinates: -23.775, 25.612
+
+#### MONWANE
+
+Code: BW100216, Coordinates: -23.775, 25.612
+
+#### MOSHAWENG
+
+Code: BW100206, Coordinates: -23.775, 25.612
+
+#### MOTOKWE
+
+Code: BW100210, Coordinates: -23.775, 25.612
+
+#### NGWARE
+
+Code: BW100211, Coordinates: -23.775, 25.612
+
+#### SALAJWE
+
+Code: BW100212, Coordinates: -23.775, 25.612
+
+#### SERINANE
+
+Code: BW100208, Coordinates: -23.775, 25.612
+
+#### SESUNG
+
+Code: BW100219, Coordinates: -23.775, 25.612
+
+#### SORILATHOLO
+
+Code: BW100220, Coordinates: -23.775, 25.612
+
+#### TAKATOKWANE
+
+Code: BW100213, Coordinates: -23.775, 25.612
+
+#### THEBEPHATSHWA
+
+Code: BW100202, Coordinates: -23.775, 25.612
+
+#### TSETSENG
+
+Code: BW100214, Coordinates: -23.775, 25.612
+
+#### TSWAANE
+
+Code: BW100215, Coordinates: -23.775, 25.612
+

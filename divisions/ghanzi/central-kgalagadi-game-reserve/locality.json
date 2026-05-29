@@ -1,0 +1,56 @@
+[
+  {
+    "id": "BW160201",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "CENTRAL KGALAGADI GAME RESERVE",
+      "en": "CENTRAL KGALAGADI GAME RESERVE",
+      "slug": "central-kgalagadi-game-reserve"
+    },
+    "code": {
+      "id": "BW160201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1602",
+      "level": 2,
+      "name": {
+        "local": "CENTRAL KGALAGADI GAME RESERVE",
+        "en": "CENTRAL KGALAGADI GAME RESERVE",
+        "slug": "central-kgalagadi-game-reserve"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW16",
+        "level": 1,
+        "name": {
+          "local": "GHANZI",
+          "en": "GHANZI",
+          "slug": "ghanzi"
+        }
+      },
+      {
+        "id": "BW1602",
+        "level": 2,
+        "name": {
+          "local": "CENTRAL KGALAGADI GAME RESERVE",
+          "en": "CENTRAL KGALAGADI GAME RESERVE",
+          "slug": "central-kgalagadi-game-reserve"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.159",
+      "lon": "22.723"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

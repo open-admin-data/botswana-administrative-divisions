@@ -1,0 +1,30 @@
+{
+  "id": "BW09",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "SOUTH EAST",
+    "en": "SOUTH EAST",
+    "slug": "south-east"
+  },
+  "code": {
+    "id": "BW09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 1,
+    "locality": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.99",
+    "lon": "25.864"
+  },
+  "metadata": {},
+  "source": {}
+}

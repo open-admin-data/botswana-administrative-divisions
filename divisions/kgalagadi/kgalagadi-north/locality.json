@@ -1,0 +1,758 @@
+[
+  {
+    "id": "BW170203",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "HUKUNTSI",
+      "en": "HUKUNTSI",
+      "slug": "hukuntsi"
+    },
+    "code": {
+      "id": "BW170203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170208",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "HUNHUKWE",
+      "en": "HUNHUKWE",
+      "slug": "hunhukwe"
+    },
+    "code": {
+      "id": "BW170208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170213",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "INALEGOLO",
+      "en": "INALEGOLO",
+      "slug": "inalegolo"
+    },
+    "code": {
+      "id": "BW170213",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170201",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KANG",
+      "en": "KANG",
+      "slug": "kang"
+    },
+    "code": {
+      "id": "BW170201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170204",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LEHUTUTU",
+      "en": "LEHUTUTU",
+      "slug": "lehututu"
+    },
+    "code": {
+      "id": "BW170204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170205",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LOKGWABE",
+      "en": "LOKGWABE",
+      "slug": "lokgwabe"
+    },
+    "code": {
+      "id": "BW170205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170212",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAKE",
+      "en": "MAKE",
+      "slug": "make"
+    },
+    "code": {
+      "id": "BW170212",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170206",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MONONG",
+      "en": "MONONG",
+      "slug": "monong"
+    },
+    "code": {
+      "id": "BW170206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170207",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NCAANG",
+      "en": "NCAANG",
+      "slug": "ncaang"
+    },
+    "code": {
+      "id": "BW170207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170210",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NGWATLE",
+      "en": "NGWATLE",
+      "slug": "ngwatle"
+    },
+    "code": {
+      "id": "BW170210",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170214",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PHUDUHUDU",
+      "en": "PHUDUHUDU",
+      "slug": "phuduhudu"
+    },
+    "code": {
+      "id": "BW170214",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170202",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSHANE",
+      "en": "TSHANE",
+      "slug": "tshane"
+    },
+    "code": {
+      "id": "BW170202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170211",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "UKWI",
+      "en": "UKWI",
+      "slug": "ukwi"
+    },
+    "code": {
+      "id": "BW170211",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW170209",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ZUTSWA",
+      "en": "ZUTSWA",
+      "slug": "zutswa"
+    },
+    "code": {
+      "id": "BW170209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1702",
+      "level": 2,
+      "name": {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW17",
+        "level": 1,
+        "name": {
+          "local": "KGALAGADI",
+          "en": "KGALAGADI",
+          "slug": "kgalagadi"
+        }
+      },
+      {
+        "id": "BW1702",
+        "level": 2,
+        "name": {
+          "local": "KGALAGADI NORTH",
+          "en": "KGALAGADI NORTH",
+          "slug": "kgalagadi-north"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

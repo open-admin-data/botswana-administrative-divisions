@@ -1,0 +1,56 @@
+[
+  {
+    "id": "BW030101",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LOBATSE",
+      "en": "LOBATSE",
+      "slug": "lobatse"
+    },
+    "code": {
+      "id": "BW030101",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW0301",
+      "level": 2,
+      "name": {
+        "local": "LOBATSE",
+        "en": "LOBATSE",
+        "slug": "lobatse"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW03",
+        "level": 1,
+        "name": {
+          "local": "LOBATSE",
+          "en": "LOBATSE",
+          "slug": "lobatse"
+        }
+      },
+      {
+        "id": "BW0301",
+        "level": 2,
+        "name": {
+          "local": "LOBATSE",
+          "en": "LOBATSE",
+          "slug": "lobatse"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

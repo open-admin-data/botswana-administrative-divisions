@@ -1,0 +1,512 @@
+[
+  {
+    "id": "BW12",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "CENTRAL",
+      "en": "CENTRAL",
+      "slug": "central"
+    },
+    "code": {
+      "id": "BW12",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 5,
+      "locality": 159
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.481",
+      "lon": "26.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW15",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "CHOBE",
+      "en": "CHOBE",
+      "slug": "chobe"
+    },
+    "code": {
+      "id": "BW15",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.39",
+      "lon": "24.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW02",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "FRANCISTOWN",
+      "en": "FRANCISTOWN",
+      "slug": "francistown"
+    },
+    "code": {
+      "id": "BW02",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW01",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "GABORONE",
+      "en": "GABORONE",
+      "slug": "gaborone"
+    },
+    "code": {
+      "id": "BW01",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW16",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "GHANZI",
+      "en": "GHANZI",
+      "slug": "ghanzi"
+    },
+    "code": {
+      "id": "BW16",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 2,
+      "locality": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.159",
+      "lon": "22.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW06",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "JWANENG",
+      "en": "JWANENG",
+      "slug": "jwaneng"
+    },
+    "code": {
+      "id": "BW06",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW17",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "KGALAGADI",
+      "en": "KGALAGADI",
+      "slug": "kgalagadi"
+    },
+    "code": {
+      "id": "BW17",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 2,
+      "locality": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "22.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW11",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "KGATLENG",
+      "en": "KGATLENG",
+      "slug": "kgatleng"
+    },
+    "code": {
+      "id": "BW11",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.134",
+      "lon": "26.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW10",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "KWENENG",
+      "en": "KWENENG",
+      "slug": "kweneng"
+    },
+    "code": {
+      "id": "BW10",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 2,
+      "locality": 59
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.867",
+      "lon": "24.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW03",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "LOBATSE",
+      "en": "LOBATSE",
+      "slug": "lobatse"
+    },
+    "code": {
+      "id": "BW03",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW13",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "NORTH EAST",
+      "en": "NORTH EAST",
+      "slug": "north-east"
+    },
+    "code": {
+      "id": "BW13",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW14",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "NORTH WEST",
+      "en": "NORTH WEST",
+      "slug": "north-west"
+    },
+    "code": {
+      "id": "BW14",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 3,
+      "locality": 52
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-21.017",
+      "lon": "27.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW05",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "ORAPA",
+      "en": "ORAPA",
+      "slug": "orapa"
+    },
+    "code": {
+      "id": "BW05",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW04",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "SELIBE PHIKWE",
+      "en": "SELIBE PHIKWE",
+      "slug": "selibe-phikwe"
+    },
+    "code": {
+      "id": "BW04",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW09",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "SOUTH EAST",
+      "en": "SOUTH EAST",
+      "slug": "south-east"
+    },
+    "code": {
+      "id": "BW09",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.99",
+      "lon": "25.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW08",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "SOUTHERN",
+      "en": "SOUTHERN",
+      "slug": "southern"
+    },
+    "code": {
+      "id": "BW08",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 3,
+      "locality": 92
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.99",
+      "lon": "25.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW07",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "SOWA TOWN",
+      "en": "SOWA TOWN",
+      "slug": "sowa-town"
+    },
+    "code": {
+      "id": "BW07",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "sub_district": 1,
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "BW120215",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BONWAPITSE",
+      "en": "BONWAPITSE",
+      "slug": "bonwapitse"
+    },
+    "code": {
+      "id": "BW120215",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120224",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BOROTSI",
+      "en": "BOROTSI",
+      "slug": "borotsi"
+    },
+    "code": {
+      "id": "BW120224",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120214",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "CHADIBE",
+      "en": "CHADIBE",
+      "slug": "chadibe"
+    },
+    "code": {
+      "id": "BW120214",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120206",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DIBETE STATION",
+      "en": "DIBETE STATION",
+      "slug": "dibete-station"
+    },
+    "code": {
+      "id": "BW120206",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120207",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DOVEDALE",
+      "en": "DOVEDALE",
+      "slug": "dovedale"
+    },
+    "code": {
+      "id": "BW120207",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120232",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "IKONGWE",
+      "en": "IKONGWE",
+      "slug": "ikongwe"
+    },
+    "code": {
+      "id": "BW120232",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120226",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KALAMARE",
+      "en": "KALAMARE",
+      "slug": "kalamare"
+    },
+    "code": {
+      "id": "BW120226",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120231",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KODIBELENG",
+      "en": "KODIBELENG",
+      "slug": "kodibeleng"
+    },
+    "code": {
+      "id": "BW120231",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120208",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KUDUMATSE",
+      "en": "KUDUMATSE",
+      "slug": "kudumatse"
+    },
+    "code": {
+      "id": "BW120208",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120221",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAAPE",
+      "en": "MAAPE",
+      "slug": "maape"
+    },
+    "code": {
+      "id": "BW120221",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120212",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MACHANENG",
+      "en": "MACHANENG",
+      "slug": "machaneng"
+    },
+    "code": {
+      "id": "BW120212",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120201",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAHALAPYE",
+      "en": "MAHALAPYE",
+      "slug": "mahalapye"
+    },
+    "code": {
+      "id": "BW120201",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120209",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAKWATE",
+      "en": "MAKWATE",
+      "slug": "makwate"
+    },
+    "code": {
+      "id": "BW120209",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120235",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATLHAKO",
+      "en": "MATLHAKO",
+      "slug": "matlhako"
+    },
+    "code": {
+      "id": "BW120235",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120223",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MHALAPITSA",
+      "en": "MHALAPITSA",
+      "slug": "mhalapitsa"
+    },
+    "code": {
+      "id": "BW120223",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120204",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMAPHASHALALA",
+      "en": "MMAPHASHALALA",
+      "slug": "mmaphashalala"
+    },
+    "code": {
+      "id": "BW120204",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120216",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMUTLANA",
+      "en": "MMUTLANA",
+      "slug": "mmutlana"
+    },
+    "code": {
+      "id": "BW120216",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120227",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKGENENE",
+      "en": "MOKGENENE",
+      "slug": "mokgenene"
+    },
+    "code": {
+      "id": "BW120227",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120217",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKOBENG",
+      "en": "MOKOBENG",
+      "slug": "mokobeng"
+    },
+    "code": {
+      "id": "BW120217",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120236",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKOSWANE",
+      "en": "MOKOSWANE",
+      "slug": "mokoswane"
+    },
+    "code": {
+      "id": "BW120236",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120203",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOOKANE",
+      "en": "MOOKANE",
+      "slug": "mookane"
+    },
+    "code": {
+      "id": "BW120203",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120229",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MORALANE",
+      "en": "MORALANE",
+      "slug": "moralane"
+    },
+    "code": {
+      "id": "BW120229",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120211",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOSHOPHA",
+      "en": "MOSHOPHA",
+      "slug": "moshopha"
+    },
+    "code": {
+      "id": "BW120211",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120230",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOSOLOTSHANE",
+      "en": "MOSOLOTSHANE",
+      "slug": "mosolotshane"
+    },
+    "code": {
+      "id": "BW120230",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120218",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NGWAPA",
+      "en": "NGWAPA",
+      "slug": "ngwapa"
+    },
+    "code": {
+      "id": "BW120218",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120234",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "OTSE",
+      "en": "OTSE",
+      "slug": "otse"
+    },
+    "code": {
+      "id": "BW120234",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120202",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PALLA ROAD/DINOKWE",
+      "en": "PALLA ROAD/DINOKWE",
+      "slug": "palla-roaddinokwe"
+    },
+    "code": {
+      "id": "BW120202",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120222",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "PILIKWE",
+      "en": "PILIKWE",
+      "slug": "pilikwe"
+    },
+    "code": {
+      "id": "BW120222",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120233",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "POLOKA",
+      "en": "POLOKA",
+      "slug": "poloka"
+    },
+    "code": {
+      "id": "BW120233",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120220",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RAMOKGONAMI",
+      "en": "RAMOKGONAMI",
+      "slug": "ramokgonami"
+    },
+    "code": {
+      "id": "BW120220",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120213",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEFHARE",
+      "en": "SEFHARE",
+      "slug": "sefhare"
+    },
+    "code": {
+      "id": "BW120213",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120237",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SELEKA",
+      "en": "SELEKA",
+      "slug": "seleka"
+    },
+    "code": {
+      "id": "BW120237",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120210",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SHAKWE",
+      "en": "SHAKWE",
+      "slug": "shakwe"
+    },
+    "code": {
+      "id": "BW120210",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120228",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SHOSHONG",
+      "en": "SHOSHONG",
+      "slug": "shoshong"
+    },
+    "code": {
+      "id": "BW120228",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120205",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TAUPYE",
+      "en": "TAUPYE",
+      "slug": "taupye"
+    },
+    "code": {
+      "id": "BW120205",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120225",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TEWANE",
+      "en": "TEWANE",
+      "slug": "tewane"
+    },
+    "code": {
+      "id": "BW120225",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120238",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TULI",
+      "en": "TULI",
+      "slug": "tuli"
+    },
+    "code": {
+      "id": "BW120238",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120219",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TUMASERA",
+      "en": "TUMASERA",
+      "slug": "tumasera"
+    },
+    "code": {
+      "id": "BW120219",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1202",
+      "level": 2,
+      "name": {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1202",
+        "level": 2,
+        "name": {
+          "local": "MAHALAPYE",
+          "en": "MAHALAPYE",
+          "slug": "mahalapye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "26.198"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

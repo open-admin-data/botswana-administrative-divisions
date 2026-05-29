@@ -1,0 +1,47 @@
+{
+  "id": "BW1101",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "KGATLENG",
+    "en": "KGATLENG",
+    "slug": "kgatleng"
+  },
+  "code": {
+    "id": "BW1101",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW11",
+    "level": 1,
+    "name": {
+      "local": "KGATLENG",
+      "en": "KGATLENG",
+      "slug": "kgatleng"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW11",
+      "level": 1,
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.121",
+    "lon": "26.42"
+  },
+  "metadata": {},
+  "source": {}
+}

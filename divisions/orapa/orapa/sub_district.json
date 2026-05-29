@@ -1,0 +1,47 @@
+{
+  "id": "BW0501",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "ORAPA",
+    "en": "ORAPA",
+    "slug": "orapa"
+  },
+  "code": {
+    "id": "BW0501",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW05",
+    "level": 1,
+    "name": {
+      "local": "ORAPA",
+      "en": "ORAPA",
+      "slug": "orapa"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW05",
+      "level": 1,
+      "name": {
+        "local": "ORAPA",
+        "en": "ORAPA",
+        "slug": "orapa"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,2270 @@
+[
+  {
+    "id": "BW120519",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BOROLONG",
+      "en": "BOROLONG",
+      "slug": "borolong"
+    },
+    "code": {
+      "id": "BW120519",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120524",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "BOROTSI",
+      "en": "BOROTSI",
+      "slug": "borotsi"
+    },
+    "code": {
+      "id": "BW120524",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120517",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "CHADIBE",
+      "en": "CHADIBE",
+      "slug": "chadibe"
+    },
+    "code": {
+      "id": "BW120517",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120506",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "CHANGATE",
+      "en": "CHANGATE",
+      "slug": "changate"
+    },
+    "code": {
+      "id": "BW120506",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120503",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DAGWI",
+      "en": "DAGWI",
+      "slug": "dagwi"
+    },
+    "code": {
+      "id": "BW120503",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120520",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "DUKWI",
+      "en": "DUKWI",
+      "slug": "dukwi"
+    },
+    "code": {
+      "id": "BW120520",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120509",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GOSHWE",
+      "en": "GOSHWE",
+      "slug": "goshwe"
+    },
+    "code": {
+      "id": "BW120509",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120529",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "GWETA",
+      "en": "GWETA",
+      "slug": "gweta"
+    },
+    "code": {
+      "id": "BW120529",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120537",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "JAMATAKA",
+      "en": "JAMATAKA",
+      "slug": "jamataka"
+    },
+    "code": {
+      "id": "BW120537",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120541",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KUTAMOGREE",
+      "en": "KUTAMOGREE",
+      "slug": "kutamogree"
+    },
+    "code": {
+      "id": "BW120541",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120531",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "LEPASHE",
+      "en": "LEPASHE",
+      "slug": "lepashe"
+    },
+    "code": {
+      "id": "BW120531",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120536",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MABESEKWA",
+      "en": "MABESEKWA",
+      "slug": "mabesekwa"
+    },
+    "code": {
+      "id": "BW120536",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120521",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAFONGO/HOBONA",
+      "en": "MAFONGO/HOBONA",
+      "slug": "mafongohobona"
+    },
+    "code": {
+      "id": "BW120521",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120501",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAITENGWE",
+      "en": "MAITENGWE",
+      "slug": "maitengwe"
+    },
+    "code": {
+      "id": "BW120501",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120535",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAKOBO",
+      "en": "MAKOBO",
+      "slug": "makobo"
+    },
+    "code": {
+      "id": "BW120535",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120539",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAKUTA",
+      "en": "MAKUTA",
+      "slug": "makuta"
+    },
+    "code": {
+      "id": "BW120539",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120525",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MANDUNYANE",
+      "en": "MANDUNYANE",
+      "slug": "mandunyane"
+    },
+    "code": {
+      "id": "BW120525",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120540",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAPOSA",
+      "en": "MAPOSA",
+      "slug": "maposa"
+    },
+    "code": {
+      "id": "BW120540",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120516",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MARAPONG",
+      "en": "MARAPONG",
+      "slug": "marapong"
+    },
+    "code": {
+      "id": "BW120516",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120514",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MAROBELA",
+      "en": "MAROBELA",
+      "slug": "marobela"
+    },
+    "code": {
+      "id": "BW120514",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120515",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATHANGWANE",
+      "en": "MATHANGWANE",
+      "slug": "mathangwane"
+    },
+    "code": {
+      "id": "BW120515",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120508",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATOBO",
+      "en": "MATOBO",
+      "slug": "matobo"
+    },
+    "code": {
+      "id": "BW120508",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120518",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MATSITAMA",
+      "en": "MATSITAMA",
+      "slug": "matsitama"
+    },
+    "code": {
+      "id": "BW120518",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120532",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMANXOTAE",
+      "en": "MMANXOTAE",
+      "slug": "mmanxotae"
+    },
+    "code": {
+      "id": "BW120532",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120542",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MMEYA",
+      "en": "MMEYA",
+      "slug": "mmeya"
+    },
+    "code": {
+      "id": "BW120542",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120522",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOKUBILO",
+      "en": "MOKUBILO",
+      "slug": "mokubilo"
+    },
+    "code": {
+      "id": "BW120522",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120510",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MOSETSE",
+      "en": "MOSETSE",
+      "slug": "mosetse"
+    },
+    "code": {
+      "id": "BW120510",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120502",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NATA",
+      "en": "NATA",
+      "slug": "nata"
+    },
+    "code": {
+      "id": "BW120502",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120526",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NATALE",
+      "en": "NATALE",
+      "slug": "natale"
+    },
+    "code": {
+      "id": "BW120526",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120504",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NKANGE",
+      "en": "NKANGE",
+      "slug": "nkange"
+    },
+    "code": {
+      "id": "BW120504",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120512",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NSHAKASHOKWE",
+      "en": "NSHAKASHOKWE",
+      "slug": "nshakashokwe"
+    },
+    "code": {
+      "id": "BW120512",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120511",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NSWAZWI",
+      "en": "NSWAZWI",
+      "slug": "nswazwi"
+    },
+    "code": {
+      "id": "BW120511",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120513",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEBINA",
+      "en": "SEBINA",
+      "slug": "sebina"
+    },
+    "code": {
+      "id": "BW120513",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120534",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEMITWE",
+      "en": "SEMITWE",
+      "slug": "semitwe"
+    },
+    "code": {
+      "id": "BW120534",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120505",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SENETE",
+      "en": "SENETE",
+      "slug": "senete"
+    },
+    "code": {
+      "id": "BW120505",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120533",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SEPAKO",
+      "en": "SEPAKO",
+      "slug": "sepako"
+    },
+    "code": {
+      "id": "BW120533",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120528",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SHASHE-MOOKE",
+      "en": "SHASHE-MOOKE",
+      "slug": "shashe-mooke"
+    },
+    "code": {
+      "id": "BW120528",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120527",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "SHASHE/SEMOTSWANE",
+      "en": "SHASHE/SEMOTSWANE",
+      "slug": "shashesemotswane"
+    },
+    "code": {
+      "id": "BW120527",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120523",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TONOTA",
+      "en": "TONOTA",
+      "slug": "tonota"
+    },
+    "code": {
+      "id": "BW120523",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120538",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TSHOKATSHAA",
+      "en": "TSHOKATSHAA",
+      "slug": "tshokatshaa"
+    },
+    "code": {
+      "id": "BW120538",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120507",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "TUTUME",
+      "en": "TUTUME",
+      "slug": "tutume"
+    },
+    "code": {
+      "id": "BW120507",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "BW120530",
+    "level": 3,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ZOROGA",
+      "en": "ZOROGA",
+      "slug": "zoroga"
+    },
+    "code": {
+      "id": "BW120530",
+      "iso": null
+    },
+    "parent": {
+      "id": "BW1205",
+      "level": 2,
+      "name": {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "BW12",
+        "level": 1,
+        "name": {
+          "local": "CENTRAL",
+          "en": "CENTRAL",
+          "slug": "central"
+        }
+      },
+      {
+        "id": "BW1205",
+        "level": 2,
+        "name": {
+          "local": "TUTUME",
+          "en": "TUTUME",
+          "slug": "tutume"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.151",
+      "lon": "25.89"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

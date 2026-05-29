@@ -1,0 +1,47 @@
+{
+  "id": "BW1403",
+  "level": 2,
+  "level_name": {
+    "local": "Sub-district",
+    "en": "Sub-district"
+  },
+  "name": {
+    "local": "NGAMILAND DELTA",
+    "en": "NGAMILAND DELTA",
+    "slug": "ngamiland-delta"
+  },
+  "code": {
+    "id": "BW1403",
+    "iso": null
+  },
+  "parent": {
+    "id": "BW14",
+    "level": 1,
+    "name": {
+      "local": "NORTH WEST",
+      "en": "NORTH WEST",
+      "slug": "north-west"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "BW14",
+      "level": 1,
+      "name": {
+        "local": "NORTH WEST",
+        "en": "NORTH WEST",
+        "slug": "north-west"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-19.499",
+    "lon": "22.101"
+  },
+  "metadata": {},
+  "source": {}
+}

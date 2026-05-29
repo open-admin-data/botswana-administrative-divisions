@@ -1,0 +1,30 @@
+{
+  "id": "BW11",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "KGATLENG",
+    "en": "KGATLENG",
+    "slug": "kgatleng"
+  },
+  "code": {
+    "id": "BW11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "sub_district": 1,
+    "locality": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.134",
+    "lon": "26.425"
+  },
+  "metadata": {},
+  "source": {}
+}

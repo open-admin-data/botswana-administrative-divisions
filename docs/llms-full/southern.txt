@@ -1,0 +1,392 @@
+# SOUTHERN — Botswana Administrative Divisions
+
+> 3 sub-districts, 92 localitys
+> Code: BW08
+> Coordinates: -24.99, 25.864
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Sub-districts
+
+### BAROLONG
+
+Code: BW0802, Coordinates: -25.595, 25.411
+Localitys: 49
+
+#### BETHEL
+
+Code: BW080206, Coordinates: -25.595, 25.411
+
+#### BOROBADILEPE
+
+Code: BW080214, Coordinates: -25.595, 25.411
+
+#### DIGAWANA
+
+Code: BW080230, Coordinates: -25.595, 25.411
+
+#### DIKHUKHUNG
+
+Code: BW080241, Coordinates: -25.595, 25.411
+
+#### DINATSHANA
+
+Code: BW080207, Coordinates: -25.595, 25.411
+
+#### DITLHARAPA
+
+Code: BW080223, Coordinates: -25.595, 25.411
+
+#### GAMAJALELA
+
+Code: BW080240, Coordinates: -25.595, 25.411
+
+#### GATHWANE
+
+Code: BW080229, Coordinates: -25.595, 25.411
+
+#### GOOD HOPE
+
+Code: BW080210, Coordinates: -25.595, 25.411
+
+#### HEBRON
+
+Code: BW080215, Coordinates: -25.595, 25.411
+
+#### KANGWE
+
+Code: BW080248, Coordinates: -25.595, 25.411
+
+#### KGORO
+
+Code: BW080225, Coordinates: -25.595, 25.411
+
+#### LEJWANA
+
+Code: BW080232, Coordinates: -25.595, 25.411
+
+#### LEPORUNG
+
+Code: BW080242, Coordinates: -25.595, 25.411
+
+#### LOGAGANE
+
+Code: BW080216, Coordinates: -25.595, 25.411
+
+#### LORWANA
+
+Code: BW080247, Coordinates: -25.595, 25.411
+
+#### MABULE
+
+Code: BW080244, Coordinates: -25.595, 25.411
+
+#### MADINGWANA
+
+Code: BW080224, Coordinates: -25.595, 25.411
+
+#### MAGORIAPITSE
+
+Code: BW080231, Coordinates: -25.595, 25.411
+
+#### MAKOKWE
+
+Code: BW080218, Coordinates: -25.595, 25.411
+
+#### MALOKAGANYANE
+
+Code: BW080205, Coordinates: -25.595, 25.411
+
+#### MAROJANE
+
+Code: BW080219, Coordinates: -25.595, 25.411
+
+#### METLOBO
+
+Code: BW080246, Coordinates: -25.595, 25.411
+
+#### METLOJANE
+
+Code: BW080213, Coordinates: -25.595, 25.411
+
+#### MMAKGORI
+
+Code: BW080243, Coordinates: -25.595, 25.411
+
+#### MMATHETHE
+
+Code: BW080234, Coordinates: -25.595, 25.411
+
+#### MOGOJOGOJO
+
+Code: BW080233, Coordinates: -25.595, 25.411
+
+#### MOGWALALE
+
+Code: BW080228, Coordinates: -25.595, 25.411
+
+#### MOKATAKO
+
+Code: BW080211, Coordinates: -25.595, 25.411
+
+#### MOKGOMANE
+
+Code: BW080235, Coordinates: -25.595, 25.411
+
+#### MOLETE
+
+Code: BW080222, Coordinates: -25.595, 25.411
+
+#### MOTSENTSHE
+
+Code: BW080227, Coordinates: -25.595, 25.411
+
+#### MUSI
+
+Code: BW080238, Coordinates: -25.595, 25.411
+
+#### NGWATSAU
+
+Code: BW080208, Coordinates: -25.595, 25.411
+
+#### PAPATLO
+
+Code: BW080220, Coordinates: -25.595, 25.411
+
+#### PHIHITSHWANE
+
+Code: BW080221, Coordinates: -25.595, 25.411
+
+#### PITSANA-POTOKWE
+
+Code: BW080203, Coordinates: -25.595, 25.411
+
+#### PITSANE SIDING
+
+Code: BW080201, Coordinates: -25.595, 25.411
+
+#### PITSHANE MOLOPO
+
+Code: BW080236, Coordinates: -25.595, 25.411
+
+#### RAKHUNA
+
+Code: BW080204, Coordinates: -25.595, 25.411
+
+#### RAMATLABAMA
+
+Code: BW080209, Coordinates: -25.595, 25.411
+
+#### SEDIBENG
+
+Code: BW080237, Coordinates: -25.595, 25.411
+
+#### SEKHUTLANE
+
+Code: BW080249, Coordinates: -25.595, 25.411
+
+#### SHEEP FARM
+
+Code: BW080226, Coordinates: -25.595, 25.411
+
+#### TLHARESELEELE
+
+Code: BW080202, Coordinates: -25.595, 25.411
+
+#### TSHIDILAMOLOMO
+
+Code: BW080245, Coordinates: -25.595, 25.411
+
+#### TSWAANENG
+
+Code: BW080239, Coordinates: -25.595, 25.411
+
+#### TSWAGARE/LOTHOJE/LOKALANA
+
+Code: BW080217, Coordinates: -25.595, 25.411
+
+#### TSWANYANENG
+
+Code: BW080212, Coordinates: -25.595, 25.411
+
+### NGWAKETSE WEST
+
+Code: BW0803, Coordinates: -25.004, 24.966
+Localitys: 11
+
+#### ITHOLOKE
+
+Code: BW080310, Coordinates: -25.004, 24.966
+
+#### KANAKU
+
+Code: BW080308, Coordinates: -25.004, 24.966
+
+#### KENG
+
+Code: BW080305, Coordinates: -25.004, 24.966
+
+#### KHAKHEA
+
+Code: BW080306, Coordinates: -25.004, 24.966
+
+#### KHONKHWA
+
+Code: BW080304, Coordinates: -25.004, 24.966
+
+#### KOKONG
+
+Code: BW080307, Coordinates: -25.004, 24.966
+
+#### KUTUKU
+
+Code: BW080311, Coordinates: -25.004, 24.966
+
+#### MABUTSANE
+
+Code: BW080301, Coordinates: -25.004, 24.966
+
+#### MAHOTSHWANE
+
+Code: BW080309, Coordinates: -25.004, 24.966
+
+#### MORWAMOSU
+
+Code: BW080302, Coordinates: -25.004, 24.966
+
+#### SEKOMA
+
+Code: BW080303, Coordinates: -25.004, 24.966
+
+### SOUTHERN
+
+Code: BW0801, Coordinates: -25.234, 25.678
+Localitys: 32
+
+#### BETESANKWE
+
+Code: BW080132, Coordinates: -25.234, 25.678
+
+#### DIABO
+
+Code: BW080121, Coordinates: -25.234, 25.678
+
+#### DIPOTSANA
+
+Code: BW080120, Coordinates: -25.234, 25.678
+
+#### GASITA
+
+Code: BW080104, Coordinates: -25.234, 25.678
+
+#### KANYE
+
+Code: BW080101, Coordinates: -25.234, 25.678
+
+#### KGOMOKASITWA
+
+Code: BW080108, Coordinates: -25.234, 25.678
+
+#### LEFOKO
+
+Code: BW080106, Coordinates: -25.234, 25.678
+
+#### LEKGOLOBOTLO
+
+Code: BW080111, Coordinates: -25.234, 25.678
+
+#### LOROLWANA
+
+Code: BW080105, Coordinates: -25.234, 25.678
+
+#### LOTLHAKANE
+
+Code: BW080113, Coordinates: -25.234, 25.678
+
+#### LOTLHAKANE WEST
+
+Code: BW080103, Coordinates: -25.234, 25.678
+
+#### MAGOTLHWANE
+
+Code: BW080116, Coordinates: -25.234, 25.678
+
+#### MANYANA
+
+Code: BW080118, Coordinates: -25.234, 25.678
+
+#### MAOKANE
+
+Code: BW080119, Coordinates: -25.234, 25.678
+
+#### MOGONYE
+
+Code: BW080131, Coordinates: -25.234, 25.678
+
+#### MOKHOMBA
+
+Code: BW080110, Coordinates: -25.234, 25.678
+
+#### MOLAPOWABOJANG
+
+Code: BW080122, Coordinates: -25.234, 25.678
+
+#### MOSHANENG
+
+Code: BW080124, Coordinates: -25.234, 25.678
+
+#### MOSHUPA
+
+Code: BW080125, Coordinates: -25.234, 25.678
+
+#### NTLHANTLHE
+
+Code: BW080126, Coordinates: -25.234, 25.678
+
+#### PITSENG
+
+Code: BW080109, Coordinates: -25.234, 25.678
+
+#### RALEKGETHO
+
+Code: BW080123, Coordinates: -25.234, 25.678
+
+#### RANAKA
+
+Code: BW080102, Coordinates: -25.234, 25.678
+
+#### SEGWAGWA
+
+Code: BW080117, Coordinates: -25.234, 25.678
+
+#### SEHERELELA
+
+Code: BW080112, Coordinates: -25.234, 25.678
+
+#### SELOKOLELA
+
+Code: BW080130, Coordinates: -25.234, 25.678
+
+#### SEMANE
+
+Code: BW080128, Coordinates: -25.234, 25.678
+
+#### SESE
+
+Code: BW080114, Coordinates: -25.234, 25.678
+
+#### SESUNG
+
+Code: BW080115, Coordinates: -25.234, 25.678
+
+#### TLHANKANE
+
+Code: BW080129, Coordinates: -25.234, 25.678
+
+#### TSHWAANE
+
+Code: BW080127, Coordinates: -25.234, 25.678
+
+#### TSONYANE
+
+Code: BW080107, Coordinates: -25.234, 25.678
+
