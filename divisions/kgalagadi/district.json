@@ -26,5 +26,9 @@
     "lon": "22.253"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/bw/districts/kgalagadi/",
+    "api": "https://openadmindata.org/api/bw/"
+  }
 }

@@ -26,5 +26,9 @@
     "lon": "25.864"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/bw/districts/south-east/",
+    "api": "https://openadmindata.org/api/bw/"
+  }
 }

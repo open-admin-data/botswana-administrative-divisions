@@ -26,5 +26,9 @@
     "lon": "22.723"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/bw/districts/ghanzi/",
+    "api": "https://openadmindata.org/api/bw/"
+  }
 }

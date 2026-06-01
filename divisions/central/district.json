@@ -26,5 +26,9 @@
     "lon": "26.63"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/bw/districts/central/",
+    "api": "https://openadmindata.org/api/bw/"
+  }
 }

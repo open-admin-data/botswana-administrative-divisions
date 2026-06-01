@@ -27,7 +27,11 @@
       "lon": "26.63"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/central/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW15",
@@ -57,7 +61,11 @@
       "lon": "24.935"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/chobe/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW02",
@@ -87,7 +95,11 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/francistown/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW01",
@@ -117,7 +129,11 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/gaborone/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW16",
@@ -147,7 +163,11 @@
       "lon": "22.723"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/ghanzi/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW06",
@@ -177,7 +197,11 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/jwaneng/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW17",
@@ -207,7 +231,11 @@
       "lon": "22.253"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/kgalagadi/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW11",
@@ -237,7 +265,11 @@
       "lon": "26.425"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/kgatleng/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW10",
@@ -267,7 +299,11 @@
       "lon": "24.498"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/kweneng/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW03",
@@ -297,7 +333,11 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/lobatse/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW13",
@@ -327,7 +367,11 @@
       "lon": "27.614"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/north-east/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW14",
@@ -357,7 +401,11 @@
       "lon": "27.614"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/north-west/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW05",
@@ -387,7 +435,11 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/orapa/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW04",
@@ -417,7 +469,11 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/selibe-phikwe/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW09",
@@ -447,7 +503,11 @@
       "lon": "25.864"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/south-east/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW08",
@@ -477,7 +537,11 @@
       "lon": "25.864"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/southern/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   },
   {
     "id": "BW07",
@@ -507,6 +571,10 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/bw/districts/sowa-town/",
+      "api": "https://openadmindata.org/api/bw/"
+    }
   }
 ]

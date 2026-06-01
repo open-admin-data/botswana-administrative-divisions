@@ -1,61 +1,57 @@
-[
-  {
-    "id": "BW01",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "GABORONE",
-      "en": "GABORONE",
-      "slug": "gaborone"
-    },
-    "code": {
-      "id": "BW01",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 1
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0101",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "GABORONE",
-      "en": "GABORONE",
-      "slug": "gaborone"
-    },
-    "code": {
-      "id": "BW0101",
-      "iso": null
-    },
-    "parent": {
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/bw/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/botswana-administrative-divisions",
+  "data": [
+    {
       "id": "BW01",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "GABORONE",
         "en": "GABORONE",
         "slug": "gaborone"
+      },
+      "code": {
+        "id": "BW01",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/gaborone/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW0101",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "GABORONE",
+        "en": "GABORONE",
+        "slug": "gaborone"
+      },
+      "code": {
+        "id": "BW0101",
+        "iso": null
+      },
+      "parent": {
         "id": "BW01",
         "level": 1,
         "name": {
@@ -63,76 +59,80 @@
           "en": "GABORONE",
           "slug": "gaborone"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 1
+      },
+      "ancestors": [
+        {
+          "id": "BW01",
+          "level": 1,
+          "name": {
+            "local": "GABORONE",
+            "en": "GABORONE",
+            "slug": "gaborone"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-24.777",
+        "lon": "25.889"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-24.777",
-      "lon": "25.889"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW02",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "FRANCISTOWN",
-      "en": "FRANCISTOWN",
-      "slug": "francistown"
-    },
-    "code": {
-      "id": "BW02",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 1
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0201",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "FRANCISTOWN",
-      "en": "FRANCISTOWN",
-      "slug": "francistown"
-    },
-    "code": {
-      "id": "BW0201",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW02",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "FRANCISTOWN",
         "en": "FRANCISTOWN",
         "slug": "francistown"
+      },
+      "code": {
+        "id": "BW02",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/francistown/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW0201",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "FRANCISTOWN",
+        "en": "FRANCISTOWN",
+        "slug": "francistown"
+      },
+      "code": {
+        "id": "BW0201",
+        "iso": null
+      },
+      "parent": {
         "id": "BW02",
         "level": 1,
         "name": {
@@ -140,76 +140,80 @@
           "en": "FRANCISTOWN",
           "slug": "francistown"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 1
+      },
+      "ancestors": [
+        {
+          "id": "BW02",
+          "level": 1,
+          "name": {
+            "local": "FRANCISTOWN",
+            "en": "FRANCISTOWN",
+            "slug": "francistown"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW03",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "LOBATSE",
-      "en": "LOBATSE",
-      "slug": "lobatse"
-    },
-    "code": {
-      "id": "BW03",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 1
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0301",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "LOBATSE",
-      "en": "LOBATSE",
-      "slug": "lobatse"
-    },
-    "code": {
-      "id": "BW0301",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW03",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "LOBATSE",
         "en": "LOBATSE",
         "slug": "lobatse"
+      },
+      "code": {
+        "id": "BW03",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/lobatse/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW0301",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "LOBATSE",
+        "en": "LOBATSE",
+        "slug": "lobatse"
+      },
+      "code": {
+        "id": "BW0301",
+        "iso": null
+      },
+      "parent": {
         "id": "BW03",
         "level": 1,
         "name": {
@@ -217,76 +221,80 @@
           "en": "LOBATSE",
           "slug": "lobatse"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 1
+      },
+      "ancestors": [
+        {
+          "id": "BW03",
+          "level": 1,
+          "name": {
+            "local": "LOBATSE",
+            "en": "LOBATSE",
+            "slug": "lobatse"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW04",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "SELIBE PHIKWE",
-      "en": "SELIBE PHIKWE",
-      "slug": "selibe-phikwe"
-    },
-    "code": {
-      "id": "BW04",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 1
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0401",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "SELIBE PHIKWE",
-      "en": "SELIBE PHIKWE",
-      "slug": "selibe-phikwe"
-    },
-    "code": {
-      "id": "BW0401",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW04",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "SELIBE PHIKWE",
         "en": "SELIBE PHIKWE",
         "slug": "selibe-phikwe"
+      },
+      "code": {
+        "id": "BW04",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/selibe-phikwe/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW0401",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "SELIBE PHIKWE",
+        "en": "SELIBE PHIKWE",
+        "slug": "selibe-phikwe"
+      },
+      "code": {
+        "id": "BW0401",
+        "iso": null
+      },
+      "parent": {
         "id": "BW04",
         "level": 1,
         "name": {
@@ -294,76 +302,80 @@
           "en": "SELIBE PHIKWE",
           "slug": "selibe-phikwe"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 1
+      },
+      "ancestors": [
+        {
+          "id": "BW04",
+          "level": 1,
+          "name": {
+            "local": "SELIBE PHIKWE",
+            "en": "SELIBE PHIKWE",
+            "slug": "selibe-phikwe"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW05",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "ORAPA",
-      "en": "ORAPA",
-      "slug": "orapa"
-    },
-    "code": {
-      "id": "BW05",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 1
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0501",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "ORAPA",
-      "en": "ORAPA",
-      "slug": "orapa"
-    },
-    "code": {
-      "id": "BW0501",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW05",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "ORAPA",
         "en": "ORAPA",
         "slug": "orapa"
+      },
+      "code": {
+        "id": "BW05",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/orapa/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW0501",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "ORAPA",
+        "en": "ORAPA",
+        "slug": "orapa"
+      },
+      "code": {
+        "id": "BW0501",
+        "iso": null
+      },
+      "parent": {
         "id": "BW05",
         "level": 1,
         "name": {
@@ -371,76 +383,80 @@
           "en": "ORAPA",
           "slug": "orapa"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 1
+      },
+      "ancestors": [
+        {
+          "id": "BW05",
+          "level": 1,
+          "name": {
+            "local": "ORAPA",
+            "en": "ORAPA",
+            "slug": "orapa"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW06",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "JWANENG",
-      "en": "JWANENG",
-      "slug": "jwaneng"
-    },
-    "code": {
-      "id": "BW06",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 1
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0601",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "JWANENG",
-      "en": "JWANENG",
-      "slug": "jwaneng"
-    },
-    "code": {
-      "id": "BW0601",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW06",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "JWANENG",
         "en": "JWANENG",
         "slug": "jwaneng"
+      },
+      "code": {
+        "id": "BW06",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/jwaneng/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW0601",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "JWANENG",
+        "en": "JWANENG",
+        "slug": "jwaneng"
+      },
+      "code": {
+        "id": "BW0601",
+        "iso": null
+      },
+      "parent": {
         "id": "BW06",
         "level": 1,
         "name": {
@@ -448,76 +464,80 @@
           "en": "JWANENG",
           "slug": "jwaneng"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 1
+      },
+      "ancestors": [
+        {
+          "id": "BW06",
+          "level": 1,
+          "name": {
+            "local": "JWANENG",
+            "en": "JWANENG",
+            "slug": "jwaneng"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW07",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "SOWA TOWN",
-      "en": "SOWA TOWN",
-      "slug": "sowa-town"
-    },
-    "code": {
-      "id": "BW07",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 1
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0701",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "SOWA TOWN",
-      "en": "SOWA TOWN",
-      "slug": "sowa-town"
-    },
-    "code": {
-      "id": "BW0701",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW07",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "SOWA TOWN",
         "en": "SOWA TOWN",
         "slug": "sowa-town"
+      },
+      "code": {
+        "id": "BW07",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/sowa-town/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW0701",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "SOWA TOWN",
+        "en": "SOWA TOWN",
+        "slug": "sowa-town"
+      },
+      "code": {
+        "id": "BW0701",
+        "iso": null
+      },
+      "parent": {
         "id": "BW07",
         "level": 1,
         "name": {
@@ -525,76 +545,80 @@
           "en": "SOWA TOWN",
           "slug": "sowa-town"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 1
+      },
+      "ancestors": [
+        {
+          "id": "BW07",
+          "level": 1,
+          "name": {
+            "local": "SOWA TOWN",
+            "en": "SOWA TOWN",
+            "slug": "sowa-town"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": null,
+        "lon": null
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": null,
-      "lon": null
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW08",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "SOUTHERN",
-      "en": "SOUTHERN",
-      "slug": "southern"
-    },
-    "code": {
+    {
       "id": "BW08",
-      "iso": null
+      "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
+      "name": {
+        "local": "SOUTHERN",
+        "en": "SOUTHERN",
+        "slug": "southern"
+      },
+      "code": {
+        "id": "BW08",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 3,
+        "locality": 92
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-24.99",
+        "lon": "25.864"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/southern/",
+        "api": "https://openadmindata.org/api/bw/"
+      }
     },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 3,
-      "locality": 92
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-24.99",
-      "lon": "25.864"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0801",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "SOUTHERN",
-      "en": "SOUTHERN",
-      "slug": "southern"
-    },
-    "code": {
+    {
       "id": "BW0801",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW08",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
         "local": "SOUTHERN",
         "en": "SOUTHERN",
         "slug": "southern"
-      }
-    },
-    "ancestors": [
-      {
+      },
+      "code": {
+        "id": "BW0801",
+        "iso": null
+      },
+      "parent": {
         "id": "BW08",
         "level": 1,
         "name": {
@@ -602,46 +626,46 @@
           "en": "SOUTHERN",
           "slug": "southern"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 32
+      },
+      "ancestors": [
+        {
+          "id": "BW08",
+          "level": 1,
+          "name": {
+            "local": "SOUTHERN",
+            "en": "SOUTHERN",
+            "slug": "southern"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 32
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-25.234",
+        "lon": "25.678"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-25.234",
-      "lon": "25.678"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0802",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "BAROLONG",
-      "en": "BAROLONG",
-      "slug": "barolong"
-    },
-    "code": {
+    {
       "id": "BW0802",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW08",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "SOUTHERN",
-        "en": "SOUTHERN",
-        "slug": "southern"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "BAROLONG",
+        "en": "BAROLONG",
+        "slug": "barolong"
+      },
+      "code": {
+        "id": "BW0802",
+        "iso": null
+      },
+      "parent": {
         "id": "BW08",
         "level": 1,
         "name": {
@@ -649,46 +673,46 @@
           "en": "SOUTHERN",
           "slug": "southern"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 49
+      },
+      "ancestors": [
+        {
+          "id": "BW08",
+          "level": 1,
+          "name": {
+            "local": "SOUTHERN",
+            "en": "SOUTHERN",
+            "slug": "southern"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 49
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-25.595",
+        "lon": "25.411"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-25.595",
-      "lon": "25.411"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0803",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "NGWAKETSE WEST",
-      "en": "NGWAKETSE WEST",
-      "slug": "ngwaketse-west"
-    },
-    "code": {
+    {
       "id": "BW0803",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW08",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "SOUTHERN",
-        "en": "SOUTHERN",
-        "slug": "southern"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "NGWAKETSE WEST",
+        "en": "NGWAKETSE WEST",
+        "slug": "ngwaketse-west"
+      },
+      "code": {
+        "id": "BW0803",
+        "iso": null
+      },
+      "parent": {
         "id": "BW08",
         "level": 1,
         "name": {
@@ -696,76 +720,80 @@
           "en": "SOUTHERN",
           "slug": "southern"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 11
+      },
+      "ancestors": [
+        {
+          "id": "BW08",
+          "level": 1,
+          "name": {
+            "local": "SOUTHERN",
+            "en": "SOUTHERN",
+            "slug": "southern"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 11
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-25.004",
+        "lon": "24.966"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-25.004",
-      "lon": "24.966"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW09",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "SOUTH EAST",
-      "en": "SOUTH EAST",
-      "slug": "south-east"
-    },
-    "code": {
-      "id": "BW09",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 8
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-24.99",
-      "lon": "25.864"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW0901",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "SOUTH EAST",
-      "en": "SOUTH EAST",
-      "slug": "south-east"
-    },
-    "code": {
-      "id": "BW0901",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW09",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "SOUTH EAST",
         "en": "SOUTH EAST",
         "slug": "south-east"
+      },
+      "code": {
+        "id": "BW09",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 8
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-24.99",
+        "lon": "25.864"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/south-east/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW0901",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "SOUTH EAST",
+        "en": "SOUTH EAST",
+        "slug": "south-east"
+      },
+      "code": {
+        "id": "BW0901",
+        "iso": null
+      },
+      "parent": {
         "id": "BW09",
         "level": 1,
         "name": {
@@ -773,76 +801,80 @@
           "en": "SOUTH EAST",
           "slug": "south-east"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 8
+      },
+      "ancestors": [
+        {
+          "id": "BW09",
+          "level": 1,
+          "name": {
+            "local": "SOUTH EAST",
+            "en": "SOUTH EAST",
+            "slug": "south-east"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 8
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-25.234",
+        "lon": "25.678"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-25.234",
-      "lon": "25.678"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW10",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "KWENENG",
-      "en": "KWENENG",
-      "slug": "kweneng"
-    },
-    "code": {
+    {
       "id": "BW10",
-      "iso": null
+      "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
+      "name": {
+        "local": "KWENENG",
+        "en": "KWENENG",
+        "slug": "kweneng"
+      },
+      "code": {
+        "id": "BW10",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 2,
+        "locality": 59
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-23.867",
+        "lon": "24.498"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/kweneng/",
+        "api": "https://openadmindata.org/api/bw/"
+      }
     },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 2,
-      "locality": 59
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-23.867",
-      "lon": "24.498"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1001",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "KWENENG EAST",
-      "en": "KWENENG EAST",
-      "slug": "kweneng-east"
-    },
-    "code": {
+    {
       "id": "BW1001",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW10",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "KWENENG",
-        "en": "KWENENG",
-        "slug": "kweneng"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "KWENENG EAST",
+        "en": "KWENENG EAST",
+        "slug": "kweneng-east"
+      },
+      "code": {
+        "id": "BW1001",
+        "iso": null
+      },
+      "parent": {
         "id": "BW10",
         "level": 1,
         "name": {
@@ -850,46 +882,46 @@
           "en": "KWENENG",
           "slug": "kweneng"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 34
+      },
+      "ancestors": [
+        {
+          "id": "BW10",
+          "level": 1,
+          "name": {
+            "local": "KWENENG",
+            "en": "KWENENG",
+            "slug": "kweneng"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 34
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-23.775",
+        "lon": "25.612"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-23.775",
-      "lon": "25.612"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1002",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "KWENENG WEST",
-      "en": "KWENENG WEST",
-      "slug": "kweneng-west"
-    },
-    "code": {
+    {
       "id": "BW1002",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW10",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "KWENENG",
-        "en": "KWENENG",
-        "slug": "kweneng"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "KWENENG WEST",
+        "en": "KWENENG WEST",
+        "slug": "kweneng-west"
+      },
+      "code": {
+        "id": "BW1002",
+        "iso": null
+      },
+      "parent": {
         "id": "BW10",
         "level": 1,
         "name": {
@@ -897,76 +929,80 @@
           "en": "KWENENG",
           "slug": "kweneng"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 25
+      },
+      "ancestors": [
+        {
+          "id": "BW10",
+          "level": 1,
+          "name": {
+            "local": "KWENENG",
+            "en": "KWENENG",
+            "slug": "kweneng"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 25
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-23.775",
+        "lon": "25.612"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-23.775",
-      "lon": "25.612"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW11",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "KGATLENG",
-      "en": "KGATLENG",
-      "slug": "kgatleng"
-    },
-    "code": {
-      "id": "BW11",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 22
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-24.134",
-      "lon": "26.425"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1101",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "KGATLENG",
-      "en": "KGATLENG",
-      "slug": "kgatleng"
-    },
-    "code": {
-      "id": "BW1101",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW11",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "KGATLENG",
         "en": "KGATLENG",
         "slug": "kgatleng"
+      },
+      "code": {
+        "id": "BW11",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 22
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-24.134",
+        "lon": "26.425"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/kgatleng/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW1101",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "KGATLENG",
+        "en": "KGATLENG",
+        "slug": "kgatleng"
+      },
+      "code": {
+        "id": "BW1101",
+        "iso": null
+      },
+      "parent": {
         "id": "BW11",
         "level": 1,
         "name": {
@@ -974,76 +1010,80 @@
           "en": "KGATLENG",
           "slug": "kgatleng"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 22
+      },
+      "ancestors": [
+        {
+          "id": "BW11",
+          "level": 1,
+          "name": {
+            "local": "KGATLENG",
+            "en": "KGATLENG",
+            "slug": "kgatleng"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 22
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-24.121",
+        "lon": "26.42"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-24.121",
-      "lon": "26.42"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW12",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "CENTRAL",
-      "en": "CENTRAL",
-      "slug": "central"
-    },
-    "code": {
+    {
       "id": "BW12",
-      "iso": null
+      "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
+      "name": {
+        "local": "CENTRAL",
+        "en": "CENTRAL",
+        "slug": "central"
+      },
+      "code": {
+        "id": "BW12",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 5,
+        "locality": 159
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-21.481",
+        "lon": "26.63"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/central/",
+        "api": "https://openadmindata.org/api/bw/"
+      }
     },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 5,
-      "locality": 159
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-21.481",
-      "lon": "26.63"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1201",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "SEROWE PALAPYE",
-      "en": "SEROWE PALAPYE",
-      "slug": "serowe-palapye"
-    },
-    "code": {
+    {
       "id": "BW1201",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW12",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "CENTRAL",
-        "en": "CENTRAL",
-        "slug": "central"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "SEROWE PALAPYE",
+        "en": "SEROWE PALAPYE",
+        "slug": "serowe-palapye"
+      },
+      "code": {
+        "id": "BW1201",
+        "iso": null
+      },
+      "parent": {
         "id": "BW12",
         "level": 1,
         "name": {
@@ -1051,46 +1091,46 @@
           "en": "CENTRAL",
           "slug": "central"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 45
+      },
+      "ancestors": [
+        {
+          "id": "BW12",
+          "level": 1,
+          "name": {
+            "local": "CENTRAL",
+            "en": "CENTRAL",
+            "slug": "central"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 45
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-21.992",
+        "lon": "26.47"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-21.992",
-      "lon": "26.47"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1202",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "MAHALAPYE",
-      "en": "MAHALAPYE",
-      "slug": "mahalapye"
-    },
-    "code": {
+    {
       "id": "BW1202",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW12",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "CENTRAL",
-        "en": "CENTRAL",
-        "slug": "central"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "MAHALAPYE",
+        "en": "MAHALAPYE",
+        "slug": "mahalapye"
+      },
+      "code": {
+        "id": "BW1202",
+        "iso": null
+      },
+      "parent": {
         "id": "BW12",
         "level": 1,
         "name": {
@@ -1098,46 +1138,46 @@
           "en": "CENTRAL",
           "slug": "central"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 38
+      },
+      "ancestors": [
+        {
+          "id": "BW12",
+          "level": 1,
+          "name": {
+            "local": "CENTRAL",
+            "en": "CENTRAL",
+            "slug": "central"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 38
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-23.33",
+        "lon": "26.198"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-23.33",
-      "lon": "26.198"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1203",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "BOBONONG",
-      "en": "BOBONONG",
-      "slug": "bobonong"
-    },
-    "code": {
+    {
       "id": "BW1203",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW12",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "CENTRAL",
-        "en": "CENTRAL",
-        "slug": "central"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "BOBONONG",
+        "en": "BOBONONG",
+        "slug": "bobonong"
+      },
+      "code": {
+        "id": "BW1203",
+        "iso": null
+      },
+      "parent": {
         "id": "BW12",
         "level": 1,
         "name": {
@@ -1145,46 +1185,46 @@
           "en": "CENTRAL",
           "slug": "central"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 18
+      },
+      "ancestors": [
+        {
+          "id": "BW12",
+          "level": 1,
+          "name": {
+            "local": "CENTRAL",
+            "en": "CENTRAL",
+            "slug": "central"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 18
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-22.054",
+        "lon": "28.127"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-22.054",
-      "lon": "28.127"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1204",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "BOTETI",
-      "en": "BOTETI",
-      "slug": "boteti"
-    },
-    "code": {
+    {
       "id": "BW1204",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW12",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "CENTRAL",
-        "en": "CENTRAL",
-        "slug": "central"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "BOTETI",
+        "en": "BOTETI",
+        "slug": "boteti"
+      },
+      "code": {
+        "id": "BW1204",
+        "iso": null
+      },
+      "parent": {
         "id": "BW12",
         "level": 1,
         "name": {
@@ -1192,46 +1232,46 @@
           "en": "CENTRAL",
           "slug": "central"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 16
+      },
+      "ancestors": [
+        {
+          "id": "BW12",
+          "level": 1,
+          "name": {
+            "local": "CENTRAL",
+            "en": "CENTRAL",
+            "slug": "central"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 16
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-21.481",
+        "lon": "26.63"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-21.481",
-      "lon": "26.63"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1205",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "TUTUME",
-      "en": "TUTUME",
-      "slug": "tutume"
-    },
-    "code": {
+    {
       "id": "BW1205",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW12",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "CENTRAL",
-        "en": "CENTRAL",
-        "slug": "central"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "TUTUME",
+        "en": "TUTUME",
+        "slug": "tutume"
+      },
+      "code": {
+        "id": "BW1205",
+        "iso": null
+      },
+      "parent": {
         "id": "BW12",
         "level": 1,
         "name": {
@@ -1239,76 +1279,80 @@
           "en": "CENTRAL",
           "slug": "central"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 42
+      },
+      "ancestors": [
+        {
+          "id": "BW12",
+          "level": 1,
+          "name": {
+            "local": "CENTRAL",
+            "en": "CENTRAL",
+            "slug": "central"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 42
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-20.151",
+        "lon": "25.89"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-20.151",
-      "lon": "25.89"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW13",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "NORTH EAST",
-      "en": "NORTH EAST",
-      "slug": "north-east"
-    },
-    "code": {
-      "id": "BW13",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 45
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-21.017",
-      "lon": "27.614"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1301",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "NORTH EAST",
-      "en": "NORTH EAST",
-      "slug": "north-east"
-    },
-    "code": {
-      "id": "BW1301",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW13",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "NORTH EAST",
         "en": "NORTH EAST",
         "slug": "north-east"
+      },
+      "code": {
+        "id": "BW13",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 45
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-21.017",
+        "lon": "27.614"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/north-east/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW1301",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "NORTH EAST",
+        "en": "NORTH EAST",
+        "slug": "north-east"
+      },
+      "code": {
+        "id": "BW1301",
+        "iso": null
+      },
+      "parent": {
         "id": "BW13",
         "level": 1,
         "name": {
@@ -1316,76 +1360,80 @@
           "en": "NORTH EAST",
           "slug": "north-east"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 45
+      },
+      "ancestors": [
+        {
+          "id": "BW13",
+          "level": 1,
+          "name": {
+            "local": "NORTH EAST",
+            "en": "NORTH EAST",
+            "slug": "north-east"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 45
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-21.017",
+        "lon": "27.614"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-21.017",
-      "lon": "27.614"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW14",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "NORTH WEST",
-      "en": "NORTH WEST",
-      "slug": "north-west"
-    },
-    "code": {
+    {
       "id": "BW14",
-      "iso": null
+      "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
+      "name": {
+        "local": "NORTH WEST",
+        "en": "NORTH WEST",
+        "slug": "north-west"
+      },
+      "code": {
+        "id": "BW14",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 3,
+        "locality": 52
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-21.017",
+        "lon": "27.614"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/north-west/",
+        "api": "https://openadmindata.org/api/bw/"
+      }
     },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 3,
-      "locality": 52
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-21.017",
-      "lon": "27.614"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1401",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "NGAMILAND EAST",
-      "en": "NGAMILAND EAST",
-      "slug": "ngamiland-east"
-    },
-    "code": {
+    {
       "id": "BW1401",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW14",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "NORTH WEST",
-        "en": "NORTH WEST",
-        "slug": "north-west"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "NGAMILAND EAST",
+        "en": "NGAMILAND EAST",
+        "slug": "ngamiland-east"
+      },
+      "code": {
+        "id": "BW1401",
+        "iso": null
+      },
+      "parent": {
         "id": "BW14",
         "level": 1,
         "name": {
@@ -1393,46 +1441,46 @@
           "en": "NORTH WEST",
           "slug": "north-west"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 19
+      },
+      "ancestors": [
+        {
+          "id": "BW14",
+          "level": 1,
+          "name": {
+            "local": "NORTH WEST",
+            "en": "NORTH WEST",
+            "slug": "north-west"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 19
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-19.498",
+        "lon": "23.855"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-19.498",
-      "lon": "23.855"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1402",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "NGAMILAND WEST",
-      "en": "NGAMILAND WEST",
-      "slug": "ngamiland-west"
-    },
-    "code": {
+    {
       "id": "BW1402",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW14",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "NORTH WEST",
-        "en": "NORTH WEST",
-        "slug": "north-west"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "NGAMILAND WEST",
+        "en": "NGAMILAND WEST",
+        "slug": "ngamiland-west"
+      },
+      "code": {
+        "id": "BW1402",
+        "iso": null
+      },
+      "parent": {
         "id": "BW14",
         "level": 1,
         "name": {
@@ -1440,46 +1488,46 @@
           "en": "NORTH WEST",
           "slug": "north-west"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 32
+      },
+      "ancestors": [
+        {
+          "id": "BW14",
+          "level": 1,
+          "name": {
+            "local": "NORTH WEST",
+            "en": "NORTH WEST",
+            "slug": "north-west"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 32
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-19.499",
+        "lon": "22.101"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-19.499",
-      "lon": "22.101"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1403",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "NGAMILAND DELTA",
-      "en": "NGAMILAND DELTA",
-      "slug": "ngamiland-delta"
-    },
-    "code": {
+    {
       "id": "BW1403",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW14",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "NORTH WEST",
-        "en": "NORTH WEST",
-        "slug": "north-west"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "NGAMILAND DELTA",
+        "en": "NGAMILAND DELTA",
+        "slug": "ngamiland-delta"
+      },
+      "code": {
+        "id": "BW1403",
+        "iso": null
+      },
+      "parent": {
         "id": "BW14",
         "level": 1,
         "name": {
@@ -1487,76 +1535,80 @@
           "en": "NORTH WEST",
           "slug": "north-west"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 1
+      },
+      "ancestors": [
+        {
+          "id": "BW14",
+          "level": 1,
+          "name": {
+            "local": "NORTH WEST",
+            "en": "NORTH WEST",
+            "slug": "north-west"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-19.499",
+        "lon": "22.101"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-19.499",
-      "lon": "22.101"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW15",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "CHOBE",
-      "en": "CHOBE",
-      "slug": "chobe"
-    },
-    "code": {
-      "id": "BW15",
-      "iso": null
-    },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 1,
-      "locality": 11
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-18.39",
-      "lon": "24.935"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1501",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "CHOBE",
-      "en": "CHOBE",
-      "slug": "chobe"
-    },
-    "code": {
-      "id": "BW1501",
-      "iso": null
-    },
-    "parent": {
+    {
       "id": "BW15",
       "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
       "name": {
         "local": "CHOBE",
         "en": "CHOBE",
         "slug": "chobe"
+      },
+      "code": {
+        "id": "BW15",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 1,
+        "locality": 11
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-18.39",
+        "lon": "24.935"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/chobe/",
+        "api": "https://openadmindata.org/api/bw/"
       }
     },
-    "ancestors": [
-      {
+    {
+      "id": "BW1501",
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
+      "name": {
+        "local": "CHOBE",
+        "en": "CHOBE",
+        "slug": "chobe"
+      },
+      "code": {
+        "id": "BW1501",
+        "iso": null
+      },
+      "parent": {
         "id": "BW15",
         "level": 1,
         "name": {
@@ -1564,76 +1616,80 @@
           "en": "CHOBE",
           "slug": "chobe"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 11
+      },
+      "ancestors": [
+        {
+          "id": "BW15",
+          "level": 1,
+          "name": {
+            "local": "CHOBE",
+            "en": "CHOBE",
+            "slug": "chobe"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 11
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-18.391",
+        "lon": "24.936"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-18.391",
-      "lon": "24.936"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW16",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "GHANZI",
-      "en": "GHANZI",
-      "slug": "ghanzi"
-    },
-    "code": {
+    {
       "id": "BW16",
-      "iso": null
+      "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
+      "name": {
+        "local": "GHANZI",
+        "en": "GHANZI",
+        "slug": "ghanzi"
+      },
+      "code": {
+        "id": "BW16",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 2,
+        "locality": 28
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-22.159",
+        "lon": "22.723"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/ghanzi/",
+        "api": "https://openadmindata.org/api/bw/"
+      }
     },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 2,
-      "locality": 28
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-22.159",
-      "lon": "22.723"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1601",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "GHANZI",
-      "en": "GHANZI",
-      "slug": "ghanzi"
-    },
-    "code": {
+    {
       "id": "BW1601",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW16",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
         "local": "GHANZI",
         "en": "GHANZI",
         "slug": "ghanzi"
-      }
-    },
-    "ancestors": [
-      {
+      },
+      "code": {
+        "id": "BW1601",
+        "iso": null
+      },
+      "parent": {
         "id": "BW16",
         "level": 1,
         "name": {
@@ -1641,46 +1697,46 @@
           "en": "GHANZI",
           "slug": "ghanzi"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 27
+      },
+      "ancestors": [
+        {
+          "id": "BW16",
+          "level": 1,
+          "name": {
+            "local": "GHANZI",
+            "en": "GHANZI",
+            "slug": "ghanzi"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 27
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-22.156",
+        "lon": "22.718"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-22.156",
-      "lon": "22.718"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1602",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "CENTRAL KGALAGADI GAME RESERVE",
-      "en": "CENTRAL KGALAGADI GAME RESERVE",
-      "slug": "central-kgalagadi-game-reserve"
-    },
-    "code": {
+    {
       "id": "BW1602",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW16",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "GHANZI",
-        "en": "GHANZI",
-        "slug": "ghanzi"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "CENTRAL KGALAGADI GAME RESERVE",
+        "en": "CENTRAL KGALAGADI GAME RESERVE",
+        "slug": "central-kgalagadi-game-reserve"
+      },
+      "code": {
+        "id": "BW1602",
+        "iso": null
+      },
+      "parent": {
         "id": "BW16",
         "level": 1,
         "name": {
@@ -1688,76 +1744,80 @@
           "en": "GHANZI",
           "slug": "ghanzi"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 1
+      },
+      "ancestors": [
+        {
+          "id": "BW16",
+          "level": 1,
+          "name": {
+            "local": "GHANZI",
+            "en": "GHANZI",
+            "slug": "ghanzi"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-22.159",
+        "lon": "22.723"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-22.159",
-      "lon": "22.723"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW17",
-    "level": 1,
-    "level_name": {
-      "local": "District",
-      "en": "District"
-    },
-    "name": {
-      "local": "KGALAGADI",
-      "en": "KGALAGADI",
-      "slug": "kgalagadi"
-    },
-    "code": {
+    {
       "id": "BW17",
-      "iso": null
+      "level": 1,
+      "level_name": {
+        "local": "District",
+        "en": "District"
+      },
+      "name": {
+        "local": "KGALAGADI",
+        "en": "KGALAGADI",
+        "slug": "kgalagadi"
+      },
+      "code": {
+        "id": "BW17",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "sub_district": 2,
+        "locality": 36
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-25.112",
+        "lon": "22.253"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/bw/districts/kgalagadi/",
+        "api": "https://openadmindata.org/api/bw/"
+      }
     },
-    "parent": null,
-    "ancestors": [],
-    "children_count": {
-      "sub_district": 2,
-      "locality": 36
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-25.112",
-      "lon": "22.253"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1701",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "KGALAGADI SOUTH",
-      "en": "KGALAGADI SOUTH",
-      "slug": "kgalagadi-south"
-    },
-    "code": {
+    {
       "id": "BW1701",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW17",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "KGALAGADI",
-        "en": "KGALAGADI",
-        "slug": "kgalagadi"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "KGALAGADI SOUTH",
+        "en": "KGALAGADI SOUTH",
+        "slug": "kgalagadi-south"
+      },
+      "code": {
+        "id": "BW1701",
+        "iso": null
+      },
+      "parent": {
         "id": "BW17",
         "level": 1,
         "name": {
@@ -1765,46 +1825,46 @@
           "en": "KGALAGADI",
           "slug": "kgalagadi"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 22
+      },
+      "ancestors": [
+        {
+          "id": "BW17",
+          "level": 1,
+          "name": {
+            "local": "KGALAGADI",
+            "en": "KGALAGADI",
+            "slug": "kgalagadi"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 22
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-25.112",
+        "lon": "22.253"
+      },
+      "metadata": {},
+      "source": {}
     },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-25.112",
-      "lon": "22.253"
-    },
-    "metadata": {},
-    "source": {}
-  },
-  {
-    "id": "BW1702",
-    "level": 2,
-    "level_name": {
-      "local": "Sub-district",
-      "en": "Sub-district"
-    },
-    "name": {
-      "local": "KGALAGADI NORTH",
-      "en": "KGALAGADI NORTH",
-      "slug": "kgalagadi-north"
-    },
-    "code": {
+    {
       "id": "BW1702",
-      "iso": null
-    },
-    "parent": {
-      "id": "BW17",
-      "level": 1,
+      "level": 2,
+      "level_name": {
+        "local": "Sub-district",
+        "en": "Sub-district"
+      },
       "name": {
-        "local": "KGALAGADI",
-        "en": "KGALAGADI",
-        "slug": "kgalagadi"
-      }
-    },
-    "ancestors": [
-      {
+        "local": "KGALAGADI NORTH",
+        "en": "KGALAGADI NORTH",
+        "slug": "kgalagadi-north"
+      },
+      "code": {
+        "id": "BW1702",
+        "iso": null
+      },
+      "parent": {
         "id": "BW17",
         "level": 1,
         "name": {
@@ -1812,17 +1872,28 @@
           "en": "KGALAGADI",
           "slug": "kgalagadi"
         }
-      }
-    ],
-    "children_count": {
-      "locality": 14
-    },
-    "zip_codes": [],
-    "geo": {
-      "lat": "-25.112",
-      "lon": "22.253"
-    },
-    "metadata": {},
-    "source": {}
-  }
-]
+      },
+      "ancestors": [
+        {
+          "id": "BW17",
+          "level": 1,
+          "name": {
+            "local": "KGALAGADI",
+            "en": "KGALAGADI",
+            "slug": "kgalagadi"
+          }
+        }
+      ],
+      "children_count": {
+        "locality": 14
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "-25.112",
+        "lon": "22.253"
+      },
+      "metadata": {},
+      "source": {}
+    }
+  ]
+}

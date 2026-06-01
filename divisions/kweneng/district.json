@@ -26,5 +26,9 @@
     "lon": "24.498"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/bw/districts/kweneng/",
+    "api": "https://openadmindata.org/api/bw/"
+  }
 }

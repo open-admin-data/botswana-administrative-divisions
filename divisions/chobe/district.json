@@ -26,5 +26,9 @@
     "lon": "24.935"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/bw/districts/chobe/",
+    "api": "https://openadmindata.org/api/bw/"
+  }
 }

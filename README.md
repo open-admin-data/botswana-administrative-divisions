@@ -12,7 +12,7 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-05-29 |
+| Last Updated | 2026-06-01 |
 | Website | [openadmindata.org/bw](https://openadmindata.org/bw/) |
 | API | [openadmindata.org/api/bw](https://openadmindata.org/api/bw/) |
 
