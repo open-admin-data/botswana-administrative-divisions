@@ -3,7 +3,7 @@
 > 2 sub-districts, 28 localitys
 > Code: BW16
 > Coordinates: -22.159, 22.723
-> Last updated: 2026-06-01. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Sub-districts
 

@@ -12,9 +12,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-06-01 |
+| Last Updated | 2026-08-19 |
 | Website | [openadmindata.org/bw](https://openadmindata.org/bw/) |
 | API | [openadmindata.org/api/bw](https://openadmindata.org/api/bw/) |
+| National Anthem | [🎵 Listen & Download Botswana National Anthem MP3](https://onlygames.me/national-anthems/bw/) |
 
 ## Browse by District
 

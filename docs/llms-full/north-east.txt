@@ -3,7 +3,7 @@
 > 1 sub-districts, 45 localitys
 > Code: BW13
 > Coordinates: -21.017, 27.614
-> Last updated: 2026-06-01. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Sub-districts
 
