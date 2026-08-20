@@ -3,7 +3,7 @@
 > 5 sub-districts, 159 localitys
 > Code: BW12
 > Coordinates: -21.481, 26.63
-> Last updated: 2026-08-19. License: CC-BY-4.0.
+> Last updated: 2026-08-20. License: CC-BY-4.0.
 
 ## Sub-districts
 
