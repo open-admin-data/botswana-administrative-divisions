@@ -3,7 +3,7 @@
 > 3 sub-districts, 52 localitys
 > Code: BW14
 > Coordinates: -21.017, 27.614
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Sub-districts
 

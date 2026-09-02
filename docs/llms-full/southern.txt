@@ -3,7 +3,7 @@
 > 3 sub-districts, 92 localitys
 > Code: BW08
 > Coordinates: -24.99, 25.864
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Sub-districts
 

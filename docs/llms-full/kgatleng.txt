@@ -3,7 +3,7 @@
 > 1 sub-districts, 22 localitys
 > Code: BW11
 > Coordinates: -24.134, 26.425
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Sub-districts
 
