@@ -12,11 +12,12 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-09-02 |
+| Last Updated | 2026-09-08 |
 | Website | [openadmindata.org/bw](https://openadmindata.org/bw/) |
 | API | [openadmindata.org/api/bw](https://openadmindata.org/api/bw/) |
 | Flag | [PNG](https://onlygames.me/flags-png/bw/) · [CDN](https://www.freeflags.org/cdn/) · [CSS](https://www.freeflags.org/css/) · [Collections](https://www.freeflags.org/collections/) |
 | National Anthem | [🎵 Listen & Download Botswana National Anthem MP3](https://onlygames.me/national-anthems/bw/) |
+| Statistics | [GDP](https://nationdata.org/gdp/country/bwa) · [Population](https://nationdata.org/population/country/bwa) — via [NationData.org](https://nationdata.org) |
 
 ## Browse by District
 
